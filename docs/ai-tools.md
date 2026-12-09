@@ -7,9 +7,9 @@ nav_order: 5
 
 AI is where autonomy gets lost fastest — and where the difference between control and dependence is one architectural decision. Every tool below can run without sending your data to someone else's server.
 
-Most AI tools exist in two modes: hosted (convenient, dependent) and self-hosted (requires effort, sovereign). TAS scores both. A low score is not a criticism — it is a measurement of what you trade for convenience.
+Most AI tools exist in two modes: hosted (convenient, dependent) and self-hosted (requires effort, sovereign). TAS scores both. A lower score simply means giving up more control in exchange for convenience.
 
-Training a model costs millions. Companies need to recoup that investment — hosted APIs are how. That's not a flaw, it's economics. But **you** should know exactly what you're paying: money, or control.
+Training and maintaining models is expensive. Hosted APIs are one way companies recover those costs. But **you** should know exactly what you're paying: money, or control.
 
 {: .note }
 > Unlike most software categories, AI gives you a real choice. The same model that runs behind a $20/month API can often run on your own hardware for free. TAS makes that difference visible.
@@ -48,7 +48,7 @@ Almost every AI product exists in two configurations — and the TAS score chang
 | Whisper | A3/T2 (run locally) | A0/T0 (OpenAI API) |
 | Stable Diffusion | A3/T2 (ComfyUI local) | A0/T0 (cloud services) |
 
-This is not a bug — it's the core insight. **The same intelligence, radically different autonomy.**
+The important distinction is that the model stays the same, while the level of autonomy changes significantly.
 
 ---
 
@@ -183,7 +183,7 @@ Local image generation and editing.
 
 ## Hosted Services (for comparison)
 
-These are the services that self-hosted AI replaces. Included for contrast — not as recommendations.
+These services provide a useful comparison with self-hosted alternatives. They are listed to show the differences, not to recommend them.
 
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin:16px 0;">
 <a href="catalog/chatgpt.html" style="display:block;border:1px solid #d0d7de;border-radius:10px;padding:16px;opacity:0.7;text-decoration:none;color:inherit;">
