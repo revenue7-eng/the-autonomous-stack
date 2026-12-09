@@ -1,5 +1,6 @@
 ---
 title: "Gemma 4"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -78,7 +79,9 @@ ollama run gemma4:31b
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Gemma 4 is one of the clearest *opening* moves in the catalog: a major lab taking an established restrictive-license family and relicensing its newest generation under OSI Apache 2.0. Google's own open-source blog frames it as the first Gemma with a truly open license. The remaining caveats are that training data stays unpublished and the hosted path (AI Studio / Vertex) is a separate, data-collecting mode.
 
@@ -87,8 +90,8 @@ Gemma 4 is one of the clearest *opening* moves in the catalog: a major lab takin
 | Signal | Status | Evidence |
 | --- | --- | --- |
 | License | ✅ | Apache-2.0 — first Gemma under an OSI-approved license. |
-| Feature gating | ✅ | All four sizes released as weights, edge to 31B. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, llama.cpp. |
+| Feature gating | ➖ | All four sizes released as weights, edge to 31B. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp. |
 | Governance | ➖ | Google-controlled project, but Apache removes the revisable-terms risk. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

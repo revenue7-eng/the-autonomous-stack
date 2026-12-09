@@ -1,5 +1,6 @@
 ---
 title: "MiroThinker"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -87,7 +88,9 @@ ollama run mirothinker:30b
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Open weights published on HuggingFace (Apache-2.0). Active research team. But commercial direction is visible: hosted app with account requirement, enterprise pitch for financial services. Classic pattern of open-core with closing commercial layer.
 
@@ -95,10 +98,10 @@ Open weights published on HuggingFace (Apache-2.0). Active research team. But co
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | Apache-2.0 for model weights. Open. |
-| Feature gating | ⚠️ | Hosted app may get features not available in open weights. Enterprise tier emerging. |
-| Self-hosting | ✅ | Standard HuggingFace distribution. vLLM/SGLang compatible. |
-| Governance | ⚠️ | Corporate-led (MiroMind Inc). Small team, venture-backed. |
+| License | ➖ | Apache-2.0 for model weights. Open. |
+| Feature gating | ➖ | Hosted app may get features not available in open weights. Enterprise tier emerging. |
+| Self-hosting | ➖ | Standard HuggingFace distribution. vLLM/SGLang compatible. |
+| Governance | ➖ | Corporate-led (MiroMind Inc). Small team, venture-backed. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

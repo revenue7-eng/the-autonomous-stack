@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -82,7 +82,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 SearXNG is a community fork of searx with more active development, better maintenance, and modern features. The project is growing in contributors and instances.
 
@@ -90,10 +92,10 @@ SearXNG is a community fork of searx with more active development, better mainte
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. Strong copyleft. |
-| Feature gating | ✅ | No paid tier. Everything is free. |
-| Self-hosting | ✅ | Docker-first, extensive documentation, many public instances. |
-| Governance | ✅ | Community-driven fork with multiple active maintainers. |
+| License | ➖ | AGPL-3.0, unchanged. Strong copyleft. |
+| Feature gating | ➖ | No paid tier. Everything is free. |
+| Self-hosting | ➖ | Docker-first, extensive documentation, many public instances. |
+| Governance | ➖ | Community-driven fork with multiple active maintainers. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

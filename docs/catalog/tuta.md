@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Tuta (Tutanota)"
@@ -66,7 +66,9 @@ Cannot be self-hosted. All mail stored on Tuta's servers in Germany. The open-so
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Tuta's client being GPL-3.0 is a genuine positive signal — rare for a commercial email service. The company is bootstrapped with no VC funding, which reduces commercial pressure. However, the server remains closed and there is no self-hosting roadmap. The lack of IMAP/SMTP support is a deliberate lock-in decision. Renamed from Tutanota to Tuta in 2024.
 
@@ -74,10 +76,10 @@ Tuta's client being GPL-3.0 is a genuine positive signal — rare for a commerci
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Client GPL-3.0; open source since launch |
+| License | ➖ | Client GPL-3.0; open source since launch |
 | Feature gating | ➖ | Free tier functional; paid adds storage and custom domains |
-| Self-hosting | ⚠️ | No self-hosting path; no IMAP/SMTP by design |
-| Governance | ✅ | Bootstrapped, no VC; Tuta GmbH; community-responsive |
+| Self-hosting | ➖ | No self-hosting path; no IMAP/SMTP by design |
+| Governance | ➖ | Bootstrapped, no VC; Tuta GmbH; community-responsive |
 
 ---
 

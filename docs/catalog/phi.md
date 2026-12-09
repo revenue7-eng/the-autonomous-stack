@@ -1,5 +1,6 @@
 ---
 title: "Phi"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -73,7 +74,9 @@ vllm serve microsoft/phi-4
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Microsoft moved Phi-4 from an Azure-only research license to fully MIT-released weights within weeks of launch — a clear opening step, and one of the most permissive licenses in the catalog. Continued MIT releases across the Phi-4 variants reinforce the direction.
 
@@ -81,9 +84,9 @@ Microsoft moved Phi-4 from an Azure-only research license to fully MIT-released 
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT — OSI-approved, no usage restrictions. |
-| Feature gating | ✅ | Full weights released; variants (mini, multimodal, reasoning) also open. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, llama.cpp, TGI. |
+| License | ➖ | MIT — OSI-approved, no usage restrictions. |
+| Feature gating | ➖ | Full weights released; variants (mini, multimodal, reasoning) also open. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp, TGI. |
 | Governance | ➖ | Microsoft-controlled project, but MIT removes license risk. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

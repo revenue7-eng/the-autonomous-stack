@@ -82,7 +82,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 MIT licensed, steady development. Originally built for Plex, community forks (Jellyseerr) added Jellyfin support. Mature and focused.
 
@@ -90,10 +90,10 @@ MIT licensed, steady development. Originally built for Plex, community forks (Je
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker, simple setup. |
-| Governance | ⚠️ | Primary maintainer less active. Jellyseerr fork is more actively maintained. |
+| License | ➖ | MIT, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker, simple setup. |
+| Governance | ➖ | Overseerr and Jellyseerr teams merged into the Seerr project; development continues there. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

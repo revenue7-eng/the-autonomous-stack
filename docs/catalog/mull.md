@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Mull"
+trajectory: "stable"
 category: "mobile/browser"
 status: "stable"
 license: "MPL-2.0"
@@ -71,10 +72,10 @@ Maintained by DivestOS project. Follows Firefox ESR releases. Small team but con
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MPL-2.0 (inherits from Firefox). |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ⚠️ | Small team (DivestOS). Bus factor risk. |
+| License | ➖ | MPL-2.0 (inherits from Firefox). |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Small team (DivestOS). Bus factor risk. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

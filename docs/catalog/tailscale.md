@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -70,7 +70,9 @@ Tailscale is the best example of A2: it works mostly offline, data flows peer‑
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Tailscale's client remains open source (BSD-3-Clause). The company is growing toward enterprise features (SSO, audit logs, policy controls). The coordination server remains proprietary — but Headscale exists as a community alternative and Tailscale has not moved against it. Watch for changes to the client licence or Headscale compatibility.
 
@@ -79,7 +81,7 @@ Tailscale's client remains open source (BSD-3-Clause). The company is growing to
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | Client: BSD-3-Clause (open). Coordination server: proprietary. No changes to client licence. |
-| Feature gating | ⚠️ | Enterprise features (SSO, audit logs, device posture) are paid-only and growing. |
+| Feature gating | ➖ | Enterprise features (SSO, audit logs, device posture) are paid-only and growing. |
 | Self-hosting | ➖ | Headscale provides an open-source coordination server alternative; Tailscale has not blocked it. |
 | Governance | ➖ | VC-backed company; client is open but control plane is proprietary and corporate-governed. |
 

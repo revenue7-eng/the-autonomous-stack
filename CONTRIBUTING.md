@@ -43,7 +43,7 @@ Trajectory is assessed through four measurable signals. For each, mark:
 | **Self-hosting** | Are new versions introducing cloud dependencies? Is self-hosting becoming harder or better documented? |
 | **Governance** | Is community contribution declining relative to corporate commits? Single maintainer point of failure? |
 
-Overall direction: **opening** (3–4 opening signals) / **stable** (mostly neutral) / **mixed** (signals conflict) / **closing** (2+ closing signals).
+Each signal records a **change in the last 3 years**, not the current state. Overall direction is computed mechanically from the signals: see [Trajectory Direction](docs/catalog/assessment-criteria.md#trajectory-direction) in the Assessment Criteria for the definitions, the evidence rule and the aggregation table. Set the card's `trajectory` frontmatter field to the same value.
 
 ### PR checklist for new cards
 

@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: ["prometheus"]
 depended_by: []
 critical_criteria: ["Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -82,7 +82,9 @@ Add Prometheus as a data source after startup via the web UI or provisioning con
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Grafana Labs changed the licence from Apache 2.0 to AGPL-3.0 in 2021. Core dashboarding and alerting remain open. Enterprise features (SSO, RBAC, reporting, advanced data source plugins) are not in the OSS edition and are moving further into the enterprise tier. Watch for features migrating from OSS to enterprise-only.
 
@@ -90,8 +92,8 @@ Grafana Labs changed the licence from Apache 2.0 to AGPL-3.0 in 2021. Core dashb
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Apache 2.0 → AGPL-3.0 in 2021; AGPL's copyleft requirements affect embedding in proprietary products. |
-| Feature gating | ⚠️ | SSO, RBAC, reporting, and several plugins are enterprise-only and growing. |
+| License | ➖ | Apache 2.0 → AGPL-3.0 in 2021; AGPL's copyleft requirements affect embedding in proprietary products. |
+| Feature gating | ➖ | SSO, RBAC, reporting, and several plugins are enterprise-only and growing. |
 | Self-hosting | ➖ | OSS self-hosting remains well-supported; Grafana Cloud is optional. |
 | Governance | ➖ | Grafana Labs controls direction; community contributions accepted but roadmap is corporate-driven. |
 

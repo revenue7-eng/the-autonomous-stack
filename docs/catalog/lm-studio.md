@@ -1,5 +1,6 @@
 ---
 title: "LM Studio"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -81,8 +82,8 @@ Free for personal use, closed source. LM Studio Inc is venture-backed. No licens
 | --- | --- | --- |
 | License | ➖ | Proprietary. Free for personal use. No changes. |
 | Feature gating | ➖ | Currently all features free. Business model unclear. |
-| Self-hosting | ✅ | Desktop app, fully local inference. |
-| Governance | ⚠️ | Corporate-controlled. Closed source. Single company. |
+| Self-hosting | ➖ | Desktop app, fully local inference. |
+| Governance | ➖ | Corporate-controlled. Closed source. Single company. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

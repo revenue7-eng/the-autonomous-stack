@@ -1,5 +1,6 @@
 ---
 title: "Mistral Medium"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -78,7 +79,9 @@ vllm serve mistralai/Devstral-2-123B-Instruct-2512 --tensor-parallel-size 4
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Modified MIT keeps the weights open and self-hostable for nearly everyone, but the >$20M revenue clause is a deliberate monetization gate that OSI would not accept — a small step back from Mistral's otherwise Apache-first stance. Whether future flagships stay Apache or drift into this tier is the signal to watch.
 
@@ -86,10 +89,10 @@ Modified MIT keeps the weights open and self-hostable for nearly everyone, but t
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Modified MIT — revenue clause, not OSI-approved. |
-| Feature gating | ⚠️ | Merged flagship (Medium 3.5) placed in the restricted tier rather than Apache. |
-| Self-hosting | ✅ | Weights downloadable; standard formats, vLLM / Ollama compatible. |
-| Governance | ✅ | Independent EU company; license terms documented openly. |
+| License | ➖ | Modified MIT — revenue clause, not OSI-approved. |
+| Feature gating | ➖ | Merged flagship (Medium 3.5) placed in the restricted tier rather than Apache. |
+| Self-hosting | ➖ | Weights downloadable; standard formats, vLLM / Ollama compatible. |
+| Governance | ➖ | Independent EU company; license terms documented openly. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

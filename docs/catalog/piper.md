@@ -1,5 +1,6 @@
 ---
 title: "Piper"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -73,7 +74,9 @@ wget https://github.com/rhasspy/piper/releases/latest/download/piper_linux_x86_6
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 MIT licensed. Part of the Rhasspy voice assistant ecosystem. Growing voice model library. Integrated into Home Assistant. Active development.
 
@@ -81,10 +84,10 @@ MIT licensed. Part of the Rhasspy voice assistant ecosystem. Growing voice model
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT. No changes. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Single binary. Runs on Raspberry Pi. |
-| Governance | ✅ | Community-driven. Part of Rhasspy ecosystem. |
+| License | ➖ | MIT. No changes. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Single binary. Runs on Raspberry Pi. |
+| Governance | ➖ | Community-driven. Part of Rhasspy ecosystem. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

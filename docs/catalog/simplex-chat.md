@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "SimpleX Chat"
+trajectory: "stable"
 category: "communication/messaging"
 status: "stable"
 license: "AGPL-3.0"
@@ -79,15 +80,17 @@ services:
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development, growing user base. Trail of Bits audit completed. Adding group features and file transfer. Fully funded without VC pressure.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | SMP/XFTP servers easy to self-host. |
-| Governance | ✅ | SimpleX Chat Ltd, open development. |
+| License | ➖ | AGPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | SMP/XFTP servers easy to self-host. |
+| Governance | ➖ | SimpleX Chat Ltd, open development. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

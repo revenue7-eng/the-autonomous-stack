@@ -83,7 +83,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Single-purpose tool, GPL-3.0, actively maintained. Part of the *arr ecosystem. No commercial pressure.
 
@@ -91,10 +91,10 @@ Single-purpose tool, GPL-3.0, actively maintained. Part of the *arr ecosystem. N
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker, well documented. |
-| Governance | ⚠️ | Primary maintainer (morpheus65535). Bus factor = 1. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker, well documented. |
+| Governance | ➖ | Primary maintainer (morpheus65535). Bus factor = 1. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

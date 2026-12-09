@@ -1,5 +1,6 @@
 ---
 title: "llama.cpp"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -78,7 +79,9 @@ cd llama.cpp && cmake -B build && cmake --build build --config Release
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 The most active open-source LLM infrastructure project. Created by Georgi Gerganov, MIT licensed, massive contributor community. GGUF format became the de facto standard. Continuously expanding hardware support.
 
@@ -86,10 +89,10 @@ The most active open-source LLM infrastructure project. Created by Georgi Gergan
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT. Maximally permissive. No changes. |
-| Feature gating | ✅ | No paid tier. Everything is free and open. |
-| Self-hosting | ✅ | Single compilation, no Docker needed. Runs on Raspberry Pi to datacenter GPUs. |
-| Governance | ✅ | Hundreds of contributors. Healthy community governance. |
+| License | ➖ | MIT. Maximally permissive. No changes. |
+| Feature gating | ➖ | No paid tier. Everything is free and open. |
+| Self-hosting | ➖ | Single compilation, no Docker needed. Runs on Raspberry Pi to datacenter GPUs. |
+| Governance | ➖ | Hundreds of contributors. Healthy community governance. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

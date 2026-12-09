@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -79,7 +79,9 @@ services:
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Portainer Community Edition remains open source under the Zlib license. However, Portainer has a Business Edition with advanced features (RBAC, registry management, GitOps) behind a paid license. The CE/BE feature gap has been growing. Core container management remains solid in CE.
 
@@ -87,9 +89,9 @@ Portainer Community Edition remains open source under the Zlib license. However,
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Zlib for CE; unchanged. |
-| Feature gating | ⚠️ | RBAC, advanced registry, GitOps are BE-only. Gap growing. |
-| Self-hosting | ✅ | CE self-hosting is well-supported. |
+| License | ➖ | Zlib for CE; unchanged. |
+| Feature gating | ➖ | RBAC, advanced registry, GitOps are BE-only. Gap growing. |
+| Self-hosting | ➖ | CE self-hosting is well-supported. |
 | Governance | ➖ | Corporate-controlled roadmap; community contributions accepted but direction is commercial. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

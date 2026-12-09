@@ -97,7 +97,9 @@ services:
 
 ## Trajectory
 
-**Direction: stable/opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Consistently maintained since 2015 by single developer (Dan Brown). MIT license with no signs of change. No VC funding, no enterprise edition, no dual licensing. Development is slow but steady — the trajectory pattern that builds trust.
 
@@ -105,10 +107,10 @@ Consistently maintained since 2015 by single developer (Dan Brown). MIT license 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT. No changes in 10 years. |
-| Feature gating | ✅ | All features free. No paid tier. |
-| Self-hosting | ✅ | Self-hosting is the only deployment model. |
-| Governance | ✅ | Single maintainer with transparent development. Independent — no corporate backing. |
+| License | ➖ | MIT. No changes in 10 years. |
+| Feature gating | ➖ | All features free. No paid tier. |
+| Self-hosting | ➖ | Self-hosting is the only deployment model. |
+| Governance | ➖ | Single maintainer with transparent development. Independent — no corporate backing. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

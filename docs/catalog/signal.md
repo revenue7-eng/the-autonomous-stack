@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Signal"
+trajectory: "stable"
 category: "communication/messaging"
 status: "stable"
 license: "AGPL-3.0"
@@ -158,10 +159,10 @@ Signal Foundation is a nonprofit. The protocol is widely adopted and audited. No
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged since project inception. |
-| Feature gating | ✅ | All features free for all users. |
-| Self-hosting | ⚠️ | Server is open-source but not designed for self-hosting. |
-| Governance | ✅ | Signal Foundation (501c3). Meredith Whittaker as president. |
+| License | ➖ | AGPL-3.0, unchanged since project inception. |
+| Feature gating | ➖ | All features free for all users. |
+| Self-hosting | ➖ | Server is open-source but not designed for self-hosting. |
+| Governance | ➖ | Signal Foundation (501c3). Meredith Whittaker as president. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "K-9 Mail / Thunderbird"
+trajectory: "stable"
 category: "communication/email"
 status: "stable"
 license: "Apache-2.0"
@@ -69,15 +70,17 @@ Android email client. Install from:
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Acquired by Thunderbird/MZLA. Rebranding to Thunderbird for Android underway. More resources, larger team, active development. Strong trajectory.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app — nothing to host. |
-| Governance | ✅ | MZLA Technologies (Mozilla subsidiary). |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app — nothing to host. |
+| Governance | ➖ | MZLA Technologies (Mozilla subsidiary). |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

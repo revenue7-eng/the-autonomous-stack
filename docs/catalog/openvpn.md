@@ -85,10 +85,10 @@ OpenVPN protocol and the open-source implementation have been stable since 2001 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-2.0 since launch; no changes |
+| License | ➖ | GPL-2.0 since launch; no changes |
 | Feature gating | ➖ | Community edition unchanged; commercial focus on CloudConnexa |
 | Self-hosting | ➖ | Still works well; but new features go to commercial products first |
-| Governance | ⚠️ | OpenVPN Inc. drives direction; community edition is maintenance mode |
+| Governance | ➖ | OpenVPN Inc. drives direction; community edition is maintenance mode |
 
 ---
 

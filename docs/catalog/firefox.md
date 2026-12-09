@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Firefox"
+trajectory: "stable"
 category: "mobile/browser"
 status: "stable"
 license: "MPL-2.0"
@@ -77,10 +78,10 @@ Mozilla Foundation is a nonprofit. Market share declining but development active
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MPL-2.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. Sync server (Firefox Sync) is self-hostable. |
-| Governance | ⚠️ | Mozilla Foundation/Corporation. Google revenue dependency. |
+| License | ➖ | MPL-2.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. Sync server (Firefox Sync) is self-hostable. |
+| Governance | ➖ | Mozilla Foundation/Corporation. Google revenue dependency. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

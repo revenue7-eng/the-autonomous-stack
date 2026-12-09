@@ -106,7 +106,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Paperless-ngx was created as a community fork of paperless-ng after the original maintainer abandoned the project. It is GPL-3.0, community-governed, and actively developed. No corporate ownership, no monetisation pressure, no enterprise tier.
 
@@ -114,10 +116,10 @@ Paperless-ngx was created as a community fork of paperless-ng after the original
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0; forked to preserve community development after upstream abandonment. |
-| Feature gating | ✅ | No paid tier; all features available to all users. |
-| Self-hosting | ✅ | Self-hosting is the only deployment model. |
-| Governance | ✅ | Community-governed; active maintainer team; transparent roadmap. |
+| License | ➖ | GPL-3.0; forked to preserve community development after upstream abandonment. |
+| Feature gating | ➖ | No paid tier; all features available to all users. |
+| Self-hosting | ➖ | Self-hosting is the only deployment model. |
+| Governance | ➖ | Community-governed; active maintainer team; transparent roadmap. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

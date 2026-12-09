@@ -1,5 +1,6 @@
 ---
 title: "Whisper.cpp"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -81,7 +82,9 @@ bash models/download-ggml-model.sh base.en
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 MIT licensed, same author as llama.cpp, active community. Expanding hardware support (CoreML, CUDA, Vulkan). GGML model format widely adopted. No commercial entity behind it — pure open-source.
 
@@ -89,10 +92,10 @@ MIT licensed, same author as llama.cpp, active community. Expanding hardware sup
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT. No changes. |
-| Feature gating | ✅ | No paid tier. Everything free and open. |
-| Self-hosting | ✅ | Single compilation. Runs on anything from Raspberry Pi to server GPUs. |
-| Governance | ✅ | Community-driven. Healthy contributor base. |
+| License | ➖ | MIT. No changes. |
+| Feature gating | ➖ | No paid tier. Everything free and open. |
+| Self-hosting | ➖ | Single compilation. Runs on anything from Raspberry Pi to server GPUs. |
+| Governance | ➖ | Community-driven. Healthy contributor base. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

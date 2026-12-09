@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -85,7 +85,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Created by Louis Lam (same developer as Uptime Kuma). MIT licensed, rapidly growing, simple by design. Philosophy: no vendor lock-in, compose files are the source of truth.
 
@@ -93,10 +95,10 @@ Created by Louis Lam (same developer as Uptime Kuma). MIT licensed, rapidly grow
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, maximally permissive. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker-first, single container, minimal setup. |
-| Governance | ⚠️ | Single developer (louislam). Bus factor = 1. But same developer maintains Uptime Kuma successfully. |
+| License | ➖ | MIT, maximally permissive. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker-first, single container, minimal setup. |
+| Governance | ➖ | Single developer (louislam). Bus factor = 1. But same developer maintains Uptime Kuma successfully. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

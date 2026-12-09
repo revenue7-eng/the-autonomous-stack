@@ -67,7 +67,7 @@ Plex is the most popular media server — and a perfect example of A1: you host 
 
 ## Trajectory
 
-**Direction: closing.**
+**Direction: closing**
 
 Plex has been steadily increasing cloud dependencies and moving features behind Plex Pass. Authentication has always required Plex servers. Ad-supported free streaming was added (shifting focus from personal media server to content platform). API restrictions have increased. The trend is clear: Plex is moving from a media server you run toward a media platform you use.
 
@@ -75,10 +75,10 @@ Plex has been steadily increasing cloud dependencies and moving features behind 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary; server source closed. Direction unchanged. |
-| Feature gating | ⚠️ | Free features increasingly require Plex Pass; ad-supported content added without user control. |
-| Self-hosting | ⚠️ | Authentication still requires Plex's servers; offline operation is degraded. |
-| Governance | ⚠️ | Fully corporate-controlled; no community input into direction. |
+| License | ➖ | Proprietary; server source closed. Direction unchanged. |
+| Feature gating | ⚠️ | Remote streaming of personal media moved from free to Plex Pass or Remote Watch Pass (April 2025, enforced across apps through 2026). |
+| Self-hosting | ➖ | Authentication still requires Plex's servers; offline operation is degraded. |
+| Governance | ➖ | Fully corporate-controlled; no community input into direction. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

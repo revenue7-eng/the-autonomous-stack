@@ -86,7 +86,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Wallabag has been consistently maintained since 2013. French open-source project with steady development. No signs of commercialization. The hosted service (wallabag.it) funds development without restricting self-hosting.
 
@@ -94,10 +94,10 @@ Wallabag has been consistently maintained since 2013. French open-source project
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, unchanged since inception. |
-| Feature gating | ✅ | No paid tier for self-hosted. Hosted service is optional. |
-| Self-hosting | ✅ | Docker, native PHP, well documented. |
-| Governance | ✅ | Community-driven, multiple maintainers. Healthy project. |
+| License | ➖ | MIT, unchanged since inception. |
+| Feature gating | ➖ | No paid tier for self-hosted. Hosted service is optional. |
+| Self-hosting | ➖ | Docker, native PHP, well documented. |
+| Governance | ➖ | Community-driven, multiple maintainers. Healthy project. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

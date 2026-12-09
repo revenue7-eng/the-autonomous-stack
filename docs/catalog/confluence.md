@@ -82,10 +82,10 @@ Server edition discontinued February 2024. Cloud is the default. Data Center exi
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary. Server edition discontinued. |
-| Feature gating | ⚠️ | Per-user pricing. Advanced features behind premium tiers. Marketplace apps add recurring costs. |
-| Self-hosting | ⚠️ | Data Center available but expensive. Cloud strongly pushed. Server no longer an option. |
-| Governance | ⚠️ | Public company (Atlassian). Decisions driven by revenue optimization. |
+| License | ➖ | Proprietary. Server edition discontinued. |
+| Feature gating | ➖ | Per-user pricing. Advanced features behind premium tiers. Marketplace apps add recurring costs. |
+| Self-hosting | ⚠️ | Server edition reached end of support in February 2024; only the costly Data Center edition remains for self-hosting. |
+| Governance | ➖ | Public company (Atlassian). Decisions driven by revenue optimization. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

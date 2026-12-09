@@ -81,7 +81,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Mature, focused tool. Apache-2.0 licensed. Does one thing well. Active community, regular releases.
 
@@ -89,9 +89,9 @@ Mature, focused tool. Apache-2.0 licensed. Does one thing well. Active community
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Single binary or Docker. Minimal resources. |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Single binary or Docker. Minimal resources. |
 | Governance | ➖ | Community maintained. Multiple contributors. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

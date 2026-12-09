@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "Gmail"
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "communication/email"
@@ -73,7 +73,9 @@ Gmail is the baseline A0/T0 in the email category. It works well, it's free, and
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Gmail's core functionality is stable, but Google increasingly integrates AI features that process email content on their servers. Workspace pricing has increased. Smart Compose, Smart Reply, and AI summarization require cloud processing of your email content. The trend is toward deeper integration, not user independence.
 
@@ -81,10 +83,10 @@ Gmail's core functionality is stable, but Google increasingly integrates AI feat
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary. Closed source. No change. |
-| Feature gating | ⚠️ | AI features and increased storage behind paid tiers. Free tier storage shared across services. |
-| Self-hosting | ⚠️ | No self-hosting option. Never offered. |
-| Governance | ⚠️ | Corporate-governed. Terms of service can change unilaterally. |
+| License | ➖ | Proprietary. Closed source. No change. |
+| Feature gating | ➖ | AI features and increased storage behind paid tiers. Free tier storage shared across services. |
+| Self-hosting | ➖ | No self-hosting option. Never offered. |
+| Governance | ➖ | Corporate-governed. Terms of service can change unilaterally. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

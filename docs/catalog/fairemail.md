@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "FairEmail"
+trajectory: "stable"
 category: "communication/email"
 status: "stable"
 license: "GPL-3.0"
@@ -74,10 +75,10 @@ Maintained by single developer (M66B). Very active development. Some concern abo
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ⚠️ | Some pro features require Play Store purchase, but F-Droid version is fully functional. |
-| Self-hosting | ✅ | Client app — nothing to host. |
-| Governance | ⚠️ | Single maintainer. Bus factor risk. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | Some pro features require Play Store purchase, but F-Droid version is fully functional. |
+| Self-hosting | ➖ | Client app — nothing to host. |
+| Governance | ➖ | Single maintainer. Bus factor risk. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

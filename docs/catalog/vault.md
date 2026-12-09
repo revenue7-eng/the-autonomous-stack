@@ -97,7 +97,7 @@ Start with: vault server -config=config.hcl
 
 ## Trajectory
 
-**Direction: closing.**
+**Direction: closing**
 
 In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — not an OSI-approved open-source licence. In 2024, IBM acquired HashiCorp. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
 
@@ -105,8 +105,8 @@ In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — no
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | MPL-2.0 → BSL 1.1 in August 2023. BSL is not OSI-approved; restricts competing commercial use. |
-| Feature gating | ⚠️ | Enterprise features (namespaces, HSM support, advanced auth) have always been gated; trend continues. |
+| License | ➖ | MPL-2.0 → BSL 1.1 in August 2023, outside the 3-year window; the result is reflected in T1. |
+| Feature gating | ➖ | Enterprise features (namespaces, HSM support, advanced auth) have always been gated; trend continues. |
 | Self-hosting | ➖ | Self-hosting still works; no cloud dependency introduced. |
 | Governance | ⚠️ | IBM acquired HashiCorp in 2024; community fork (OpenBao) created in response. |
 

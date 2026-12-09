@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "1Password"
@@ -67,7 +67,9 @@ Cannot be self-hosted. Operates entirely on 1Password's infrastructure. Clients 
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 1Password has moved steadily toward deeper cloud integration. The product requires an active subscription to access the vault — there is no perpetual license or local-only mode. The company raised $620M in 2021 and is focused on enterprise B2B growth. Individual users are a declining priority. The 1PUX export format is proprietary and requires tooling to convert.
 
@@ -75,10 +77,10 @@ Cannot be self-hosted. Operates entirely on 1Password's infrastructure. Clients 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary; subscription required; no perpetual option |
-| Feature gating | ⚠️ | Team/Business features behind higher-tier subscriptions |
-| Self-hosting | ⚠️ | No self-hosting path exists or is planned |
-| Governance | ⚠️ | VC-backed ($620M raised 2021); enterprise B2B pivot |
+| License | ➖ | Proprietary; subscription required; no perpetual option |
+| Feature gating | ➖ | Team/Business features behind higher-tier subscriptions |
+| Self-hosting | ➖ | No self-hosting path exists or is planned |
+| Governance | ➖ | VC-backed ($620M raised 2021); enterprise B2B pivot |
 
 ---
 

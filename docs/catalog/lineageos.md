@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "LineageOS"
+trajectory: "stable"
 category: "compute/os"
 status: "stable"
 license: "Apache-2.0"
@@ -75,10 +76,10 @@ Over a decade of continuous development. Largest custom ROM community. Volunteer
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged since CyanogenMod. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Nothing to host. |
-| Governance | ✅ | Community-governed. Multiple maintainers per device. |
+| License | ➖ | Apache-2.0, unchanged since CyanogenMod. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Nothing to host. |
+| Governance | ➖ | Community-governed. Multiple maintainers per device. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

@@ -83,7 +83,7 @@ sudo ufw enable
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Debian has been community-governed since 1993. No corporation controls it. The Debian Social Contract and DFSG (Debian Free Software Guidelines) are constitutional documents that bind the project to free software principles. This is the most stable trajectory in the entire TAS catalog.
 
@@ -91,10 +91,10 @@ Debian has been community-governed since 1993. No corporation controls it. The D
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | DFSG-compliant only. Non-free is separate repository, disabled by default. 30+ years unchanged. |
-| Feature gating | ✅ | No paid tier. No commercial version. No enterprise edition. |
-| Self-hosting | ✅ | The definition of self-hosted. |
-| Governance | ✅ | Elected project leader. Constitutional governance. No corporate owner. |
+| License | ➖ | DFSG-compliant only. Non-free is separate repository, disabled by default. 30+ years unchanged. |
+| Feature gating | ➖ | No paid tier. No commercial version. No enterprise edition. |
+| Self-hosting | ➖ | The definition of self-hosted. |
+| Governance | ➖ | Elected project leader. Constitutional governance. No corporate owner. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

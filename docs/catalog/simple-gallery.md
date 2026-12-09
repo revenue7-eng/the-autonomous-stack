@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Simple Gallery"
+trajectory: "stable"
 category: "applications/photos"
 status: "stable"
 license: "GPL-3.0"
@@ -66,15 +67,17 @@ Install from F-Droid (search "Fossify Gallery" — the maintained fork).
 
 ---
 ## Trajectory
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Original Simple Mobile Tools was acquired by ZipoApps in 2023. Community forked to Fossify. The Fossify fork is actively maintained under GPL-3.0.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0. Fork preserved the license. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app — nothing to host. |
-| Governance | ⚠️ | Original sold; Fossify fork is community-governed. Use Fossify. |
+| License | ➖ | GPL-3.0. Fork preserved the license. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app — nothing to host. |
+| Governance | ➖ | Original sold to ZipoApps in December 2023, just before the window; the Fossify fork scored here is community-governed. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

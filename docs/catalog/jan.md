@@ -1,5 +1,6 @@
 ---
 title: "Jan"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -68,7 +69,9 @@ Applications layer: desktop client for local inference. Open-source alternative 
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 AGPL-3.0 licensed. Active development by Homebrew Computer Company. Growing community. No paid tier. Edge computing focus.
 
@@ -76,10 +79,10 @@ AGPL-3.0 licensed. Active development by Homebrew Computer Company. Growing comm
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | AGPL-3.0. Strong copyleft. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Desktop app, fully offline. |
-| Governance | ⚠️ | Corporate-backed (Homebrew Computer Company). Open source. |
+| License | ➖ | AGPL-3.0. Strong copyleft. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Desktop app, fully offline. |
+| Governance | ➖ | Corporate-backed (Homebrew Computer Company). Open source. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

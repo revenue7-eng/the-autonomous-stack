@@ -98,7 +98,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Uptime Kuma is MIT licenced, maintained by a single primary author (louislam) with a large community of contributors. No commercial entity, no enterprise tier, no cloud service. Rapid development since 2021. Single-maintainer dependency is the main governance risk.
 
@@ -106,9 +106,9 @@ Uptime Kuma is MIT licenced, maintained by a single primary author (louislam) wi
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT; no changes since launch. |
-| Feature gating | ✅ | No paid tier; all features free. |
-| Self-hosting | ✅ | Self-hosting only; no cloud component. |
+| License | ➖ | MIT; no changes since launch. |
+| Feature gating | ➖ | No paid tier; all features free. |
+| Self-hosting | ➖ | Self-hosting only; no cloud component. |
 | Governance | ➖ | Single primary maintainer (louislam); active community; no foundation backing. Bus-factor risk. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

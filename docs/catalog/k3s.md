@@ -90,7 +90,7 @@ For air‑gapped environments, use the offline installation guide.
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 K3s is an official CNCF project, donated by Rancher Labs (now SUSE) to the community. Apache-2.0 licenced. CNCF governance provides structural protection against unilateral corporate decisions. The project is widely adopted and has multiple corporate contributors beyond SUSE.
 
@@ -98,10 +98,10 @@ K3s is an official CNCF project, donated by Rancher Labs (now SUSE) to the commu
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0; CNCF project with governance protections. |
+| License | ➖ | Apache-2.0; CNCF project with governance protections. |
 | Feature gating | ➖ | No enterprise tier; SUSE offers paid support but not feature gating. |
-| Self-hosting | ✅ | Designed specifically for edge/self-hosted deployments. |
-| Governance | ✅ | CNCF governance; multiple corporate contributors; not SUSE-controlled. |
+| Self-hosting | ➖ | Designed specifically for edge/self-hosted deployments. |
+| Governance | ➖ | CNCF governance; multiple corporate contributors; not SUSE-controlled. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

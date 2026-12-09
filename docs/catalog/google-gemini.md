@@ -1,5 +1,6 @@
 ---
 title: "Google Gemini"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -68,7 +69,9 @@ Cloud-hosted compute/inference. All processing on Google infrastructure. Deep in
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Gemini API is proprietary and cloud-locked. Pricing competitive but ecosystem-integrated — the more you use Google services, the deeper the lock-in. Gemma (open-weight) exists but is a separate, smaller product line.
 
@@ -76,10 +79,10 @@ Gemini API is proprietary and cloud-locked. Pricing competitive but ecosystem-in
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Proprietary. Gemma is open, Gemini is not. |
-| Feature gating | ⚠️ | Free tier limited. Best models behind paid API/subscription. |
-| Self-hosting | ⚠️ | No self-hosted option for Gemini. Gemma is self-hostable. |
-| Governance | ⚠️ | Google controls everything. |
+| License | ➖ | Proprietary. Gemma is open, Gemini is not. |
+| Feature gating | ➖ | Free tier limited. Best models behind paid API/subscription. |
+| Self-hosting | ➖ | No self-hosted option for Gemini. Gemma is self-hostable. |
+| Governance | ➖ | Google controls everything. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

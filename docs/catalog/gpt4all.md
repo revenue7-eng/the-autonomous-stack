@@ -1,5 +1,6 @@
 ---
 title: "GPT4All"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -68,7 +69,9 @@ Applications layer: desktop client for local inference with RAG. Differentiator 
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 MIT licensed. Backed by Nomic AI (also behind Nomic Embed). Active development. LocalDocs feature expanding. No paid tier for the desktop app.
 
@@ -76,10 +79,10 @@ MIT licensed. Backed by Nomic AI (also behind Nomic Embed). Active development. 
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT. No changes. |
-| Feature gating | ✅ | Desktop app fully free. |
-| Self-hosting | ✅ | One-click installer. CPU-optimized. |
-| Governance | ⚠️ | Corporate-backed (Nomic AI). Open source. |
+| License | ➖ | MIT. No changes. |
+| Feature gating | ➖ | Desktop app fully free. |
+| Self-hosting | ➖ | One-click installer. CPU-optimized. |
+| Governance | ➖ | Corporate-backed (Nomic AI). Open source. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

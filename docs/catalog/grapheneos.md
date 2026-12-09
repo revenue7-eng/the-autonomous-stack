@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "GrapheneOS"
+trajectory: "stable"
 category: "compute/os"
 status: "stable"
 license: "MIT"
@@ -73,15 +74,17 @@ No server deployment required.
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development. Expanding Pixel device support with each release. Growing community. Funded by donations. No commercial pressure.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT and various open-source licenses. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Nothing to host — it's an OS. |
-| Governance | ✅ | GrapheneOS Foundation. Community-driven. |
+| License | ➖ | MIT and various open-source licenses. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Nothing to host — it's an OS. |
+| Governance | ➖ | GrapheneOS Foundation. Community-driven. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

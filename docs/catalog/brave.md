@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Brave"
+trajectory: "stable"
 category: "mobile/browser"
 status: "stable"
 license: "MPL-2.0"
@@ -68,15 +69,17 @@ Install from brave.com or Play Store. Disable Brave Rewards for maximum autonomy
 
 ---
 ## Trajectory
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development. Growing user base. But crypto/BAT integration and Chromium dependency create structural tensions with autonomy goals.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MPL-2.0. |
-| Feature gating | ✅ | Core features free. Rewards optional. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ⚠️ | Brave Software Inc. VC-funded. Crypto business model. |
+| License | ➖ | MPL-2.0. |
+| Feature gating | ➖ | Core features free. Rewards optional. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Brave Software Inc. VC-funded. Crypto business model. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

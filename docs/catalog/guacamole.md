@@ -88,7 +88,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Apache Software Foundation project since 2016. ASF governance ensures community control. Steady development, no commercial pressure, no feature gating. The definition of stable open source.
 
@@ -96,10 +96,10 @@ Apache Software Foundation project since 2016. ASF governance ensures community 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, ASF project. Immutable. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker or manual install. Well documented. |
-| Governance | ✅ | Apache Software Foundation. Community-governed. |
+| License | ➖ | Apache-2.0, ASF project. Immutable. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker or manual install. Well documented. |
+| Governance | ➖ | Apache Software Foundation. Community-governed. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

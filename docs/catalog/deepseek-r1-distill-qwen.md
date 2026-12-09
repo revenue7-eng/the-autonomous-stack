@@ -1,5 +1,6 @@
 ---
 title: "DeepSeek-R1-Distill-Qwen"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -79,7 +80,9 @@ _Note: in Ollama, the `1.5b / 7b / 14b / 32b` tags are Qwen-based. The `8b` and 
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 The distilled weights are cleanly and permissively licensed (MIT + Apache). Trajectory is marked mixed at the family level because the parent DeepSeek project's hosted API and governance carry the caveats noted on the [full R1 card](deepseek-r1.md) — not because of anything in these weights.
 
@@ -87,10 +90,10 @@ The distilled weights are cleanly and permissively licensed (MIT + Apache). Traj
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT weights, Apache 2.0 base. Both OSI-approved. |
-| Feature gating | ✅ | Open weights, all Qwen sizes. |
-| Self-hosting | ✅ | Ollama, vLLM, llama.cpp compatible. |
-| Governance | ⚠️ | Parent project: corporate, Chinese regulatory environment. |
+| License | ➖ | MIT weights, Apache 2.0 base. Both OSI-approved. |
+| Feature gating | ➖ | Open weights, all Qwen sizes. |
+| Self-hosting | ➖ | Ollama, vLLM, llama.cpp compatible. |
+| Governance | ➖ | Parent project: corporate, Chinese regulatory environment. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

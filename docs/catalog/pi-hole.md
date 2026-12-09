@@ -87,7 +87,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Pi-hole is EUPL-1.2 licenced and community-governed. Development continues actively. No corporate ownership, no enterprise tier, no cloud service. The project has been stable and consistent since 2014.
 
@@ -95,9 +95,9 @@ Pi-hole is EUPL-1.2 licenced and community-governed. Development continues activ
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | EUPL-1.2; no changes since launch. |
-| Feature gating | ✅ | No paid tier; all features free. |
-| Self-hosting | ✅ | Self-hosting only; local DNS by design. |
+| License | ➖ | EUPL-1.2; no changes since launch. |
+| Feature gating | ➖ | No paid tier; all features free. |
+| Self-hosting | ➖ | Self-hosting only; local DNS by design. |
 | Governance | ➖ | Small core team; community active; no formal foundation but stable governance in practice. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

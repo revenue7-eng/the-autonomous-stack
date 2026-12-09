@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Aegis Authenticator"
+trajectory: "stable"
 category: "security/2fa"
 status: "stable"
 license: "GPL-3.0"
@@ -70,10 +71,10 @@ Mature, well-maintained. Android only (no iOS). Active development with regular 
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Nothing to host. |
-| Governance | ✅ | Beem Development. Open community. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Nothing to host. |
+| Governance | ➖ | Beem Development. Open community. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

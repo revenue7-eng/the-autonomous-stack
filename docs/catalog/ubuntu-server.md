@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: ["docker"]
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -79,7 +79,9 @@ sudo apt-mark hold snapd
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Ubuntu Server itself is open source and functional. But Canonical is increasingly adding commercial friction: Snap packages (forced for some core tools, auto-update, phone home), Ubuntu Pro nag messages, telemetry. The OS works perfectly without these — but removing them takes effort that shouldn't be necessary.
 
@@ -87,10 +89,10 @@ Ubuntu Server itself is open source and functional. But Canonical is increasingl
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Core OS remains open source. |
-| Feature gating | ⚠️ | Ubuntu Pro gates extended security updates (ESM) behind subscription. Livepatch requires Pro. |
-| Self-hosting | ⚠️ | Snap Store is centralized and proprietary. No self-hosted Snap Store. Firefox, Chromium, LXD forced to Snap. |
-| Governance | ⚠️ | Canonical Ltd. controls direction. Community input limited. Snap decisions overrode community objections. |
+| License | ➖ | Core OS remains open source. |
+| Feature gating | ➖ | Ubuntu Pro gates extended security updates (ESM) behind subscription. Livepatch requires Pro. |
+| Self-hosting | ➖ | Snap Store is centralized and proprietary. No self-hosted Snap Store. Firefox, Chromium, LXD forced to Snap. |
+| Governance | ➖ | Canonical Ltd. controls direction. Community input limited. Snap decisions overrode community objections. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

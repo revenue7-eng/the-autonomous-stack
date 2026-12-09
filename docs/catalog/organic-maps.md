@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Organic Maps"
+trajectory: "stable"
 category: "mobile/navigation"
 status: "stable"
 license: "Apache-2.0"
@@ -65,15 +66,17 @@ Install from F-Droid, App Store, or Play Store. Download maps. Navigate.
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development. Growing community. Clean fork of Maps.me with ethical foundation. No ads, no tracking. Funded by donations.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | All features free on all platforms. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ✅ | Community-governed. Multiple core contributors. |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | All features free on all platforms. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Community-governed. Multiple core contributors. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

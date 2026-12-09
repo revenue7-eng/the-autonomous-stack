@@ -146,16 +146,16 @@ For production, use PostgreSQL or MariaDB instead of SQLite.
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Nextcloud has consistently maintained its open-source commitment since forking from ownCloud in 2016. AGPL-3.0 ensures modifications must be shared. Nextcloud GmbH monetises through enterprise support contracts, not by closing features.
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since fork in 2016; no changes. |
+| License | ➖ | AGPL-3.0 since fork in 2016; no changes. |
 | Feature gating | ➖ | Enterprise apps exist but core functionality is fully open. No regression. |
-| Self-hosting | ✅ | Self-hosting is the primary use case; documentation improving. |
-| Governance | ✅ | Active community; Nextcloud GmbH supports but doesn't gate community edition. |
+| Self-hosting | ➖ | Self-hosting is the primary use case; documentation improving. |
+| Governance | ➖ | Active community; Nextcloud GmbH supports but doesn't gate community edition. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

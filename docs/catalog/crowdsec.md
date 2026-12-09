@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -83,7 +83,9 @@ services:
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 CrowdSec Security Engine is MIT licensed and actively developed. The core detection and local blocking are fully open source. However, the company is building a paid ecosystem around the open-source core: premium blocklists, Console features, and enterprise support tiers. The crowdsourced model inherently creates a dependency on CrowdSec's infrastructure.
 
@@ -91,8 +93,8 @@ CrowdSec Security Engine is MIT licensed and actively developed. The core detect
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT for Security Engine and Hub scenarios; unchanged. |
-| Feature gating | ⚠️ | Premium blocklists, advanced Console features, and priority support behind paid plans. |
+| License | ➖ | MIT for Security Engine and Hub scenarios; unchanged. |
+| Feature gating | ➖ | Premium blocklists, advanced Console features, and priority support behind paid plans. |
 | Self-hosting | ➖ | Engine is fully self-hostable. But full value requires CAPI connection — by design. |
 | Governance | ➖ | Corporate-controlled; open source contributions accepted but roadmap is commercial. |
 

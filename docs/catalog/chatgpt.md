@@ -1,5 +1,6 @@
 ---
 title: "ChatGPT"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -78,7 +79,9 @@ No self-hosted option exists.
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 OpenAI started as a non-profit research lab committed to open AI. GPT-2 was released with open weights. Since then: GPT-3, GPT-4, o1, o3 — all proprietary. Corporate restructuring from non-profit to capped-profit. Increasing prices, feature gating behind Plus/Pro/Team/Enterprise tiers.
 
@@ -86,10 +89,10 @@ OpenAI started as a non-profit research lab committed to open AI. GPT-2 was rele
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Proprietary. Moved from open (GPT-2) to fully closed. |
-| Feature gating | ⚠️ | Free tier increasingly limited. Best models behind $20+/month subscription. |
-| Self-hosting | ⚠️ | No self-hosted option. API-only access with rate limits and content policies. |
-| Governance | ⚠️ | Corporate-controlled. Board drama. No community governance. |
+| License | ➖ | Proprietary. Moved from open (GPT-2) to fully closed. |
+| Feature gating | ✅ | Text chat limits removed for the free tier in August 2026, previously a paid-tier advantage. Image, file and voice limits remain. |
+| Self-hosting | ➖ | No self-hosted option. API-only access with rate limits and content policies. |
+| Governance | ➖ | Corporate-controlled. Board drama. No community governance. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

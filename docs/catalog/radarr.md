@@ -83,7 +83,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Part of the *arr ecosystem. Actively maintained, GPL-3.0, regular releases. Community-driven development with a clear scope.
 
@@ -91,10 +91,10 @@ Part of the *arr ecosystem. Actively maintained, GPL-3.0, regular releases. Comm
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker-first, well documented. |
-| Governance | ✅ | Community-driven, multiple maintainers. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker-first, well documented. |
+| Governance | ➖ | Community-driven, multiple maintainers. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

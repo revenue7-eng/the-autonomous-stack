@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Logseq"
@@ -62,7 +62,9 @@ Applications layer. Personal knowledge management with graph structure. Fully lo
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 In 2023–2024 Logseq announced a major architectural shift — a new "DB version" moving from plain Markdown files to a proprietary database format. This split the community: the DB version offers better performance but breaks the plain-file philosophy that made Logseq attractive. The sync backend for DB version is not self-hostable. The current file-based version remains AGPL-3.0 and functional, but its long-term maintenance status is uncertain as development focus shifts to DB.
 
@@ -70,10 +72,10 @@ In 2023–2024 Logseq announced a major architectural shift — a new "DB versio
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0; no changes to current version |
-| Feature gating | ⚠️ | DB version introduces closed sync; new features going to DB version only |
+| License | ➖ | AGPL-3.0; no changes to current version |
+| Feature gating | ➖ | New paid sync for the DB version; the open core keeps all existing features. |
 | Self-hosting | ➖ | Current file version: fully self-hosted. DB version sync: not self-hostable |
-| Governance | ⚠️ | VC-backed; DB version direction driven by commercial interests; community split |
+| Governance | ➖ | VC-backed (Logseq Inc.). DB and Markdown versions are being merged into one open-source app. |
 
 ---
 

@@ -1,5 +1,6 @@
 ---
 title: "Midjourney"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -66,7 +67,9 @@ Cloud-hosted compute/inference: image generation. All processing on Midjourney s
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Started Discord-only, now web app — but still cloud-locked. Subscription price increasing. Content policies tightening. No open model. No API for third-party integration. Increasingly walled garden.
 
@@ -74,10 +77,10 @@ Started Discord-only, now web app — but still cloud-locked. Subscription price
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Proprietary. No open alternative from Midjourney. |
-| Feature gating | ⚠️ | Free tier effectively eliminated. Paid tiers increasing. |
-| Self-hosting | ⚠️ | No self-hosted option. No API. |
-| Governance | ⚠️ | Single company. No community input on direction. |
+| License | ➖ | Proprietary. No open alternative from Midjourney. |
+| Feature gating | ➖ | Free tier effectively eliminated. Paid tiers increasing. |
+| Self-hosting | ➖ | No self-hosted option. No API. |
+| Governance | ➖ | Single company. No community input on direction. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

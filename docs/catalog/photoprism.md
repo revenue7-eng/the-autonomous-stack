@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "PhotoPrism"
@@ -82,7 +82,9 @@ services:
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 PhotoPrism is AGPL-3.0 and self-hosting is a first-class use case. However, the project introduced PhotoPrism+ in 2022 — a paid tier with additional features (expandable library limit, priority support). The core remains open. Watch for more features migrating to the paid tier over time.
 
@@ -90,9 +92,9 @@ PhotoPrism is AGPL-3.0 and self-hosting is a first-class use case. However, the 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since launch; no changes |
-| Feature gating | ⚠️ | PhotoPrism+ introduced 2022; some features require paid activation |
-| Self-hosting | ✅ | Self-hosting is the primary use case; docs actively maintained |
+| License | ➖ | AGPL-3.0 since launch; no changes |
+| Feature gating | ➖ | PhotoPrism+ introduced 2022; some features require paid activation |
+| Self-hosting | ➖ | Self-hosting is the primary use case; docs actively maintained |
 | Governance | ➖ | Small team; primary maintainer drives direction; no foundation |
 
 ---

@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -80,7 +80,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Actual was originally a paid SaaS product. The creator open-sourced it in 2022 under MIT license. Community-driven development has accelerated since. More features, more contributors, regular releases.
 
@@ -88,10 +90,10 @@ Actual was originally a paid SaaS product. The creator open-sourced it in 2022 u
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT. Was proprietary, now fully open. Trajectory reversal. |
-| Feature gating | ✅ | No paid tier. Everything is free. |
-| Self-hosting | ✅ | Docker-first, local-first architecture. Self-hosting is the primary use case. |
-| Governance | ✅ | Community-driven. Multiple active maintainers. Healthy contributor base. |
+| License | ➖ | MIT. Was proprietary, now fully open. Trajectory reversal. |
+| Feature gating | ➖ | No paid tier. Everything is free. |
+| Self-hosting | ➖ | Docker-first, local-first architecture. Self-hosting is the primary use case. |
+| Governance | ➖ | Community-driven. Multiple active maintainers. Healthy contributor base. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

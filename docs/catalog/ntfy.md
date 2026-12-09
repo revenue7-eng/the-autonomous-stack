@@ -88,7 +88,7 @@ curl -d "Backup complete" http://your-server:2586/alerts
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 ntfy has been consistently maintained by a single developer with a clear vision: simple, self-hostable notifications. The dual license (Apache 2.0 / GPL 2.0) is maximally permissive. Paid plans exist for the hosted service but do not gate any self-hosted features.
 
@@ -96,10 +96,10 @@ ntfy has been consistently maintained by a single developer with a clear vision:
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Dual Apache 2.0 / GPL 2.0. No changes. |
-| Feature gating | ✅ | All features available in self-hosted version. Paid plans are for hosted service only. |
-| Self-hosting | ✅ | First-class self-hosting support. Single binary or Docker. |
-| Governance | ⚠️ | Single maintainer (binwiederhier). Bus factor = 1. |
+| License | ➖ | Dual Apache 2.0 / GPL 2.0. No changes. |
+| Feature gating | ➖ | All features available in self-hosted version. Paid plans are for hosted service only. |
+| Self-hosting | ➖ | First-class self-hosting support. Single binary or Docker. |
+| Governance | ➖ | Single maintainer (binwiederhier). Bus factor = 1. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

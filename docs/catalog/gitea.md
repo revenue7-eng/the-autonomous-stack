@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -85,7 +85,9 @@ services:
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Gitea was community-driven until 2022 when Gitea Ltd. was created as a for-profit company, transferring the domain and trademark from the community. This triggered the Forgejo fork (under Codeberg e.V., a non-profit). Gitea remains MIT-licensed and functional, but governance is now corporate. For new deployments, Forgejo is recommended due to its non-profit governance model.
 
@@ -93,10 +95,10 @@ Gitea was community-driven until 2022 when Gitea Ltd. was created as a for-profi
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, unchanged. |
-| Feature gating | ⚠️ | Gitea Ltd. developing commercial cloud features. Self-hosted version still full-featured. |
-| Self-hosting | ✅ | Easy to deploy, lightweight, well documented. |
-| Governance | ⚠️ | For-profit company (Gitea Ltd.) controls direction. Community forked to Forgejo in response. |
+| License | ➖ | MIT, unchanged. |
+| Feature gating | ➖ | Gitea Ltd. developing commercial cloud features. Self-hosted version still full-featured. |
+| Self-hosting | ➖ | Easy to deploy, lightweight, well documented. |
+| Governance | ➖ | For-profit company (Gitea Ltd.) controls direction. Community forked to Forgejo in response. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

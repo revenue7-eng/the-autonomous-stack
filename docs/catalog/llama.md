@@ -1,5 +1,6 @@
 ---
 title: "Llama"
+trajectory: "closing"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -85,10 +86,10 @@ Llama popularized open weights, but the license has tightened over time (the EU 
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Llama Community License — non-OSI; MAU cap, competitor & training bans. |
-| Feature gating | ⚠️ | EU-domiciled parties excluded from multimodal models (since 3.2). |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, llama.cpp, SGLang. |
-| Governance | ⚠️ | Meta controls terms; reported pivot toward closed models. |
+| License | ⚠️ | Llama Community License, non-OSI. Llama 3.2 terms (September 2024) exclude EU-domiciled parties from the multimodal models. |
+| Feature gating | ➖ | No features moved between tiers. The EU exclusion is a license term, recorded under License. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp, SGLang. |
+| Governance | ➖ | Meta controls terms; reported pivot toward closed models. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

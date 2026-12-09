@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "opening"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Woodpecker CI"
@@ -93,7 +93,9 @@ volumes:
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Woodpecker was created as a community fork of Drone CI after Harness acquired it in 2021 and began moving it toward a commercial model. Apache-2.0 licensed, community-governed, no corporate control. The project has grown rapidly since its fork with an active contributor base. A clear example of the open-source ecosystem self-correcting after a vendor lock-in attempt.
 
@@ -101,10 +103,10 @@ Woodpecker was created as a community fork of Drone CI after Harness acquired it
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0; forked to preserve open governance |
-| Feature gating | ✅ | No paid tier; all features available |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
-| Governance | ✅ | Community-governed; no corporate control; active contributors |
+| License | ➖ | Apache-2.0; forked to preserve open governance |
+| Feature gating | ➖ | No paid tier; all features available |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
+| Governance | ➖ | Community-governed; no corporate control; active contributors |
 
 ---
 

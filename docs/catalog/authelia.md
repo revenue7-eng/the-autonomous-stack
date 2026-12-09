@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: ["redis"]
 depended_by: []
 critical_criteria: ["Pause", "Recoverability"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -82,7 +82,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Authelia has grown significantly as the lightweight alternative to heavy identity providers. Apache-2.0, active development, growing feature set without complexity bloat. OpenID Connect support added, making it a viable SSO provider.
 
@@ -90,10 +92,10 @@ Authelia has grown significantly as the lightweight alternative to heavy identit
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Single binary or Docker. Minimal resource usage. |
-| Governance | ✅ | Community-driven, multiple maintainers. |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Single binary or Docker. Minimal resource usage. |
+| Governance | ➖ | Community-driven, multiple maintainers. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

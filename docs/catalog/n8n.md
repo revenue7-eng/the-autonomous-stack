@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "n8n"
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "applications/automation"
@@ -87,7 +87,9 @@ Runs on ~256 MB RAM for basic workflows. PostgreSQL recommended for production.
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 n8n changed from Apache-2.0 to Sustainable Use License in 2022 — a significant closing signal. However: source remains fully available, selfhosting for personal/internal use is free, and development is very active (106K+ stars, regular releases). The company offers n8n Cloud as paid SaaS. Commercial selfhosting requires paid license. The license change is worth noting but hasn't affected the selfhosted experience for most users.
 
@@ -95,9 +97,9 @@ n8n changed from Apache-2.0 to Sustainable Use License in 2022 — a significant
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Changed from Apache-2.0 to Sustainable Use License (2022). Source-available but not OSI-approved. |
+| License | ➖ | Changed from Apache-2.0 to Sustainable Use License (2022). Source-available but not OSI-approved. |
 | Feature gating | ➖ | All features available in selfhosted. Cloud version is paid alternative, not gated features. |
-| Self-hosting | ✅ | Selfhosting is fully supported and documented. Primary deployment model for community. |
+| Self-hosting | ➖ | Selfhosting is fully supported and documented. Primary deployment model for community. |
 | Governance | ➖ | VC-backed company (n8n GmbH, Berlin). Active community. License change was controversial but stable since. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

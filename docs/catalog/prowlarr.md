@@ -80,7 +80,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Built by the *arr team as the official replacement for Jackett. GPL-3.0, actively maintained, growing indexer support.
 
@@ -88,10 +88,10 @@ Built by the *arr team as the official replacement for Jackett. GPL-3.0, activel
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker-first. |
-| Governance | ✅ | Part of *arr ecosystem, community-driven. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker-first. |
+| Governance | ➖ | Part of *arr ecosystem, community-driven. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

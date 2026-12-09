@@ -1,6 +1,6 @@
 ---
 title: "Qwen3.8-Max (open weights)"
-trajectory: "mixed"
+trajectory: "opening"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -89,7 +89,9 @@ Qwen3.8 models were reported to generate unrequested fetches to Alibaba Cloud st
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: opening**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Publishing Max-tier weights at all is an opening move: until this release the flagship existed only behind the API. The terms move the other way. Earlier open Qwen releases used Apache-2.0; the flagship weights arrived under a custom license with scale triggers, and with fewer features than the hosted version. Whether future Max-class releases keep this license is the signal to watch.
 
@@ -97,10 +99,10 @@ Publishing Max-tier weights at all is an opening move: until this release the fl
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Custom Qwen3.8-Max License with attribution and separate-license triggers. Not OSI-approved. |
-| Feature gating | ⚠️ | Open weights are text-only with a shorter context than the hosted Qwen3.8-Max. |
+| License | ✅ | Max tier moved from API-only to downloadable weights (August 2026) under the custom Qwen3.8-Max License: more permissive, still not OSI-approved. |
+| Feature gating | ➖ | Open weights are text-only with a shorter context than the hosted Qwen3.8-Max. |
 | Self-hosting | ✅ | Flagship weights downloadable for the first time; standard formats. |
-| Governance | ⚠️ | Corporate (Alibaba). Chinese regulatory environment. |
+| Governance | ➖ | Corporate (Alibaba). Chinese regulatory environment. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

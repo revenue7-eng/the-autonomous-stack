@@ -87,9 +87,9 @@ Bitwarden has been AGPL-3.0 since launch. The company monetises through Teams an
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since launch; no changes |
+| License | ➖ | AGPL-3.0 since launch; no changes |
 | Feature gating | ➖ | Enterprise features growing but community tier unchanged |
-| Self-hosting | ✅ | Self-hosting is a first-class supported deployment |
+| Self-hosting | ➖ | Self-hosting is a first-class supported deployment |
 | Governance | ➖ | Bitwarden Inc. controls direction; community contributions accepted |
 
 ---

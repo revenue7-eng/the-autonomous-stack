@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "opening"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Gitea Actions"
@@ -80,7 +80,9 @@ volumes:
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Gitea Actions is part of both Gitea and Forgejo — both community-governed projects with MIT/MIT licensing. GitHub Actions syntax compatibility is a deliberate choice to reduce vendor lock-in: your pipelines are portable. The act runner is developed in the open with active contributions.
 
@@ -88,10 +90,10 @@ Gitea Actions is part of both Gitea and Forgejo — both community-governed proj
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT; no changes |
-| Feature gating | ✅ | No paid tier; all features available |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
-| Governance | ✅ | Community-governed via Forgejo (Codeberg e.V.) and Gitea org |
+| License | ➖ | MIT; no changes |
+| Feature gating | ➖ | No paid tier; all features available |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
+| Governance | ➖ | Community-governed via Forgejo (Codeberg e.V.) and Gitea org |
 
 ---
 

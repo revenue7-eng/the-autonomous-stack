@@ -70,9 +70,9 @@ SQLite has been in Public Domain since its creation by D. Richard Hipp in 2000. 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Public Domain since 2000; irrevocable |
-| Feature gating | ✅ | No paid tier; no commercial entity |
-| Self-hosting | ✅ | Embedded library; no server |
+| License | ➖ | Public Domain since 2000; irrevocable |
+| Feature gating | ➖ | No paid tier; no commercial entity |
+| Self-hosting | ➖ | Embedded library; no server |
 | Governance | ➖ | Small core team (Hwaci); single maintainer risk; but Public Domain protects forever |
 
 ---

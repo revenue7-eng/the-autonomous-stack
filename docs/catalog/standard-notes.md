@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Standard Notes"
+trajectory: "closing"
 category: "applications/notes"
 status: "stable"
 license: "AGPL-3.0"
@@ -77,15 +78,17 @@ services:
 
 ---
 ## Trajectory
-**Direction: stable**
+**Direction: closing**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Sustainable business model (paid hosted plans). All code open-source. Acquired by Proton in 2024 — future direction to watch.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. |
-| Feature gating | ✅ | Self-hosted has all features. |
-| Self-hosting | ✅ | Server fully self-hostable. |
-| Governance | ⚠️ | Acquired by Proton. Watch for changes. |
+| License | ➖ | AGPL-3.0, unchanged. |
+| Feature gating | ➖ | Self-hosted has all features. |
+| Self-hosting | ➖ | Server fully self-hostable. |
+| Governance | ⚠️ | Acquired by Proton in 2024. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

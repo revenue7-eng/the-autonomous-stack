@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "NewPipe"
+trajectory: "stable"
 category: "applications/media"
 status: "stable"
 license: "GPL-3.0"
@@ -71,10 +72,10 @@ Active development. Occasional breakage when YouTube changes its API — typical
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ✅ | TeamNewPipe. Community-governed. Multiple contributors. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | TeamNewPipe. Community-governed. Multiple contributors. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

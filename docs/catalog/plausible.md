@@ -104,9 +104,9 @@ Plausible has been AGPL-3.0 since launch and has not changed its licensing or se
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since launch; no changes |
+| License | ➖ | AGPL-3.0 since launch; no changes |
 | Feature gating | ➖ | All features available in self-hosted; no enterprise tier |
-| Self-hosting | ✅ | Self-hosted docs actively maintained; Docker images updated regularly |
+| Self-hosting | ➖ | Self-hosted docs actively maintained; Docker images updated regularly |
 | Governance | ➖ | Small bootstrapped team; no VC pressure; single-company risk |
 
 ---

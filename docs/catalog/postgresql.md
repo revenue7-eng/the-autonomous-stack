@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "opening"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "PostgreSQL"
@@ -80,7 +80,9 @@ volumes:
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 PostgreSQL has been developed by the PostgreSQL Global Development Group (PGDG) since 1996 — a community of volunteers and companies with no single corporate controller. The PostgreSQL License is OSI-approved and permissive. No commercial entity can change the license or gate features. Development is active, with major releases annually. The gold standard for autonomous database infrastructure.
 
@@ -88,10 +90,10 @@ PostgreSQL has been developed by the PostgreSQL Global Development Group (PGDG) 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | PostgreSQL License (OSI-approved); unchanged since 1996 |
-| Feature gating | ✅ | No paid tier; all features in community edition |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
-| Governance | ✅ | PGDG community governance; no corporate control |
+| License | ➖ | PostgreSQL License (OSI-approved); unchanged since 1996 |
+| Feature gating | ➖ | No paid tier; all features in community edition |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
+| Governance | ➖ | PGDG community governance; no corporate control |
 
 ---
 

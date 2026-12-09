@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -92,7 +92,9 @@ services:
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Traefik is MIT licenced and widely adopted. Traefik Labs also develops Traefik Enterprise (closed-source) with advanced features. The open-source version remains functional and well-maintained. The risk is gradual migration of useful features to the enterprise edition — this has been a slow trend in recent releases.
 
@@ -101,8 +103,8 @@ Traefik is MIT licenced and widely adopted. Traefik Labs also develops Traefik E
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | MIT for OSS edition; unchanged. Enterprise edition is separate and proprietary. |
-| Feature gating | ⚠️ | Some advanced features (API management, OIDC, advanced routing) are enterprise-only. |
-| Self-hosting | ✅ | OSS self-hosting remains well-supported; no cloud dependency. |
+| Feature gating | ➖ | Some advanced features (API management, OIDC, advanced routing) are enterprise-only. |
+| Self-hosting | ➖ | OSS self-hosting remains well-supported; no cloud dependency. |
 | Governance | ➖ | Traefik Labs controls direction; community contributions accepted but roadmap is corporate-driven. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

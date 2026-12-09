@@ -84,7 +84,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 FreshRSS has been consistently maintained since 2013. Active development, regular releases, growing extension ecosystem. No signs of commercialization or feature gating.
 
@@ -92,10 +92,10 @@ FreshRSS has been consistently maintained since 2013. Active development, regula
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged since inception. |
-| Feature gating | ✅ | No paid tier. Everything is free. |
-| Self-hosting | ✅ | Docker, native PHP, extensive docs. |
-| Governance | ✅ | Multiple active maintainers. Healthy community contributions. |
+| License | ➖ | AGPL-3.0, unchanged since inception. |
+| Feature gating | ➖ | No paid tier. Everything is free. |
+| Self-hosting | ➖ | Docker, native PHP, extensive docs. |
+| Governance | ➖ | Multiple active maintainers. Healthy community contributions. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

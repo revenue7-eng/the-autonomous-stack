@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Neo Store"
+trajectory: "stable"
 category: "mobile/app-store"
 status: "stable"
 license: "GPL-3.0"
@@ -66,15 +67,17 @@ Install from F-Droid. Comes pre-configured with default F-Droid repository. Add 
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development. Growing as the preferred F-Droid client for users who want a modern UI. Community-driven.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ✅ | NeoApplications community. Open development. |
+| License | ➖ | GPL-3.0. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | NeoApplications community. Open development. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

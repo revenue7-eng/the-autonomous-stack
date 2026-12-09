@@ -1,5 +1,6 @@
 ---
 title: "vLLM"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -85,7 +86,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Apache-2.0 licensed. Started at UC Berkeley, now backed by venture funding (vLLM Inc). Rapidly growing community. De facto standard for production self-hosted LLM serving.
 
@@ -93,10 +96,10 @@ Apache-2.0 licensed. Started at UC Berkeley, now backed by venture funding (vLLM
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | Apache-2.0. No changes. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker and pip install. Active documentation. |
-| Governance | ⚠️ | Corporate-backed (vLLM Inc). Open source but venture-funded. |
+| License | ➖ | Apache-2.0. No changes. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker and pip install. Active documentation. |
+| Governance | ➖ | Corporate-backed (vLLM Inc). Open source but venture-funded. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

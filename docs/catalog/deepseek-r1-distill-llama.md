@@ -1,5 +1,6 @@
 ---
 title: "DeepSeek-R1-Distill-Llama"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -76,7 +77,9 @@ _If uncontested licensing matters to you, prefer the [Qwen-based distills](deeps
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Open weights, permissive intent — but the inherited Llama licensing creates a standing ambiguity that the distiller cannot resolve. Provenance flows downstream: the derivative cannot be cleaner than its base.
 
@@ -84,10 +87,10 @@ Open weights, permissive intent — but the inherited Llama licensing creates a 
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | MIT asserted over non-OSI Llama Community License — contested. |
-| Feature gating | ✅ | Open weights, 8B and 70B. |
-| Self-hosting | ✅ | Ollama, vLLM, llama.cpp compatible. |
-| Governance | ⚠️ | Parent project: corporate, Chinese regulatory environment; base governed by Meta. |
+| License | ➖ | MIT asserted over non-OSI Llama Community License — contested. |
+| Feature gating | ➖ | Open weights, 8B and 70B. |
+| Self-hosting | ➖ | Ollama, vLLM, llama.cpp compatible. |
+| Governance | ➖ | Parent project: corporate, Chinese regulatory environment; base governed by Meta. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

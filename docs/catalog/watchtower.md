@@ -91,7 +91,7 @@ Monitor only (notify without auto-updating):
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Watchtower is a mature, single-purpose tool. Minimal feature creep, stable releases, Apache-2.0 license. Does one thing well.
 
@@ -99,9 +99,9 @@ Watchtower is a mature, single-purpose tool. Minimal feature creep, stable relea
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker-only by design. |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker-only by design. |
 | Governance | ➖ | Maintained by containrrr collective. Lower activity than peak but stable. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

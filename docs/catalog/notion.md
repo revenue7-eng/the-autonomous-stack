@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "closing"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -71,7 +71,9 @@ Notion is one of the most popular productivity tools. Its power comes from flexi
 
 ## Trajectory
 
-**Direction: closing.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Notion has no trajectory toward openness. It is a fully proprietary cloud product. The company has added AI features (paid add-on), tightened API rate limits, and moved some functionality behind higher-tier plans. The direction is stable-to-closing — value increasingly depends on continued subscription.
 
@@ -79,10 +81,10 @@ Notion has no trajectory toward openness. It is a fully proprietary cloud produc
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary; no change and no expectation of change. |
-| Feature gating | ⚠️ | AI features are paid add-on; some functionality limited to Business/Enterprise plans. |
-| Self-hosting | ⚠️ | No self-hosting path exists or is planned. |
-| Governance | ⚠️ | Fully controlled by Notion Labs; no community input. |
+| License | ➖ | Proprietary; no change and no expectation of change. |
+| Feature gating | ➖ | AI features are paid add-on; some functionality limited to Business/Enterprise plans. |
+| Self-hosting | ➖ | No self-hosting path exists or is planned. |
+| Governance | ➖ | Fully controlled by Notion Labs; no community input. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

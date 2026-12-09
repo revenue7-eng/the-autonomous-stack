@@ -88,7 +88,7 @@ Web UI → Create VM → select ISO → allocate RAM/CPU/disk → Start
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Proxmox Server Solutions GmbH (Austrian company) has maintained Proxmox VE since 2008. AGPL-3.0, consistent releases, growing community. The business model (support subscriptions) funds development without restricting features. VMware's Broadcom acquisition has driven significant migration to Proxmox.
 
@@ -96,9 +96,9 @@ Proxmox Server Solutions GmbH (Austrian company) has maintained Proxmox VE since
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. No license rug-pull risk. |
-| Feature gating | ✅ | Zero functional difference between free and subscribed. Enterprise repo is slightly faster updates. |
-| Self-hosting | ✅ | The entire point of the product. |
+| License | ➖ | AGPL-3.0, unchanged. No license rug-pull risk. |
+| Feature gating | ➖ | Zero functional difference between free and subscribed. Enterprise repo is slightly faster updates. |
+| Self-hosting | ➖ | The entire point of the product. |
 | Governance | ➖ | Proxmox GmbH controls development. Small company, aligned incentives. Not community-governed like Debian. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

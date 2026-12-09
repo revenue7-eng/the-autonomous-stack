@@ -87,7 +87,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 AdGuard Home has been GPL-3.0 since launch. The project is actively maintained, self-hosting is well-documented, and there are no signs of license changes or feature migration to a paid tier. AdGuard Ltd. also develops a commercial DNS service (AdGuard DNS), but AdGuard Home remains fully separate and community-supported.
 
@@ -97,7 +97,7 @@ AdGuard Home has been GPL-3.0 since launch. The project is actively maintained, 
 |--------|--------|----------|
 | License | ➖ | GPL-3.0 since launch — no changes. |
 | Feature gating | ➖ | No features moved to paid tier; commercial products are separate. |
-| Self-hosting | ✅ | Installation and documentation consistently improving. |
+| Self-hosting | ➖ | Installation and documentation consistently improving. |
 | Governance | ➖ | Maintained by AdGuard Ltd.; active community contributions on GitHub. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

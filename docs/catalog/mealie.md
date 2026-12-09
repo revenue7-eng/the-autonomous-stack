@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Pause"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -83,7 +83,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Mealie v1 was a complete rewrite from v0, showing active development and architectural investment. Growing community, regular releases, expanding feature set without feature gating.
 
@@ -91,10 +93,10 @@ Mealie v1 was a complete rewrite from v0, showing active development and archite
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. |
-| Feature gating | ✅ | No paid tier. Everything is free. |
-| Self-hosting | ✅ | Docker-first, good documentation, active Docker Hub presence. |
-| Governance | ✅ | Multiple contributors. Healthy issue/PR activity. |
+| License | ➖ | AGPL-3.0, unchanged. |
+| Feature gating | ➖ | No paid tier. Everything is free. |
+| Self-hosting | ➖ | Docker-first, good documentation, active Docker Hub presence. |
+| Governance | ➖ | Multiple contributors. Healthy issue/PR activity. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

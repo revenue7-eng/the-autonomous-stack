@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "AntennaPod"
+trajectory: "stable"
 category: "applications/media"
 status: "stable"
 license: "GPL-3.0"
@@ -70,10 +71,10 @@ Mature project. Active community. Regular releases. Well-established in the F-Dr
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ✅ | Community-governed. Multiple maintainers. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Community-governed. Multiple maintainers. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

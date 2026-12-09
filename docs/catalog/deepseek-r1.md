@@ -1,5 +1,6 @@
 ---
 title: "DeepSeek-R1"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -80,7 +81,9 @@ _For consumer hardware, see [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) (Apac
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 MIT licensed — maximally permissive. Groundbreaking open release that challenged frontier labs. But: DeepSeek is a Chinese company subject to regulatory environment. Hosted API subject to content filtering. Future open releases not guaranteed.
 
@@ -88,10 +91,10 @@ MIT licensed — maximally permissive. Groundbreaking open release that challeng
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | MIT. Maximally permissive. |
-| Feature gating | ✅ | Open weights for all variants including full 671B. |
-| Self-hosting | ✅ | Standard formats. vLLM, SGLang compatible. |
-| Governance | ⚠️ | Corporate (DeepSeek/High-Flyer). Chinese regulatory environment. |
+| License | ➖ | MIT. Maximally permissive. |
+| Feature gating | ➖ | Open weights for all variants including full 671B. |
+| Self-hosting | ➖ | Standard formats. vLLM, SGLang compatible. |
+| Governance | ➖ | Corporate (DeepSeek/High-Flyer). Chinese regulatory environment. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

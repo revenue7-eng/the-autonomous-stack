@@ -111,9 +111,9 @@ Zabbix has been AGPL-3.0 since launch with no license changes. Zabbix LLC moneti
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since launch; no changes |
+| License | ➖ | AGPL-3.0 since launch; no changes |
 | Feature gating | ➖ | No feature gating; enterprise = support contract only |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
 | Governance | ➖ | Zabbix LLC controls direction; community contributions accepted |
 
 ---

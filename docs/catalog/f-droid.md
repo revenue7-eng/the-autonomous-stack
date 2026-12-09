@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "F-Droid"
+trajectory: "stable"
 category: "mobile/app-store"
 status: "stable"
 license: "GPL-3.0"
@@ -79,10 +80,10 @@ Long-running project. Reproducible builds initiative. Growing catalog. Client ap
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | Everything free. |
-| Self-hosting | ✅ | fdroidserver makes custom repos easy. |
-| Governance | ✅ | F-Droid Limited (nonprofit). Community-governed. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | Everything free. |
+| Self-hosting | ➖ | fdroidserver makes custom repos easy. |
+| Governance | ➖ | F-Droid Limited (nonprofit). Community-governed. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

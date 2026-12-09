@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "Slack"
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "communication/messaging"
@@ -74,7 +74,9 @@ Slack is the de facto standard for team communication — and a textbook example
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Acquired by Salesforce in 2021. Enterprise features expanding. Free tier increasingly limited (90-day history introduced 2022). Pricing increases. Deeper Salesforce integration. The trend is toward enterprise monetization, not user independence.
 
@@ -82,10 +84,10 @@ Acquired by Salesforce in 2021. Enterprise features expanding. Free tier increas
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary. No change. |
-| Feature gating | ⚠️ | 90-day history limit on free. DM export requires Corporate plan. Enterprise features growing. |
-| Self-hosting | ⚠️ | No self-hosting option. Never offered. |
-| Governance | ⚠️ | Salesforce subsidiary. Decisions driven by enterprise revenue. |
+| License | ➖ | Proprietary. No change. |
+| Feature gating | ➖ | 90-day history limit on free. DM export requires Corporate plan. Enterprise features growing. |
+| Self-hosting | ➖ | No self-hosting option. Never offered. |
+| Governance | ➖ | Salesforce subsidiary. Decisions driven by enterprise revenue. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

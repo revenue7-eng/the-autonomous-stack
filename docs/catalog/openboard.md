@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "OpenBoard"
+trajectory: "stable"
 category: "mobile/keyboard"
 status: "stable"
 license: "GPL-3.0"
@@ -66,15 +67,17 @@ Install from F-Droid. Select as default keyboard. Consider migrating to HeliBoar
 
 ---
 ## Trajectory
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Development has largely stopped. HeliBoard has taken over as the maintained fork. Use HeliBoard for new installations.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ⚠️ | Unmaintained. HeliBoard is the successor. |
+| License | ➖ | GPL-3.0. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Unmaintained. HeliBoard is the successor. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

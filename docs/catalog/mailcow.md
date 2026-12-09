@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "Mailcow"
-trajectory: "opening"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "communication/email"
@@ -80,7 +80,9 @@ Requires DNS configuration (MX, SPF, DKIM, DMARC records) and a VPS with port 25
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Actively maintained with regular releases. Recently moved Docker images from Docker Hub to GitHub Container Registry — reducing external dependency. Community is active. No signs of license changes or feature gating.
 
@@ -88,10 +90,10 @@ Actively maintained with regular releases. Recently moved Docker images from Doc
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPLv3. No changes. |
-| Feature gating | ✅ | All features free. Optional SAL (Stay-Awesome License) is voluntary donation, not required. |
-| Self-hosting | ✅ | Self-hosting is the only deployment model. |
-| Governance | ✅ | Community-driven. Open issue tracker. Transparent development. |
+| License | ➖ | GPLv3. No changes. |
+| Feature gating | ➖ | All features free. Optional SAL (Stay-Awesome License) is voluntary donation, not required. |
+| Self-hosting | ➖ | Self-hosting is the only deployment model. |
+| Governance | ➖ | Community-driven. Open issue tracker. Transparent development. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

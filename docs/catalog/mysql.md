@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "MySQL"
@@ -62,7 +62,9 @@ Storage layer. Relational database for web applications. Many legacy self-hosted
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Oracle acquired MySQL in 2010 via Sun Microsystems. The community edition remains GPL-2.0 but Oracle controls the roadmap and licenses key features (thread pool, audit log) only in the commercial edition. The MySQL community forked to MariaDB precisely because of Oracle ownership concerns. Oracle has not changed the GPL license but the governance structure creates ongoing uncertainty.
 
@@ -70,10 +72,10 @@ Oracle acquired MySQL in 2010 via Sun Microsystems. The community edition remain
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Dual GPL/commercial; Oracle controls; some features commercial-only |
-| Feature gating | ⚠️ | Thread pool, audit log, enterprise encryption — commercial only |
-| Self-hosting | ✅ | Community edition self-hosting unchanged |
-| Governance | ⚠️ | Oracle-controlled; community has no input into direction |
+| License | ➖ | Dual GPL/commercial; Oracle controls; some features commercial-only |
+| Feature gating | ➖ | Thread pool, audit log, enterprise encryption — commercial only |
+| Self-hosting | ➖ | Community edition self-hosting unchanged |
+| Governance | ➖ | Oracle-controlled; community has no input into direction |
 
 ---
 

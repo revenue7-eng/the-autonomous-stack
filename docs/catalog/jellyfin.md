@@ -78,7 +78,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Jellyfin was created in 2018 as a fork of Emby after Emby's source was closed. It is governed by the Jellyfin project organisation (non-corporate), GPL-2.0 licenced, and has no paid tier. The trajectory since inception has been consistently toward openness and community governance.
 
@@ -86,10 +88,10 @@ Jellyfin was created in 2018 as a fork of Emby after Emby's source was closed. I
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-2.0; forked explicitly to preserve open source after Emby closed. |
-| Feature gating | ✅ | No paid tier; all features free for all users. |
-| Self-hosting | ✅ | Self-hosting is the only model; no cloud service exists or is planned. |
-| Governance | ✅ | Community-governed non-corporate project; transparent decision-making. |
+| License | ➖ | GPL-2.0; forked explicitly to preserve open source after Emby closed. |
+| Feature gating | ➖ | No paid tier; all features free for all users. |
+| Self-hosting | ➖ | Self-hosting is the only model; no cloud service exists or is planned. |
+| Governance | ➖ | Community-governed non-corporate project; transparent decision-making. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

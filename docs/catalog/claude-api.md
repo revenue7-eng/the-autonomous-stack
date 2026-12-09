@@ -1,5 +1,6 @@
 ---
 title: "Claude API"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -86,9 +87,9 @@ Anthropic positions itself as a safety-focused AI lab. No open-weight models. AP
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Proprietary. No open-weight models. |
-| Feature gating | ⚠️ | Free tier limited. Best models behind paid API. |
-| Self-hosting | ⚠️ | No self-hosted option. API-only. |
+| License | ➖ | Proprietary. No open-weight models. |
+| Feature gating | ➖ | Free tier limited. Best models behind paid API. |
+| Self-hosting | ➖ | No self-hosted option. API-only. |
 | Governance | ➖ | Corporate. Safety-focused research published, but models closed. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

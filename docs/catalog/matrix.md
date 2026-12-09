@@ -98,7 +98,9 @@ Generate config first: `docker run --rm -v ./synapse:/data -e SYNAPSE_SERVER_NAM
 
 ## Trajectory
 
-**Direction: opening (with caveats)**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Matrix protocol is an open standard governed by the Matrix.org Foundation. Synapse development is led by Element (the company). Element is introducing enterprise products (ESS Pro) with features behind paid tiers. However, the core protocol, Synapse server, and Element clients remain open source. Alternative homeservers exist (Conduit, Dendrite). The open standard means no single entity controls the ecosystem.
 
@@ -106,10 +108,10 @@ Matrix protocol is an open standard governed by the Matrix.org Foundation. Synap
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Synapse: Apache-2.0. Element: AGPL-3.0. Protocol: open standard. |
-| Feature gating | ⚠️ | ESS Pro has enterprise features. Core Synapse and Element remain fully featured and free. |
-| Self-hosting | ✅ | Self-hosting is a core design principle of the protocol. Getting easier with each release. |
-| Governance | ✅ | Matrix.org Foundation governs the protocol. Element governs Synapse development. Multiple independent implementations exist. |
+| License | ➖ | Synapse: Apache-2.0. Element: AGPL-3.0. Protocol: open standard. |
+| Feature gating | ➖ | ESS Pro has enterprise features. Core Synapse and Element remain fully featured and free. |
+| Self-hosting | ➖ | Self-hosting is a core design principle of the protocol. Getting easier with each release. |
+| Governance | ➖ | Matrix.org Foundation governs the protocol. Element governs Synapse development. Multiple independent implementations exist. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

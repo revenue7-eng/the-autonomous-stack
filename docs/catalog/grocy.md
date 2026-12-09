@@ -83,7 +83,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Grocy has been consistently maintained since 2017 by a single dedicated developer. MIT licensed, regular releases, no commercialization. The household ERP niche has few competitors.
 
@@ -91,10 +91,10 @@ Grocy has been consistently maintained since 2017 by a single dedicated develope
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker via linuxserver.io, native PHP. |
-| Governance | ⚠️ | Single developer (berrnd). Bus factor = 1. |
+| License | ➖ | MIT, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker via linuxserver.io, native PHP. |
+| Governance | ➖ | Single developer (berrnd). Bus factor = 1. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

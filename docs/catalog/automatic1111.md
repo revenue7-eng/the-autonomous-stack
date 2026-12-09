@@ -1,5 +1,6 @@
 ---
 title: "AUTOMATIC1111"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -77,10 +78,10 @@ AGPL-3.0. Mature project. Development has slowed compared to ComfyUI, but stable
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | AGPL-3.0. No changes. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | One-click installer scripts. |
-| Governance | ⚠️ | Single maintainer. Community extensions are separate projects. |
+| License | ➖ | AGPL-3.0. No changes. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | One-click installer scripts. |
+| Governance | ➖ | Single maintainer. Community extensions are separate projects. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

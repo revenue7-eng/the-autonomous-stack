@@ -1,6 +1,6 @@
 ---
 title: "Qwen-Max"
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -73,7 +73,9 @@ Cloud-hosted compute/inference. All processing on Alibaba Cloud infrastructure (
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 The hosted Qwen-Max service is proprietary. Alibaba's open Qwen3 line is aggressively permissive, and the Qwen3.8-Max weights were the first Max-tier release outside the API. But those weights came under a custom license with fewer features than the hosted model, and newer Max tiers are subscription-gated: the capability ceiling stays behind the API.
 
@@ -81,10 +83,10 @@ The hosted Qwen-Max service is proprietary. Alibaba's open Qwen3 line is aggress
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Proprietary service. Qwen3.8-Max weights under a custom non-OSI license. |
-| Feature gating | ⚠️ | Top capability API-only; newest Max tiers subscription-gated. |
+| License | ➖ | Proprietary service. Qwen3.8-Max weights under a custom non-OSI license. |
+| Feature gating | ➖ | Top capability API-only; newest Max tiers subscription-gated. |
 | Self-hosting | ➖ | Qwen3.8-Max weights are self-hostable with reduced features; earlier Max versions are not. |
-| Governance | ⚠️ | Alibaba controls everything. Chinese regulatory environment. |
+| Governance | ➖ | Alibaba controls everything. Chinese regulatory environment. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

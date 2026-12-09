@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -87,7 +87,9 @@ alias docker=podman
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Podman is growing as the Docker alternative for users concerned about Docker Inc.'s commercial direction. Red Hat-backed but Apache-2.0 licensed and community-governed under the Containers GitHub organization. Rootless by default — better security model than Docker.
 
@@ -95,10 +97,10 @@ Podman is growing as the Docker alternative for users concerned about Docker Inc
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0, unchanged. |
-| Feature gating | ✅ | No paid tier. No commercial version. |
-| Self-hosting | ✅ | Native package in every major distro. No daemon to manage. |
-| Governance | ✅ | Containers organization on GitHub. Multiple maintainers from multiple companies. |
+| License | ➖ | Apache-2.0, unchanged. |
+| Feature gating | ➖ | No paid tier. No commercial version. |
+| Self-hosting | ➖ | Native package in every major distro. No daemon to manage. |
+| Governance | ➖ | Containers organization on GitHub. Multiple maintainers from multiple companies. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

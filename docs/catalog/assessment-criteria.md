@@ -228,6 +228,56 @@ Count the number of ⚠️ concerns across D1–D5:
 
 ---
 
+## Trajectory Direction
+
+> Is the project moving toward autonomy, or away from it?
+
+Every card has a Trajectory section with four signals and an overall direction (`opening`, `stable`, `mixed`, `closing`). The direction is also stored in the card's `trajectory` frontmatter field, which the maps and graphs read. Both must match the result of this section.
+
+### Signals measure change, not state
+
+Each signal answers one question: **did this change in the 3 years before the assessment date?** The current state of a project is already measured by the A and T levels. Trajectory measures movement.
+
+| Signal | ✅ Opening, if in the window | ⚠️ Closing, if in the window | ➖ Neutral |
+|--------|------------------------------|------------------------------|-----------|
+| **License** | Moved to an OSI-approved license, or a non-OSI license became more permissive | Moved to a non-OSI license, or a non-OSI license became more restrictive | No change, or a change between two OSI-approved licenses |
+| **Feature gating** | An existing feature moved from a paid tier to the free or community edition | An existing feature moved to a paid tier, or the free or community edition lost a capability | No movement. A new feature launched as paid-only is not a movement |
+| **Self-hosting** | Self-hosting became possible or easier: a new self-hosted option, a cloud dependency removed | A new cloud dependency, or the self-hosted option removed or degraded | No change |
+| **Governance** | Control moved to a foundation or community; independent maintainers added | Acquisition, maintainers leaving or the project abandoned, a fork forced by the owner's decisions | No change. Concentration as such is a state, recorded in D5 |
+
+### Evidence rules
+
+1. **A change must be written down.** A ✅ or ⚠️ needs the change in the Evidence column: what changed, and when if known. If the Evidence column only describes the current state ("GPL-3.0", "standard formats", "no paid tier"), the signal is ➖.
+2. **Dates decide the window.** The window is the 3 years up to the assessment date. A dated change outside it is ➖, even if it was important: its result is already in the A or T level. An undated change counts only if the evidence describes it as ongoing ("increasingly", "growing"); an undated past event is ➖.
+3. **Net change across the window.** If a signal changed more than once inside the window, compare the state at the start of the window with the state now. A license that left OSI and returned to it is ➖ on License.
+4. **A new product has no direction at launch.** A change needs an earlier state of the same product. A first release is ➖ on every signal; an existing product that gains, for example, downloadable weights is a change.
+5. **Facts can be checked.** If public sources contradict the Evidence column, the sources win and the evidence is corrected.
+
+### Direction: aggregation table
+
+This table is **mechanical**, like the A-level table. Count the signals after applying the rules above.
+
+| ✅ count | ⚠️ count | Direction |
+|---------|----------|-----------|
+| 1 or more | 1 or more | **mixed** |
+| 0 | 1 or more | **closing** |
+| 2 or more | 0 | **opening** |
+| 0 or 1 | 0 | **stable** |
+
+Read the rows from top to bottom. The first row that matches gives the direction.
+
+### Why the thresholds are not symmetric
+
+`closing` needs 1 signal, `opening` needs 2. This is deliberate: the two errors do not cost the same. TAS exists to protect the ability to leave. If a closing project is labelled `opening`, a reader builds on it and gets locked in: the exact harm TAS measures. If an opening project is labelled `closing`, the reader at worst picks another tool. When errors cost differently, the thresholds should differ too.
+
+A single opening change is not lost: a license that becomes OSI-approved also raises the T level at once (Gemma 4: T1 → T2).
+
+### Relation to D5
+
+D5 (Trajectory) in the diagnostic score uses the same 3-year window, but it also counts a standing state: governance concentrated in one company or one maintainer. Direction counts only movement. D5 feeds the D-score; direction feeds the maps.
+
+---
+
 ## Counterarguments (Required)
 
 Every card in the catalog MUST include a **Counterarguments** section listing known challenges to the assigned rating. This is not optional.
@@ -255,6 +305,13 @@ A TAS rating passes the reproducibility test if:
 ---
 
 ## Changelog
+
+**v1.2** (2026-12)
+
+- Added **Trajectory Direction**: signals are defined as change in the last 3 years, with five evidence rules and a mechanical aggregation table. The rule previously lived only as one line in CONTRIBUTING.md, without definitions or rationale.
+- Lowered the thresholds from the old CONTRIBUTING rule (opening 3 signals, closing 2) to opening 2, closing 1. The old thresholds were set when signals were filled in as state; measured as change, they left almost every card `stable`. The asymmetry is kept and documented.
+- Recount (2026-12): 604 signals re-read against this section, facts for the cards with recent changes checked against public sources. 509 signals changed, most from ✅ to ➖ because they described state, not change. 88 directions changed. Result: 140 `stable`, 8 `closing` (Confluence, Llama, MariaDB, MinIO, Netdata, Plex, Standard Notes, Vault), 1 `opening` (Qwen3.8-Max weights). Redis and Open WebUI are re-assessed separately, because their recent license changes also move the T level.
+- Fixed the `trajectory` frontmatter field: 52 cards had no field and appeared as `stable` on every map regardless of their text (51 fixed here, Open WebUI with its re-assessment), and 10 had a field that contradicted their own text.
 
 **v1.1** (2025-05)
 

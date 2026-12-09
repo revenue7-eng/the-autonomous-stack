@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Pause"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -76,7 +76,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Active development, growing instance network, AGPL-3.0. Community-driven alternative to YouTube's frontend. Main risk: YouTube actively blocks alternative frontends.
 
@@ -84,10 +86,10 @@ Active development, growing instance network, AGPL-3.0. Community-driven alterna
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker, well documented. |
-| Governance | ✅ | Community-driven, multiple contributors. |
+| License | ➖ | AGPL-3.0, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker, well documented. |
+| Governance | ➖ | Community-driven, multiple contributors. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

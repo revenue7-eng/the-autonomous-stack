@@ -109,7 +109,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Prometheus is a CNCF graduated project (the highest maturity level), Apache-2.0 licenced. It was donated to CNCF by SoundCloud in 2016. CNCF governance protects against unilateral corporate decisions. Multiple major companies contribute. No enterprise tier, no commercial gating.
 
@@ -117,10 +119,10 @@ Prometheus is a CNCF graduated project (the highest maturity level), Apache-2.0 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0; CNCF graduated project with governance protections. |
-| Feature gating | ✅ | No paid tier; all features available to all users. |
-| Self-hosting | ✅ | Designed for self-hosted infrastructure monitoring. |
-| Governance | ✅ | CNCF governance; multiple corporate contributors; community-driven roadmap. |
+| License | ➖ | Apache-2.0; CNCF graduated project with governance protections. |
+| Feature gating | ➖ | No paid tier; all features available to all users. |
+| Self-hosting | ➖ | Designed for self-hosted infrastructure monitoring. |
+| Governance | ➖ | CNCF governance; multiple corporate contributors; community-driven roadmap. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

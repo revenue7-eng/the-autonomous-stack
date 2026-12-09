@@ -1,5 +1,6 @@
 ---
 title: "ComfyUI"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -70,7 +71,9 @@ python main.py
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 GPL-3.0 licensed. Rapidly growing as the standard for local image generation workflows. Huge custom node ecosystem. Community-driven.
 
@@ -78,10 +81,10 @@ GPL-3.0 licensed. Rapidly growing as the standard for local image generation wor
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | GPL-3.0. Strong copyleft. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Git clone and run. Active development. |
-| Governance | ✅ | Community-driven. Active contributor base. |
+| License | ➖ | GPL-3.0. Strong copyleft. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Git clone and run. Active development. |
+| Governance | ➖ | Community-driven. Active contributor base. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

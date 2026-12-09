@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -109,7 +109,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Ollama is one of the fastest-growing open-source projects in the AI space. MIT licensed, single binary, rapidly expanding model support. The project makes local LLM inference accessible to non-ML-engineers.
 
@@ -117,10 +119,10 @@ Ollama is one of the fastest-growing open-source projects in the AI space. MIT l
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT. Maximally permissive. |
-| Feature gating | ✅ | No paid tier. Everything is free and local. |
-| Self-hosting | ✅ | Single binary install, Docker support, offline after first download. |
-| Governance | ⚠️ | Backed by Ollama Inc. (venture-funded). Open source but corporate-led. |
+| License | ➖ | MIT. Maximally permissive. |
+| Feature gating | ➖ | No paid tier. Everything is free and local. |
+| Self-hosting | ➖ | Single binary install, Docker support, offline after first download. |
+| Governance | ➖ | Backed by Ollama Inc. (venture-funded). Open source but corporate-led. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

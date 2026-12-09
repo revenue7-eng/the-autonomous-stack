@@ -1,5 +1,6 @@
 ---
 title: "Gemma"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -75,7 +76,9 @@ ollama run gemma3      # multimodal, Gemma Terms of Use
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 The story here is motion. Gemma launched in 2024 under a restrictive custom license and stayed there through Gemma 3 — but Gemma 4 (April 2026) became the first Gemma under OSI-approved Apache 2.0. These earlier versions remain T1, yet the family's direction is one of the few genuinely *opening* trajectories in the catalog: a major lab relaxing its license rather than tightening it.
 
@@ -83,10 +86,10 @@ The story here is motion. Gemma launched in 2024 under a restrictive custom lice
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Gemma Terms of Use — custom, non-OSI, revisable. (Gemma 4 fixed this.) |
+| License | ➖ | Gemma Terms of Use — custom, non-OSI, revisable. (Gemma 4 fixed this.) |
 | Feature gating | ➖ | All sizes released as weights; no capability withheld. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, llama.cpp. |
-| Governance | ⚠️ | Google may update the usage policy and restrict use remotely. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp. |
+| Governance | ➖ | Google may update the usage policy and restrict use remotely. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

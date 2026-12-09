@@ -98,7 +98,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening (early stage)**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Active development with strong community momentum. AGPL license protects openness. No enterprise split so far. Young project — sustainability depends on continued maintainer commitment and potential business model development. Worth watching.
 
@@ -106,9 +108,9 @@ Active development with strong community momentum. AGPL license protects opennes
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0. Open source. |
-| Feature gating | ✅ | All features free currently. No paid tier announced. |
-| Self-hosting | ✅ | Self-hosting is the primary deployment model. |
+| License | ➖ | AGPL-3.0. Open source. |
+| Feature gating | ➖ | All features free currently. No paid tier announced. |
+| Self-hosting | ➖ | Self-hosting is the primary deployment model. |
 | Governance | ➖ | Small team. Open source but early — governance not yet formalized. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

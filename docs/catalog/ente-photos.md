@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Ente Photos"
+trajectory: "stable"
 category: "applications/photos"
 status: "stable"
 license: "AGPL-3.0"
@@ -68,15 +69,17 @@ Self-hosted server: see https://github.com/ente-io/ente/tree/main/server
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Fully open-sourced server in 2024. Active development. Sustainable business model (paid hosted plans fund open-source development). Growing community.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, all components. |
-| Feature gating | ✅ | Self-hosted has all features. |
-| Self-hosting | ✅ | Server fully open-source and self-hostable. |
-| Governance | ✅ | Ente Technologies. Open development. |
+| License | ➖ | AGPL-3.0, all components. |
+| Feature gating | ➖ | Self-hosted has all features. |
+| Self-hosting | ➖ | Server fully open-source and self-hostable. |
+| Governance | ➖ | Ente Technologies. Open development. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

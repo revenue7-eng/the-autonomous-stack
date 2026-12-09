@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Open Camera"
+trajectory: "stable"
 category: "mobile/camera"
 status: "stable"
 license: "GPL-3.0"
@@ -70,10 +71,10 @@ Long-running project. Single developer but consistent updates. Feature-complete 
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ⚠️ | Single developer. Bus factor risk. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Single developer. Bus factor risk. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

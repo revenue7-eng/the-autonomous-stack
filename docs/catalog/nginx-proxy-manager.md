@@ -87,7 +87,7 @@ Default login: admin@example.com / changeme
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Nginx Proxy Manager is MIT licenced, community-maintained, and has no commercial entity behind it. Development is active. No monetisation pressure, no enterprise tier. The main risk is dependency on a small maintainer team.
 
@@ -95,9 +95,9 @@ Nginx Proxy Manager is MIT licenced, community-maintained, and has no commercial
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT licence; no changes. |
-| Feature gating | ✅ | No paid tier; all features are free. |
-| Self-hosting | ✅ | Self-hosting only; no cloud service. |
+| License | ➖ | MIT licence; no changes. |
+| Feature gating | ➖ | No paid tier; all features are free. |
+| Self-hosting | ➖ | Self-hosting only; no cloud service. |
 | Governance | ➖ | Small maintainer team; active but no formal governance structure. Single-maintainer risk is moderate. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

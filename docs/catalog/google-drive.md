@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-trajectory: "closing"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -71,7 +71,9 @@ Google Drive is the de facto standard for file sync. Most people use it without 
 
 ## Trajectory
 
-**Direction: closing.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Google Drive has no meaningful trajectory toward openness. Google has reduced free storage (15GB shared across services), changed pricing multiple times, and maintains full proprietary control. The service is valuable because of network effects, not architectural openness. Direction is stable-to-closing.
 
@@ -79,10 +81,10 @@ Google Drive has no meaningful trajectory toward openness. Google has reduced fr
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary — no change and no expectation of change. |
-| Feature gating | ⚠️ | Free tier has been reduced; features tied to Google Workspace subscription. |
-| Self-hosting | ⚠️ | No self-hosting path exists or is planned. |
-| Governance | ⚠️ | Fully controlled by Google; no community input into direction. |
+| License | ➖ | Proprietary — no change and no expectation of change. |
+| Feature gating | ➖ | Free tier has been reduced; features tied to Google Workspace subscription. |
+| Self-hosting | ➖ | No self-hosting path exists or is planned. |
+| Governance | ➖ | Fully controlled by Google; no community input into direction. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

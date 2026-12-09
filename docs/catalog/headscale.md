@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "opening"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Headscale"
@@ -85,7 +85,9 @@ db_path: /var/lib/headscale/db.sqlite
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Headscale is a community project created specifically to provide a self-hosted alternative to Tailscale's proprietary control plane. BSD-3-Clause licensed, no commercial entity, growing contributor base. Tailscale has not moved against Headscale and has even acknowledged its existence positively. The project is maturing rapidly.
 
@@ -93,10 +95,10 @@ Headscale is a community project created specifically to provide a self-hosted a
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | BSD-3-Clause since launch; no changes |
-| Feature gating | ✅ | No paid tier; all features available |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
-| Governance | ✅ | Community-governed; no corporate control; growing contributor base |
+| License | ➖ | BSD-3-Clause since launch; no changes |
+| Feature gating | ➖ | No paid tier; all features available |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
+| Governance | ➖ | Community-governed; no corporate control; growing contributor base |
 
 ---
 

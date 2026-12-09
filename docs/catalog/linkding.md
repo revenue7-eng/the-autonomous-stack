@@ -81,7 +81,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Linkding is a mature, focused tool. Regular releases, active maintainer, no feature bloat. MIT licensed. The simplicity is the feature.
 
@@ -89,10 +89,10 @@ Linkding is a mature, focused tool. Regular releases, active maintainer, no feat
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT, unchanged. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Docker-first, minimal resource usage. |
-| Governance | ⚠️ | Single maintainer (sissbruecker). Bus factor = 1. |
+| License | ➖ | MIT, unchanged. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Docker-first, minimal resource usage. |
+| Governance | ➖ | Single maintainer (sissbruecker). Bus factor = 1. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

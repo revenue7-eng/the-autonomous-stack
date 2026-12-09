@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: ["syncthing"]
 depended_by: []
 critical_criteria: ["Exit"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -77,7 +77,7 @@ For sync without Obsidian Sync, use [Syncthing](syncthing.md) to sync the vault 
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Obsidian's core promise — local Markdown files, no lock-in — has held since launch. The company promotes Obsidian Sync and Publish as paid cloud services, but these are opt-in additions, not replacements for local functionality. The closed-source nature means the community has no recourse if priorities shift.
 
@@ -88,7 +88,7 @@ Obsidian's core promise — local Markdown files, no lock-in — has held since 
 | License | ➖ | Proprietary app; free for personal use, paid for commercial use. No change since launch. |
 | Feature gating | ➖ | Sync and Publish are paid cloud services, but local functionality is complete without them. |
 | Self-hosting | ➖ | Local-first by design; no self-hosted server component (Sync uses Obsidian's cloud). |
-| Governance | ⚠️ | Privately held; no community governance; direction opaque. No open-source recourse if app is discontinued. |
+| Governance | ➖ | Privately held; no community governance; direction opaque. No open-source recourse if app is discontinued. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

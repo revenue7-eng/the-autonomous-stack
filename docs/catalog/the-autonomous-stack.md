@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -104,7 +104,9 @@ This is not a tool with alternatives — it is a framework. But alternative appr
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 TAS is moving toward greater autonomy. The project started on GitHub as a practical choice, and is incrementally reducing its GitHub dependency. Every automation added (generate_all.py, frontmatter-driven generation) makes the project more portable — the same scripts work on any CI system.
 
@@ -112,10 +114,10 @@ TAS is moving toward greater autonomy. The project started on GitHub as a practi
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT + CC BY-SA 4.0. Maximally permissive for code, copyleft for content. |
-| Feature gating | ✅ | No paid tier. Everything is free and open. |
-| Self-hosting | ⚠️ | Not yet self-hosted. But all prerequisites for self-hosting exist. |
-| Governance | ✅ | Single maintainer (transparent). Community contributions welcome. No corporate control. |
+| License | ➖ | MIT + CC BY-SA 4.0. Maximally permissive for code, copyleft for content. |
+| Feature gating | ➖ | No paid tier. Everything is free and open. |
+| Self-hosting | ➖ | Not yet self-hosted. But all prerequisites for self-hosting exist. |
+| Governance | ➖ | Single maintainer (transparent). Community contributions welcome. No corporate control. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -117,7 +117,7 @@ Set up a daily cron job to run snapshots:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Kopia is Apache-2.0 licenced and was open-sourced from the start. It was acquired by Veeam in 2022, but Veeam has continued to develop it as open source and uses it as the engine for their commercial products. The acquisition is the main risk signal — watch for feature gating or licence changes.
 
@@ -127,8 +127,8 @@ Kopia is Apache-2.0 licenced and was open-sourced from the start. It was acquire
 |--------|--------|----------|
 | License | ➖ | Apache-2.0; unchanged since acquisition by Veeam (2022). |
 | Feature gating | ➖ | No features gated yet; Veeam uses Kopia engine in commercial products but hasn't restricted OSS. |
-| Self-hosting | ✅ | Self-hosting remains the primary use case; no cloud dependency added. |
-| Governance | ⚠️ | Acquired by Veeam in 2022; community contributions continue but corporate control increased. |
+| Self-hosting | ➖ | Self-hosting remains the primary use case; no cloud dependency added. |
+| Governance | ➖ | Acquired by Veeam in 2022; community contributions continue but corporate control increased. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

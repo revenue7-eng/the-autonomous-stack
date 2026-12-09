@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "ente Auth"
+trajectory: "stable"
 category: "security/2fa"
 status: "stable"
 license: "AGPL-3.0"
@@ -65,15 +66,17 @@ Install from F-Droid, App Store, or GitHub. Use standalone or create Ente accoun
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Part of the Ente ecosystem. Active development. Cross-platform advantage over Aegis. Sustainable business model via Ente Photos subscriptions.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Server is self-hostable (shared with Ente Photos). |
-| Governance | ✅ | Ente Technologies. Open development. |
+| License | ➖ | AGPL-3.0. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Server is self-hostable (shared with Ente Photos). |
+| Governance | ➖ | Ente Technologies. Open development. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

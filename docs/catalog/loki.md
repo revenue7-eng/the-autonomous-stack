@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Loki"
@@ -87,7 +87,9 @@ volumes:
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Loki was Apache-2.0 until 2023 when Grafana Labs changed it to AGPL-3.0 — the same move made for Grafana itself in 2021. The self-hosted version remains fully functional. Enterprise features (multi-tenancy at scale, SSO) are available in Grafana Cloud. Watch for further migration of features to the enterprise tier, consistent with the broader Grafana Labs pattern.
 
@@ -95,9 +97,9 @@ Loki was Apache-2.0 until 2023 when Grafana Labs changed it to AGPL-3.0 — the 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Apache-2.0 → AGPL-3.0 in 2023; AGPL restricts embedding in proprietary products |
+| License | ➖ | Apache-2.0 → AGPL-3.0 in 2023; AGPL restricts embedding in proprietary products |
 | Feature gating | ➖ | Core logging features remain open; enterprise = scale + SSO |
-| Self-hosting | ✅ | Self-hosting well-supported; actively developed |
+| Self-hosting | ➖ | Self-hosting well-supported; actively developed |
 | Governance | ➖ | Grafana Labs controls direction; community contributions accepted |
 
 ---

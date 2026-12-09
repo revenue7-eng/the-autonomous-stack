@@ -140,16 +140,16 @@ Sync database across devices with Syncthing:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 KeePass is one of the oldest password managers (2003) with an unchanged GPL-2.0 licence. The KDBX format is an open standard with 10+ independent implementations. No corporate ownership, no cloud service, no monetisation pressure.
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-2.0 since 2003; never changed. |
-| Feature gating | ✅ | No paid tier exists and never has. |
-| Self-hosting | ✅ | Local-only by design; no cloud component. |
-| Governance | ⚠️ | Single maintainer. KDBX format is independent, mitigating risk. |
+| License | ➖ | GPL-2.0 since 2003; never changed. |
+| Feature gating | ➖ | No paid tier exists and never has. |
+| Self-hosting | ➖ | Local-only by design; no cloud component. |
+| Governance | ➖ | Single maintainer. KDBX format is independent, mitigating risk. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Briar"
+trajectory: "stable"
 category: "communication/messaging"
 status: "stable"
 license: "GPL-3.0"
@@ -81,10 +82,10 @@ Mature project backed by academic research. Desktop client expanding platform re
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Nothing to host — fully P2P. |
-| Governance | ✅ | Briar Project, community-governed. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Nothing to host — fully P2P. |
+| Governance | ➖ | Briar Project, community-governed. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

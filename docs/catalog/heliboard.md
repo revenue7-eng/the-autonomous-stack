@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "HeliBoard"
+trajectory: "stable"
 category: "mobile/keyboard"
 status: "stable"
 license: "Apache-2.0"
@@ -65,15 +66,17 @@ Install from F-Droid. Go to Settings → System → Keyboard → select HeliBoar
 
 ---
 ## Trajectory
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 Active development. Growing feature set. Maintained fork of OpenBoard with many improvements. Community contributions welcomed.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app. |
-| Governance | ✅ | Community-maintained. Active contributor base. |
+| License | ➖ | Apache-2.0. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app. |
+| Governance | ➖ | Community-maintained. Active contributor base. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

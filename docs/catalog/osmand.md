@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "OsmAnd"
+trajectory: "stable"
 category: "mobile/navigation"
 status: "stable"
 license: "GPL-3.0"
@@ -70,10 +71,10 @@ Long-running project. Active development. F-Droid version has all features for f
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ⚠️ | Play Store version has download limits. F-Droid version is unlimited. |
-| Self-hosting | ✅ | Client app. Map data is OpenStreetMap (public). |
-| Governance | ✅ | OsmAnd B.V. Open development. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | Play Store version has download limits. F-Droid version is unlimited. |
+| Self-hosting | ➖ | Client app. Map data is OpenStreetMap (public). |
+| Governance | ➖ | OsmAnd B.V. Open development. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

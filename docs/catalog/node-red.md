@@ -83,7 +83,9 @@ Runs on ~128 MB RAM. Works on Raspberry Pi. No database required — flows store
 
 ## Trajectory
 
-**Direction: stable/opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Originally IBM project, now under OpenJS Foundation. Apache-2.0 license since inception — no changes. Active community with 4,000+ contributed node packages. No corporate pressure to monetize. Foundation governance provides long-term stability. One of the most mature selfhosted automation tools.
 
@@ -91,10 +93,10 @@ Originally IBM project, now under OpenJS Foundation. Apache-2.0 license since in
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0. No changes. Foundation-governed. |
-| Feature gating | ✅ | All features free. No paid tier. Community nodes are free. |
-| Self-hosting | ✅ | Selfhosting is the only deployment model. Runs on anything. |
-| Governance | ✅ | OpenJS Foundation. Community-driven. No single-company control. |
+| License | ➖ | Apache-2.0. No changes. Foundation-governed. |
+| Feature gating | ➖ | All features free. No paid tier. Community nodes are free. |
+| Self-hosting | ➖ | Selfhosting is the only deployment model. Runs on anything. |
+| Governance | ➖ | OpenJS Foundation. Community-driven. No single-company control. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

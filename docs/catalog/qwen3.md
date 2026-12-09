@@ -1,6 +1,6 @@
 ---
 title: "Qwen3"
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -107,7 +107,9 @@ What this means for a deployment on this card:
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Alibaba runs one of the most aggressive open-weight strategies of any major lab: every core Qwen3 size, including the 235B MoE, is Apache-2.0, and Qwen3.8-27B continued that in August 2026. In the same release the flagship moved the other way. The Qwen3.8-Max weights were published under a custom license with revenue and attribution triggers instead of Apache-2.0. Qwen is a corporate project from a Chinese company subject to its regulatory environment.
 
@@ -115,10 +117,10 @@ Alibaba runs one of the most aggressive open-weight strategies of any major lab:
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ⚠️ | Apache-2.0 holds for the line on this card, but the Qwen3.8 flagship weights left Apache for a custom license. |
-| Feature gating | ⚠️ | Flagship weights are text-only with a shorter context than the hosted Qwen3.8-Max. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, SGLang, llama.cpp compatible. |
-| Governance | ⚠️ | Corporate (Alibaba). Chinese regulatory environment. |
+| License | ➖ | Apache-2.0 across the line on this card; no change. The Qwen3.8-Max weights use a separate license, see that card. |
+| Feature gating | ➖ | No features moved between tiers for the models on this card. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, SGLang, llama.cpp compatible. |
+| Governance | ➖ | Corporate (Alibaba). Chinese regulatory environment. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

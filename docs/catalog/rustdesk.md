@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -98,7 +98,9 @@ On clients: enter your server's IP in Settings → Network → ID/Relay Server.
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 RustDesk has grown rapidly as the self-hosted TeamViewer alternative. AGPL-3.0 licensed, written in Rust for performance and security. Active development, growing community, expanding platform support.
 
@@ -106,9 +108,9 @@ RustDesk has grown rapidly as the self-hosted TeamViewer alternative. AGPL-3.0 l
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0, unchanged. Strong copyleft. |
-| Feature gating | ✅ | Pro features exist but self-hosted version is fully functional. |
-| Self-hosting | ✅ | Self-hosting is the primary value proposition. Excellent documentation. |
+| License | ➖ | AGPL-3.0, unchanged. Strong copyleft. |
+| Feature gating | ➖ | Pro features exist but self-hosted version is fully functional. |
+| Self-hosting | ➖ | Self-hosting is the primary value proposition. Excellent documentation. |
 | Governance | ➖ | Company-backed (RustDesk GmbH). Open source but corporate-led. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

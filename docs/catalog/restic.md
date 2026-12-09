@@ -88,7 +88,7 @@ Automated with cron:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Restic has been one of the most trusted backup tools since 2015. BSD-2-Clause, single maintainer with community contributors. Steady development, no commercial pressure. The repository format stability guarantee is a strong autonomy signal.
 
@@ -96,10 +96,10 @@ Restic has been one of the most trusted backup tools since 2015. BSD-2-Clause, s
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | BSD-2-Clause, unchanged. Maximally permissive. |
-| Feature gating | ✅ | No paid tier. |
-| Self-hosting | ✅ | Single binary. No server component. |
-| Governance | ⚠️ | Primary maintainer (fd0). Bus factor risk, but well-documented format ensures long-term viability. |
+| License | ➖ | BSD-2-Clause, unchanged. Maximally permissive. |
+| Feature gating | ➖ | No paid tier. |
+| Self-hosting | ➖ | Single binary. No server component. |
+| Governance | ➖ | Primary maintainer (fd0). Bus factor risk, but well-documented format ensures long-term viability. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

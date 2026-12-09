@@ -140,16 +140,16 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Syncthing is MPL-2.0 licensed and community-governed by the Syncthing Foundation. Development has been active and consistent since 2014. No corporate ownership, no paid tier, no cloud lock-in.
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MPL-2.0; no changes since launch. |
-| Feature gating | ✅ | No paid tier; all features free. |
-| Self-hosting | ✅ | Discovery and relay servers are self-hostable. |
-| Governance | ✅ | Syncthing Foundation; community-driven. |
+| License | ➖ | MPL-2.0; no changes since launch. |
+| Feature gating | ➖ | No paid tier; all features free. |
+| Self-hosting | ➖ | Discovery and relay servers are self-hostable. |
+| Governance | ➖ | Syncthing Foundation; community-driven. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

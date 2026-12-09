@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "Zapier"
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "applications/automation"
@@ -73,7 +73,9 @@ Zapier is the default automation tool — and the deepest form of lock-in in thi
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Pricing increasing consistently. Free tier more limited. AI features require cloud processing. Enterprise tier growing. Business model depends on users building more Zaps — which increases lock-in.
 
@@ -81,10 +83,10 @@ Pricing increasing consistently. Free tier more limited. AI features require clo
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary. No change. |
-| Feature gating | ⚠️ | Free: 100 tasks, single-step. Multi-step, filters behind paid plans. |
-| Self-hosting | ⚠️ | No self-hosting. Never offered. |
-| Governance | ⚠️ | VC-backed. Revenue-driven. |
+| License | ➖ | Proprietary. No change. |
+| Feature gating | ➖ | Free: 100 tasks, single-step. Multi-step, filters behind paid plans. |
+| Self-hosting | ➖ | No self-hosting. Never offered. |
+| Governance | ➖ | VC-backed. Revenue-driven. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

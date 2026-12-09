@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: ["authentik", "forgejo", "grafana", "immich", "jellyfin", "kopia", "nextcloud", "nginx-proxy-manager", "paperless-ngx", "pi-hole", "prometheus", "syncthing", "traefik", "uptime-kuma", "vault", "vaultwarden", "wireguard"]
 critical_criteria: ["Recoverability"]
-trajectory: "mixed"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -122,7 +122,9 @@ docker push localhost:5000/nginx:latest
 
 ## Trajectory
 
-**Direction: mixed.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Docker Engine (Moby project) remains open source and stable. But Docker Inc. is increasingly monetizing the ecosystem around it: Docker Desktop licensing (2021), Docker Hub rate limits (2020), login requirements, Docker Scout (cloud-only). The engine is opening; the ecosystem is closing.
 
@@ -131,8 +133,8 @@ Docker Engine (Moby project) remains open source and stable. But Docker Inc. is 
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | Docker Engine: Apache-2.0, unchanged. Docker Desktop: commercial licence for large orgs since 2021. |
-| Feature gating | ⚠️ | Docker Desktop features (Dev Environments, Extensions, Scout) are commercial. Docker Hub free tier increasingly restricted. |
-| Self-hosting | ✅ | Docker Engine self-hosting unchanged. Podman is a credible drop-in replacement. |
+| Feature gating | ➖ | Docker Desktop commercial licence for large orgs since 2021. Docker Hub pull-limit changes announced for April 2025 were not enforced. |
+| Self-hosting | ➖ | Docker Engine self-hosting unchanged. Podman is a credible drop-in replacement. |
 | Governance | ➖ | Moby project (upstream) is community-governed. Docker Inc. controls Desktop, Hub, and commercial products. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

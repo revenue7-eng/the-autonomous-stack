@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "CalyxOS"
+trajectory: "stable"
 category: "compute/os"
 status: "stable"
 license: "Apache-2.0"
@@ -77,10 +78,10 @@ Calyx Institute is a nonprofit. Steady development, expanding device support. mi
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0 and various open-source licenses. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Nothing to host. |
-| Governance | ✅ | Calyx Institute (501c3 nonprofit). |
+| License | ➖ | Apache-2.0 and various open-source licenses. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Nothing to host. |
+| Governance | ➖ | Calyx Institute (501c3 nonprofit). |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
 

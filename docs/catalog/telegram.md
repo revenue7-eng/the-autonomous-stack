@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "Telegram"
-trajectory: "mixed"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 category: "communication/messaging"
@@ -75,7 +75,9 @@ The open client code gives visibility into what runs on your device — but not 
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Telegram remains independent from big tech. Client code stays open source. However, the platform is increasingly monetized (Premium subscriptions, ads in channels). Server remains proprietary with no indication of change. Founder's legal situation (French arrest 2024) adds governance uncertainty. No self-hosting or federation roadmap.
 
@@ -84,9 +86,9 @@ Telegram remains independent from big tech. Client code stays open source. Howev
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | Client: GPL-2.0 (open). Server: proprietary. No changes. |
-| Feature gating | ⚠️ | Telegram Premium introduces paid features. Ads in channels. Monetization increasing. |
-| Self-hosting | ⚠️ | No self-hosting option. Not on roadmap. |
-| Governance | ⚠️ | Single founder (Pavel Durov). No foundation or community governance. Legal uncertainty after 2024. |
+| Feature gating | ➖ | Telegram Premium introduces paid features. Ads in channels. Monetization increasing. |
+| Self-hosting | ➖ | No self-hosting option. Not on roadmap. |
+| Governance | ➖ | Single founder (Pavel Durov). No foundation or community governance. Legal uncertainty after 2024. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

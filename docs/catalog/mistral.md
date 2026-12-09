@@ -1,5 +1,6 @@
 ---
 title: "Mistral"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -79,7 +80,9 @@ vllm serve mistralai/Mixtral-8x22B-Instruct-v0.1 --tensor-parallel-size 4
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Mistral is the clearest permissive-open bet among major labs — Large 3, Small 4, Ministral, Mixtral, and Nemo all ship under Apache-2.0, with EU data residency. The caveats are a Modified-MIT tier (Medium 3.5, Devstral 2) with a revenue clause and a few research / non-production licenses; the core lineup stays Apache.
 
@@ -89,8 +92,8 @@ Mistral is the clearest permissive-open bet among major labs — Large 3, Small 
 | --- | --- | --- |
 | License | ✅ | Core lineup Apache-2.0; Mistral Large 3 released Apache (Dec 2025). |
 | Feature gating | ➖ | Some flagship / coding models under restrictive licenses, but the Apache core is broad. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, SGLang, llama.cpp; OpenAI-compatible API. |
-| Governance | ✅ | Independent EU company. Active, frequent open releases. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, SGLang, llama.cpp; OpenAI-compatible API. |
+| Governance | ➖ | Independent EU company. Active, frequent open releases. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

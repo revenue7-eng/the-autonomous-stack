@@ -15,7 +15,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -98,7 +98,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Caddy is Apache-2.0 licensed with no enterprise-only gating of features. All features are free for everyone. The project is actively developed with strong focus on security (first server to support automatic ECH, post-quantum key exchange). No signs of feature gating or license changes.
 
@@ -106,10 +108,10 @@ Caddy is Apache-2.0 licensed with no enterprise-only gating of features. All fea
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | Apache-2.0; unchanged since v2. Previous EULA controversy (v1 era) fully resolved. |
-| Feature gating | ✅ | No enterprise edition. All features are free. |
-| Self-hosting | ✅ | Single binary, zero dependencies, designed for self-hosting. |
-| Governance | ✅ | Open development on GitHub. Community contributions actively accepted. |
+| License | ➖ | Apache-2.0; unchanged since v2. Previous EULA controversy (v1 era) fully resolved. |
+| Feature gating | ➖ | No enterprise edition. All features are free. |
+| Self-hosting | ➖ | Single binary, zero dependencies, designed for self-hosting. |
+| Governance | ➖ | Open development on GitHub. Community contributions actively accepted. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

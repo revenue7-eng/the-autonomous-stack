@@ -88,9 +88,9 @@ Jenkins has been MIT licensed since its fork from Hudson in 2011. The Jenkins pr
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT since 2011; no changes |
-| Feature gating | ✅ | No paid tier; 1800+ free plugins |
-| Self-hosting | ✅ | Self-hosting is the only deployment model |
+| License | ➖ | MIT since 2011; no changes |
+| Feature gating | ➖ | No paid tier; 1800+ free plugins |
+| Self-hosting | ➖ | Self-hosting is the only deployment model |
 | Governance | ➖ | CDF (Linux Foundation) governance; core in maintenance mode |
 
 ---

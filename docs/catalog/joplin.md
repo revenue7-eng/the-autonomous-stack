@@ -101,9 +101,9 @@ Joplin has been AGPL-3.0 since launch. Joplin Cloud launched as an optional paid
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | AGPL-3.0 since launch; no changes |
+| License | ➖ | AGPL-3.0 since launch; no changes |
 | Feature gating | ➖ | Joplin Cloud is optional; no local features gated |
-| Self-hosting | ✅ | Self-hosted server actively maintained; sync alternatives supported |
+| Self-hosting | ➖ | Self-hosted server actively maintained; sync alternatives supported |
 | Governance | ➖ | Single primary maintainer (laurent22); large community; no foundation |
 
 ---

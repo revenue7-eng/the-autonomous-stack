@@ -84,7 +84,9 @@ services:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Forgejo was created in 2022 as a community fork of Gitea after governance concerns arose when the Gitea organisation moved toward corporate control. Forgejo is governed by the Codeberg e.V. non-profit, uses MIT licence, and explicitly positions itself as a community-first alternative. The trajectory since inception has been consistently toward openness.
 
@@ -92,10 +94,10 @@ Forgejo was created in 2022 as a community fork of Gitea after governance concer
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT licence; forked explicitly to preserve open governance. |
-| Feature gating | ✅ | No enterprise tier; all features available to all users. |
-| Self-hosting | ✅ | Self-hosting is the only deployment model; improving with each release. |
-| Governance | ✅ | Governed by Codeberg e.V. non-profit; community-driven decisions. |
+| License | ➖ | MIT licence; forked explicitly to preserve open governance. |
+| Feature gating | ➖ | No enterprise tier; all features available to all users. |
+| Self-hosting | ➖ | Self-hosting is the only deployment model; improving with each release. |
+| Governance | ➖ | Governed by Codeberg e.V. non-profit; community-driven decisions. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

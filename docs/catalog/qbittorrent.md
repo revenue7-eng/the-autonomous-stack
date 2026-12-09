@@ -86,7 +86,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 qBittorrent has been the go-to open-source torrent client since ~2010. GPL-2.0, community-driven, no commercial interests. Consistent releases, active development.
 
@@ -94,10 +94,10 @@ qBittorrent has been the go-to open-source torrent client since ~2010. GPL-2.0, 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-2.0, unchanged. |
-| Feature gating | ✅ | No paid tier. No ads. |
-| Self-hosting | ✅ | Native + Docker. Cross-platform. |
-| Governance | ✅ | Community-driven, multiple maintainers. |
+| License | ➖ | GPL-2.0, unchanged. |
+| Feature gating | ➖ | No paid tier. No ads. |
+| Self-hosting | ➖ | Native + Docker. Cross-platform. |
+| Governance | ➖ | Community-driven, multiple maintainers. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

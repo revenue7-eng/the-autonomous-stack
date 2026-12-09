@@ -86,7 +86,7 @@ Important: put behind a reverse proxy with HTTPS for production use.
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Vaultwarden is an unofficial MIT-licenced compatible implementation of the Bitwarden server API. It is community-maintained with no commercial entity. The risk is dependency on Bitwarden's API — if Bitwarden changes its protocol, Vaultwarden must adapt. Bitwarden itself (the official server) is AGPL-3.0 and can always be used as an alternative.
 
@@ -94,9 +94,9 @@ Vaultwarden is an unofficial MIT-licenced compatible implementation of the Bitwa
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | MIT; no changes. Community-maintained. |
-| Feature gating | ✅ | No paid tier; all features available (implements full Bitwarden API). |
-| Self-hosting | ✅ | Self-hosting only; designed specifically for this use case. |
+| License | ➖ | MIT; no changes. Community-maintained. |
+| Feature gating | ➖ | No paid tier; all features available (implements full Bitwarden API). |
+| Self-hosting | ➖ | Self-hosting only; designed specifically for this use case. |
 | Governance | ➖ | Community-maintained; no foundation. API compatibility depends on Bitwarden not breaking changes. Bitwarden's AGPL-3.0 server is a fallback. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

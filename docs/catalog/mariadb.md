@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "mixed"
+trajectory: "closing"
 parent: "Technology Catalog"
 nav_order: 99
 title: "MariaDB"
@@ -82,7 +82,9 @@ volumes:
 
 ## Trajectory
 
-**Direction: mixed**
+**Direction: closing**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 MariaDB was created to provide a community alternative to Oracle-controlled MySQL. The MariaDB Foundation provides independent governance. However, MariaDB Corporation (the commercial entity) went through financial difficulties in 2023 and was acquired by K1 Investment Management — a private equity firm. The Foundation remains independent but the corporate trajectory adds uncertainty.
 
@@ -90,10 +92,10 @@ MariaDB was created to provide a community alternative to Oracle-controlled MySQ
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-2.0; no changes |
+| License | ➖ | GPL-2.0; no changes |
 | Feature gating | ➖ | Enterprise features exist but core is fully open |
-| Self-hosting | ✅ | Self-hosting well-supported |
-| Governance | ⚠️ | MariaDB Corp acquired by K1 (PE) in 2023; Foundation independent but watch |
+| Self-hosting | ➖ | Self-hosting well-supported |
+| Governance | ⚠️ | MariaDB plc acquired by K1 Investment Management (completed 2024); MariaDB Foundation remains independent. |
 
 ---
 

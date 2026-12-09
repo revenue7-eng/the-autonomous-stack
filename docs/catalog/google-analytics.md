@@ -1,6 +1,6 @@
 ---
 nav_exclude: false
-trajectory: "closing"
+trajectory: "stable"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Google Analytics"
@@ -66,7 +66,9 @@ Cannot be self-hosted. Operates entirely on Google's infrastructure. Data is sen
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Google forced migration from Universal Analytics to GA4 in 2023 — with no data migration path, causing permanent loss of historical data for users who didn't manually export. The free tier has reduced data retention limits. GA4 introduced more aggressive behavioural modelling. The direction is consistently toward more data collection and less user control.
 
@@ -74,10 +76,10 @@ Google forced migration from Universal Analytics to GA4 in 2023 — with no data
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | Proprietary; terms of service changed repeatedly |
-| Feature gating | ⚠️ | Raw data export and longer retention require GA360 (paid, enterprise) |
-| Self-hosting | ⚠️ | No self-hosting path exists or is planned |
-| Governance | ⚠️ | Fully controlled by Google; UA→GA4 forced migration with data loss |
+| License | ➖ | Proprietary; terms of service changed repeatedly |
+| Feature gating | ➖ | Raw data export and longer retention require GA360 (paid, enterprise) |
+| Self-hosting | ➖ | No self-hosting path exists or is planned |
+| Governance | ➖ | Fully controlled by Google; UA→GA4 forced migration with data loss |
 
 ---
 

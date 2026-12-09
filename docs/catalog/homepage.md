@@ -15,7 +15,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: ["Pause"]
-trajectory: "opening"
+trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
 ---
@@ -101,7 +101,9 @@ Example `services.yaml`:
 
 ## Trajectory
 
-**Direction: opening.**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 Homepage is GPL-3.0 licensed with active development and a growing community. No enterprise edition, no paid features, no telemetry. The project accepts contributions and has a transparent roadmap. One of the fastest-growing self-hosted dashboard projects.
 
@@ -109,10 +111,10 @@ Homepage is GPL-3.0 licensed with active development and a growing community. No
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0; unchanged. Strong copyleft ensures code stays open. |
-| Feature gating | ✅ | No paid tier. All features are free. |
-| Self-hosting | ✅ | Designed exclusively for self-hosting. No cloud version. |
-| Governance | ✅ | Community-driven. Active GitHub discussions. Transparent development. |
+| License | ➖ | GPL-3.0; unchanged. Strong copyleft ensures code stays open. |
+| Feature gating | ➖ | No paid tier. All features are free. |
+| Self-hosting | ➖ | Designed exclusively for self-hosting. No cloud version. |
+| Governance | ➖ | Community-driven. Active GitHub discussions. Transparent development. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

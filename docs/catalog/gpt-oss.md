@@ -1,5 +1,6 @@
 ---
 title: "gpt-oss"
+trajectory: "stable"
 parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
@@ -75,7 +76,9 @@ vllm serve openai/gpt-oss-120b --tensor-parallel-size 2
 
 ## Trajectory
 
-**Direction: opening**
+**Direction: stable**
+
+_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
 
 gpt-oss is OpenAI's first open-weight release in years, under a clean Apache license — a notable opening from a company otherwise defined by closed APIs. Whether it becomes a sustained line or a one-off is the signal to watch; for now the released weights are permanently yours.
 
@@ -83,9 +86,9 @@ gpt-oss is OpenAI's first open-weight release in years, under a clean Apache lic
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ✅ | Apache-2.0 on the weights (with a brief usage-policy overlay). |
+| License | ➖ | Apache-2.0 on the weights (with a brief usage-policy overlay). |
 | Feature gating | ➖ | Two sizes released; frontier hosted models remain separate and closed. |
-| Self-hosting | ✅ | Standard formats. Ollama, vLLM, llama.cpp. |
+| Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp. |
 | Governance | ➖ | OpenAI-controlled; open-weight commitment newly established, not yet proven durable. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

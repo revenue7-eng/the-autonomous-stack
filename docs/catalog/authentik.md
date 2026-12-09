@@ -105,7 +105,7 @@ services:
 
 ## Trajectory
 
-**Direction: stable.**
+**Direction: stable**
 
 Authentik uses a dual-license model: MIT for the core, and a separate enterprise license for advanced features (RBAC, support SLAs). The split is clean — enterprise features are additive, not replacements for community functionality. The project is actively developed and self-hosting is a first-class use case.
 
@@ -115,7 +115,7 @@ Authentik uses a dual-license model: MIT for the core, and a separate enterprise
 |--------|--------|----------|
 | License | ➖ | MIT for core; enterprise license for additive features only. |
 | Feature gating | ➖ | Enterprise tier adds features on top — does not remove community functionality. |
-| Self-hosting | ✅ | Self-hosting is the primary deployment model; documentation is thorough. |
+| Self-hosting | ➖ | Self-hosting is the primary deployment model; documentation is thorough. |
 | Governance | ➖ | Maintained by Authentik Security Inc.; community PRs accepted actively. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

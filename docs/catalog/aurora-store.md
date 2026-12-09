@@ -1,6 +1,7 @@
 ---
 nav_exclude: true
 title: "Aurora Store"
+trajectory: "stable"
 category: "mobile/app-store"
 status: "stable"
 license: "GPL-3.0"
@@ -72,9 +73,9 @@ Active development. Anonymous login may break periodically due to Google's anti-
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ✅ | GPL-3.0, unchanged. |
-| Feature gating | ✅ | All features free. |
-| Self-hosting | ✅ | Client app — nothing to host. |
+| License | ➖ | GPL-3.0, unchanged. |
+| Feature gating | ➖ | All features free. |
+| Self-hosting | ➖ | Client app — nothing to host. |
 | Governance | ➖ | Small team. Community contributions. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
