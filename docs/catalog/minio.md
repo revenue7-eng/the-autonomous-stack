@@ -23,7 +23,7 @@ nav_order: 99
 # MinIO
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: AGPL-3.0 core, but MinIO also offers a commercial SUBNET license. Recent trademark enforcement actions signal corporate control tightening (Q8).
+> D4 not D5: one concern, D5 Trajectory: an existing feature moved to the paid edition (admin console removed from the Community Edition, May 2025) and self-hosting became harder (no official binaries or images since October 2025). D1 to D4 show no indicator.
 > **Critical criteria for this category:** Exit.
 
 
