@@ -3,17 +3,19 @@ title: TAS Roadmap
 layout: default
 ---
 
-**Version:** 2.0
-**Date:** March 2026
+**Version:** 3.0
+**Date:** December 2026
 **Status:** Active
 
 ---
 
 ## Where TAS stands now
 
-TAS has 122 technology cards across 12 categories, 9 deployment recipes (from Minimal Server to GrapheneOS Mobile Stack), a formal assessment model (Assessment Criteria v1.1), a 30-second public test (/test.html), four pilot validations with counterarguments, a dependency graph, an autonomy map, and a card builder for community submissions.
+TAS has 151 technology cards, 9 deployment recipes (each with a Failure Modes section), a formal assessment model ([Assessment Criteria v1.2](docs/catalog/assessment-criteria.md)), a 30-second public test (/test.html), four pilot validations with counterarguments, a dependency graph, an autonomy map, a card builder, and issue templates for disputing a rating or suggesting a technology.
 
-The model works. Signal went from A3 to A2 when we tightened criteria. Nextcloud scores A3 with a D4 diagnostic flag. Every score has a one-line gap explanation. The scoring is reproducible — that was the goal.
+The model is applied to itself. Signal went from A3 to A2 and Briar from A3 to A0 when the criteria were tightened. In December 2026 the whole catalog was recounted under v1.2: 509 of 604 trajectory signals changed, because most of them described the current state of a project, and a signal must record a change. The same pass corrected Redis from A2 to A3 (the license had been lowering the A level, which belongs to the T level) and moved Open WebUI from T2 to T1 after its license change.
+
+The scoring is reproducible. That was the goal, and it still is.
 
 ---
 
@@ -21,153 +23,127 @@ The model works. Signal went from A3 to A2 when we tightened criteria. Nextcloud
 
 Features that make TAS bigger are only valuable if the core is trustworthy.
 
-**Core = unassailable.** Every card has a complete TAS Score. Every assessment is reproducible. Trajectory is becoming a signal, not an opinion.
+**Core = unassailable.** Every card has a complete TAS Score. Every assessment is reproducible. Every rule that decides a score is written down in the Assessment Criteria.
 
-**Scale = multiplier.** Community contributions, external validations, distribution — these amplify a strong core. They cannot fix a weak one.
+**Scale = multiplier.** Community contributions, external validations, distribution: these amplify a strong core. They cannot fix a weak one.
 
 ---
 
 ## What's done
 
-These items from the original roadmap are complete:
-
 | Item | Status | Notes |
 |------|--------|-------|
-| Catalog: 40+ technologies | ✅ Done | 122 cards, 12 categories |
-| /test page (viral entry point) | ✅ Done | 30 seconds, 3 questions, share button |
-| Assessment Criteria formalization | ✅ Done | v1.1 with 10 structural + 5 diagnostic checks |
-| Dependency graph visualization | ✅ Done | Auto-generated from frontmatter |
-| Autonomy Map | ✅ Done | Interactive SVG, 12 constellations, trajectory colors |
+| Catalog | ✅ Done | 151 cards; catalog index, autonomy map and counters agree |
+| /test page | ✅ Done | 30 seconds, 3 questions, share button |
+| Assessment Criteria | ✅ Done | v1.1: named sub-cases for partial answers, mechanical A-level table. v1.2: trajectory direction |
+| Trajectory signals formalized | ✅ Done | v1.2: change in the last 3 years, evidence rules, mechanical aggregation |
+| `trajectory` field in every card | ✅ Done | Maps and graphs now read the computed direction |
+| Failure Modes in recipes | ✅ Done | 9 of 9 recipes |
+| Dependency graph | ✅ Done | Auto-generated from frontmatter |
+| Autonomy Map | ✅ Done | Interactive SVG, trajectory colors |
 | Card Builder | ✅ Done | Community submissions without GitHub |
 | Validate the Model page | ✅ Done | 4 pilot assessments, open invitation |
-| Recipes expanded | ✅ Done | 9 recipes including Mobile Stack |
-| TAS Score gap explanation | ✅ Done | One line per card |
-| Dependency frontmatter | ✅ Done | `depends_on` / `depended_by` in cards |
-| Recommended Stack page | ✅ Done | Visual landing with recipe cards |
-| Mobile Apps page | ✅ Done | GrapheneOS + app recommendations |
+| Issue templates | ✅ Done | Dispute a rating, suggest a technology |
+| Recommended Stack, Mobile Apps | ✅ Done | |
 
 ---
 
-## Priority 1 — Fix what's broken
+## Priority 1: Fix what's broken
 
 *These create wrong impressions right now.*
 
-### 1.1 Catalog Index vs. navigation mismatch
+### 1.1 Sidebar shows fewer cards than the catalog
 
-**Problem:** The sidebar navigation shows ~96 cards. The Autonomy Map and main page claim 122. The Catalog Index page shows a different subset. Three different numbers for the same catalog.
+**Problem:** The catalog index, the autonomy map and the counters all show 151. The sidebar lists 125, because the 26 mobile apps are hidden from it and shown on the Mobile Apps page instead. A reader who counts sees two numbers.
 
-**Impact:** An attentive reader notices the mismatch and questions accuracy — exactly what TAS can't afford.
+**Solution:** Collapse the Technology Catalog sidebar to a single link to the Catalog Index, or to category groups. Individual cards stay reachable through the index filters, the map and search.
 
-**Solution:** Ensure the GitHub Action that generates `catalog/index.md` also feeds the sidebar navigation data, or collapse navigation to point to Catalog Index only (instead of listing every card in the sidebar).
-
-**Effort:** Low-medium. Debugging the Action + Jekyll nav config.
+**Effort:** Low.
 
 ---
 
-### 1.2 Sidebar navigation overload
+### 1.2 Stale facts in cards
 
-**Problem:** 96+ card links in the sidebar make it unusable. The nav is longer than most pages.
+**Problem:** The v1.2 recount found cards whose evidence no longer matched public sources: MinIO, Netdata, Open WebUI, Redis, Docker, ChatGPT. Only 3 cards carry a "Last verified" date.
 
-**Solution:** Collapse the Technology Catalog sidebar to show only category groupings or top-level link to Catalog Index. Individual cards are discoverable through Catalog Index filters, Autonomy Map, and search.
+**Solution:** A `last_verified` frontmatter field on every card, shown on the card and in the index. A periodic pass that re-checks the cards with the oldest dates against their sources first.
 
-**Effort:** Low. Jekyll `_data/navigation.yml` or frontmatter `nav_exclude`.
+**Effort:** Medium. The field is cheap; the re-checks are the work.
 
 ---
 
-## Priority 2 — Strengthen the core
+### 1.3 Trajectory text written before v1.2
+
+**Problem:** In 90 cards the direction changed in the recount, but the paragraph under it still explains the old reasoning. Each of these cards carries a note that the direction was recomputed and the text is background.
+
+**Solution:** Rewrite those paragraphs card by card, starting with the cards that now read `closing`, `opening` or `mixed`.
+
+**Effort:** Medium, spread over time.
+
+---
+
+### 1.4 Critical criteria line
+
+**Problem:** The one-line "Critical criteria" context exists in 30 of 151 cards.
+
+**Solution:** Add it to the rest, by category.
+
+**Effort:** Low.
+
+---
+
+## Priority 2: Strengthen the core
 
 *These make TAS more credible.*
 
-### 2.1 Formalize Trajectory Signals
+### 2.1 Indicator for unrequested network connections
 
-**Current state:** Trajectory is rated as opening / stable / mixed / closing — but based on judgment.
+**Case:** In October 2026 three independent parties reported that Qwen3.8 models, run as agents, generate fetches to vendor storage hosts that the task did not ask for. The Apache-licensed weights still score A3/T2: nothing in the structural questions or the license changes. No diagnostic indicator in v1.2 catches it either.
 
-**Solution:** Define 4 measurable signals:
-
-1. **License change** — has the license become more restrictive in the last 3 years?
-2. **Feature gating** — have features moved from community to paid tier?
-3. **Self-hosting friction** — have new versions introduced cloud dependencies?
-4. **Governance concentration** — single maintainer? declining community contribution?
-
-Each signal: ✅ (opening) / ➖ (neutral) / ⚠️ (closing). Auditable, disputable.
-
-**Effort:** Medium. Update template-card.md + retroactively apply.
+**Candidate for v1.3:** a diagnostic indicator for software that opens network connections the user did not configure. Before adding it, list every card it would affect, because it would also catch ordinary telemetry.
 
 ---
 
-### 2.2 Add Failure Modes to Recipes
+### 2.2 Trajectory history
 
-**Problem:** Recipes show how to build but not what breaks.
-
-**Solution:** Add a `## Failure Modes` section to every recipe — component, failure, impact, recovery.
-
-**Effort:** Medium. Requires thinking through each recipe's critical path.
+**Mechanism:** a `trajectory_history` array in frontmatter: date, event, signal, direction. Now that direction is computed by a rule, the history shows how a project moved, and the recount itself becomes the first entry.
 
 ---
 
-### 2.3 Context Weights by Category
+### 2.3 Wording on the AI tools page
 
-**Problem:** Pause is more critical for a security camera than a media server.
-
-**Solution:** One line per card: `Critical criteria: Pause, Exit` — marking which structural questions matter most for this category. Does not change the score. Adds context.
-
-**Effort:** Very low.
+Four sentences on docs/ai-tools.md still follow a pattern that reads as machine-written. They are being rewritten by hand.
 
 ---
 
-## Priority 3 — Community and peer review
+## Priority 3: Community and peer review
 
 *These matter once external attention arrives.*
 
 ### 3.1 First external validation
 
-The Validate the Model page invites independent assessments. Zero external submissions so far. The first one carries disproportionate weight.
+The Validate the Model page invites independent assessments. There have been no external submissions so far. The first one carries disproportionate weight, whether it agrees or not.
 
-**Action:** When publishing on HN or Reddit, frame the ask as "try to break our scores" — not "check out our project." Disagreement is more valuable than agreement.
+### 3.2 Review checklist for contributions
 
----
-
-### 3.2 Peer review process for contributions
-
-**Mechanism:**
-
-- Card Builder and GitHub Issues as contribution entry points (already exist)
-- PR review checklist: complete TAS Score? Trajectory signals? Dependency fields?
-- Every external assessment published — whether it agrees or not
-
-**Why it matters:** At 122 cards, the catalog is large enough that unchecked growth turns assessments into opinions.
+Card Builder and the issue templates are the entry points. Missing: a pull request template with the review checklist. Complete TAS Score? Four trajectory signals with dated evidence? Dependency fields? `last_verified`?
 
 ---
 
-### 3.3 Trajectory tracking over time
+## Priority 4: Distribution
 
-**Mechanism:** `trajectory_history` array in frontmatter — date, event, signal direction. Turns Trajectory from a snapshot into a living record.
+| Channel | Status | What we learned |
+|---------|--------|-----------------|
+| r/selfhosted | Posted March 2026; removed by Reddit's filters | Readers judged the text machine-written. The channel stays closed until the account is in good standing. |
+| Hacker News | Show HN not possible yet (account standing) | Comments must be written by hand. A Show HN comes after real participation. |
+| dev.to | Published | Little reach without an audience on the platform |
+| LinkedIn | Published | |
+| awesome-selfhosted | Not yet | Submit TAS as a meta-resource: the catalog evaluates what the list contains |
+| Хабр | Not yet | Russian-language audience. Practical tone, no philosophy in the headline |
 
----
+**Rules for every next post:** written by hand, in plain words; no TAS scores or terms in the text, because the audience does not know them; open with one concrete result that surprises; the framework comes later, if anyone asks.
 
-## Priority 4 — Distribution
-
-*After Priority 1 is fixed.*
-
-### 4.1 Hacker News
-
-Post: "Show HN: Three questions that reveal who controls your infrastructure"
-Entry point: /test.html → Validate the Model → Catalog.
-Timing: After nav mismatch is fixed.
-
-### 4.2 r/selfhosted
-
-Different framing: practical, recipe-first.
-Entry point: Minimal Autonomous Server recipe.
-Post link in first comment (low karma account).
-
-### 4.3 awesome-selfhosted
-
-Submit TAS as a meta-resource. The catalog evaluates what awesome-selfhosted lists.
-
-### 4.4 Хабр
-
-Use existing Russian-language material. Practical tone, no philosophy in the headline.
+**Material for the next post:** the v1.2 recount. A ruler that corrected itself by its own rule.
 
 ---
 
@@ -175,20 +151,20 @@ Use existing Russian-language material. Practical tone, no philosophy in the hea
 
 | Item | Why not now |
 |------|------------|
-| 1-click deploy | Needs failure modes in recipes first |
-| API for catalog data | Schema is stable enough, but audience isn't there yet |
-| Localization (full RU) | After EN content is stable. Хабр post can use existing material |
+| 1-click deploy | Recipes need a verified-date discipline first |
+| API for catalog data | The schema is stable; the audience is not there yet |
+| Localization (full RU) | After EN content is stable. A Хабр post can use existing material |
 | Mobile app | Not in scope. Web-first |
 | Economic model / monetization | Premature. Need users first |
-| TAS-specific domain | Reserved (miri.life purchased). Acquire when ready |
 
 ---
 
 ## Definition of Done for Priority 1
 
-- [ ] Sidebar nav, Catalog Index, Autonomy Map, and main page all show the same card count
-- [ ] Sidebar navigation is collapsed (cards not individually listed)
-- [ ] ROADMAP.md reflects actual project state (this document)
+- [ ] Sidebar, catalog index, autonomy map and main page all show the same card count
+- [ ] Every card has `last_verified`
+- [ ] No trajectory paragraph contradicts its computed direction
+- [ ] Every card has a Critical criteria line
 
 ---
 
