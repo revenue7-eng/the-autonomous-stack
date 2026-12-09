@@ -62,7 +62,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
-| [Redis](redis.md) | **A2** | **T1** | In-memory data structure store. |
+| [Redis](redis.md) | **A3** | **T2** | In-memory data structure store. |
 
 ### Cloud
 
@@ -122,7 +122,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | [Mistral Medium](mistral-medium.md) | **A3** | **T1** | Mistral's Modified-MIT tier — Mistral Medium 3.5 (128B dense, 256K context, multimodal, released April 2026) and Devstra... |
 | [Mistral](mistral.md) | **A3** | **T2** | Open-weight model family from Mistral AI (Paris) under the Apache-2.0 license — Mistral 7B, Mixtral 8x7B/8x22B, Mistral ... |
 | [Ollama](ollama.md) | **A3** | **T2** | Local large language model runtime. |
-| [Open WebUI](open-webui.md) | **A3** | **T2** | Self-hosted web interface for local LLMs. |
+| [Open WebUI](open-webui.md) | **A3** | **T1** | Self-hosted web interface for local LLMs. |
 | [Phi](phi.md) | **A3** | **T2** | Microsoft Research's small-but-capable open-weight family — Phi-4 (14B) and its variants (Phi-4-mini, Phi-4-multimodal, ... |
 | [Piper](piper.md) | **A3** | **T2** | Fast local text-to-speech engine. |
 | [Qwen3.8-Max (open weights)](qwen3-8-max.md) | **A3** | **T1** | Alibaba's first Max-tier model with downloadable weights. |
