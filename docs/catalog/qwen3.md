@@ -22,12 +22,12 @@ nav_order: 99
 # Qwen3
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: the hosted DashScope API collects usage data and requires an account, and Alibaba is subject to the Chinese regulatory environment. The self-hosted open-weight variant scored here carries none of this.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Alibaba). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [Qwen3 (Apache open)](qwen3.md) · [Qwen3.8-Max weights (Qwen3.8-Max License)](qwen3-8-max.md) · [Qwen-Max (API only)](qwen-max.md)
 _This card scores the **Apache-2.0 open-weight line**. The Qwen3.8-Max weights ship under a custom non-OSI license and are a separate object; the hosted Qwen-Max API is a third. See the family links._
 
-**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted DashScope API (Alibaba Cloud Model Studio): A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted DashScope API (Alibaba Cloud Model Studio): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

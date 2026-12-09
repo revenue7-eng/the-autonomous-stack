@@ -21,12 +21,12 @@ nav_order: 99
 # DeepSeek-R1
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: hosted API (api.deepseek.com) collects usage data and requires account — trajectory mixed due to Chinese regulatory environment.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (DeepSeek). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
 _This card scores the **full 671B model only.** The distilled variants are separate objects with different base licenses — see the family links above._
 
-**⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted API (api.deepseek.com): A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted API (api.deepseek.com): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

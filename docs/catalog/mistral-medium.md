@@ -22,12 +22,12 @@ nav_order: 99
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > _(T1 not T2: the "Modified MIT" license adds a revenue clause — no rights if your company's consolidated monthly revenue exceeds $20M — which is not OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; only license transparency drops.)_
-> _(D4 not D5: the hosted La Plateforme API collects usage data and requires an account.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Mistral AI). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [Mistral (Apache open)](mistral.md) · [Mistral Medium (Modified MIT)](mistral-medium.md)
 _This card scores the **Modified-MIT tier** — Mistral Medium 3.5 and Devstral 2. The Apache-2.0 core lineup is a separate object — see the family link._
 
-**⚠️ Two-mode tool.** Self-hosted open weights: A3/T1. Hosted La Plateforme API: A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted open weights: A3/T1. Hosted La Plateforme API: A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

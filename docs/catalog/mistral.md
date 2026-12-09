@@ -21,12 +21,12 @@ nav_order: 99
 # Mistral
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: the hosted La Plateforme API collects usage data and requires an account. The self-hosted open-weight variant scored here carries none of this.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Mistral AI). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [Mistral (Apache open)](mistral.md) · [Mistral Medium (Modified MIT)](mistral-medium.md)
 _This card scores the **Apache-2.0 open-weight models**. The Modified-MIT tier (Mistral Medium 3.5, Devstral 2) carries a non-OSI revenue clause and is a separate object — see the family link._
 
-**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted La Plateforme API: A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted La Plateforme API: A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

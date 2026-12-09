@@ -21,7 +21,7 @@ nav_order: 99
 # Phi
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: a hosted option exists via Azure AI Foundry (account + per-token pricing). The self-hosted MIT weights scored here carry none of this.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Microsoft). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 ## Brief Description
 

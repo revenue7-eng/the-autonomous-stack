@@ -21,9 +21,9 @@ nav_order: 99
 # MiroThinker
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: hosted app (dr.miromind.ai) builds user profiles and requires account — trajectory mixed due to commercial push alongside open weights.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (MiroMind). The self-hosted weights trigger no D1 to D4 indicator.)_
 
-**⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted app (dr.miromind.ai): A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted app (dr.miromind.ai): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

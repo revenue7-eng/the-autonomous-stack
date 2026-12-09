@@ -21,12 +21,12 @@ nav_order: 99
 # Gemma 4
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: the hosted option via Google AI Studio / Vertex AI collects usage data and requires a Google account. The self-hosted Apache-2.0 weights scored here carry none of this.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Google). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [Gemma 2 / 3 (Gemma Terms)](gemma.md) · [Gemma 4 (Apache 2.0)](gemma-4.md)
 _This card scores **Gemma 4** — the first Gemma under Apache-2.0. Gemma 3 and earlier remain under the custom Gemma Terms of Use (T1) — see the family link._
 
-**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted via Google AI Studio / Vertex AI: A1/T1. This card scores the self-hosted open-weight variant.
+**⚠️ Two-mode tool.** Self-hosted open weights: A3/T2. Hosted via Google AI Studio / Vertex AI: A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 

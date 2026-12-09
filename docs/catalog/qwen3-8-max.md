@@ -23,7 +23,7 @@ nav_order: 99
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > _(T1 not T2: the Qwen3.8-Max License adds an attribution trigger and a separate-license trigger, neither of which is OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; only license transparency drops.)_
-> _(D4 not D5: the hosted Qwen3.8-Max API collects usage data and requires an account.)_
+> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Alibaba). The self-hosted weights trigger no D1 to D4 indicator.)_
 
 **Family:** [Qwen3 (Apache open)](qwen3.md) · [Qwen3.8-Max weights (Qwen3.8-Max License)](qwen3-8-max.md) · [Qwen-Max (API only)](qwen-max.md)
 _This card scores the **Qwen3.8-2.4T-A95B weights** (and the FP8 variant). The Apache-2.0 line, including Qwen3.8-27B from the same release, is a separate object. The hosted Qwen-Max API is a third._
