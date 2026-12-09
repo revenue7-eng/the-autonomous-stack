@@ -68,6 +68,8 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 
 **Solution:** A `last_verified` frontmatter field on every card, shown on the card and in the index. A periodic pass that re-checks the cards with the oldest dates against their sources first.
 
+Telemetry needs the same pass. Cards describe it only when someone noticed it: Loki, for example, sends anonymous usage statistics to Grafana Labs by default, and its card does not say so.
+
 **Effort:** Medium. The field is cheap; the re-checks are the work.
 
 ---
@@ -96,11 +98,13 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 
 *These make TAS more credible.*
 
-### 2.1 Indicator for unrequested network connections
+### 2.1 Unrequested network connections: decided, not added
 
-**Case:** In October 2026 three independent parties reported that Qwen3.8 models, run as agents, generate fetches to vendor storage hosts that the task did not ask for. The Apache-licensed weights still score A3/T2: nothing in the structural questions or the license changes. No diagnostic indicator in v1.2 catches it either.
+**Case:** In October 2026 three independent parties reported that Qwen3.8 models, run as agents, generate fetches to vendor storage hosts that the task did not ask for. The Apache-licensed weights still score A3/T2, and no diagnostic indicator in v1.2 catches it.
 
-**Candidate for v1.3:** a diagnostic indicator for software that opens network connections the user did not configure. Before adding it, list every card it would affect, because it would also catch ordinary telemetry.
+**Decision (December 2026):** no new indicator for now. An impact check found that every other documented case in the catalog is telemetry, which D1 already counts; a broad indicator would count it twice. A narrow one would affect a single card. The behaviour stays recorded in the Qwen3 card, without a score change.
+
+**Revisit when:** several independent cases of this kind exist across different cards.
 
 ---
 
