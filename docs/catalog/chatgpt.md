@@ -71,7 +71,7 @@ No self-hosted option exists.
 
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Self-hosted ChatGPT-like experience. Free, private, offline. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Self-hosted ChatGPT-like experience. Free, private, offline. |
 | [llama.cpp](llama-cpp.md) | A3 / T2 | Low-level inference. Maximum control. |
 | [MiroThinker](mirothinker.md) | A3 / T2 | Open-weight reasoning model for research tasks. |
 

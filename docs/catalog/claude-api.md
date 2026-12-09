@@ -71,7 +71,7 @@ No self-hosted option exists.
 
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Self-hosted chat. Free, private, offline. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Self-hosted chat. Free, private, offline. |
 | [MiroThinker](mirothinker.md) | A3 / T2 | Open-weight reasoning model. |
 | [DeepSeek-R1](deepseek-r1.md) | A3 / T2 | Open-weight reasoning. MIT licensed. |
 

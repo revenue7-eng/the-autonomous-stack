@@ -93,7 +93,7 @@ Give your local models a usable frontend.
 <a href="catalog/open-webui.html" style="display:block;border:1px solid #d0d7de;border-radius:10px;padding:16px;text-decoration:none;color:inherit;">
 <div style="font-size:16px;font-weight:600;">Open WebUI</div>
 <div style="font-size:12px;color:#888;margin:4px 0;">→ Local alternative to: the ChatGPT interface</div>
-<div style="font-size:13px;color:#2ea043;font-weight:600;">A3/T2</div>
+<div style="font-size:13px;color:#58a6ff;font-weight:600;">A3/T1</div>
 <div style="font-size:13px;color:#666;margin-top:6px;">Self-hosted ChatGPT-like UI. Connects to Ollama or any OpenAI-compatible API. Multi-user, RAG, web search built in.</div>
 </a>
 <a href="catalog/lm-studio.html" style="display:block;border:1px solid #d0d7de;border-radius:10px;padding:16px;text-decoration:none;color:inherit;">

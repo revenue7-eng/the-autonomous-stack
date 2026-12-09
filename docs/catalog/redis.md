@@ -1,19 +1,19 @@
 ---
 nav_exclude: false
-trajectory: "closing"
+trajectory: "mixed"
 parent: "Technology Catalog"
 nav_order: 99
 title: "Redis"
 category: "storage/cache"
 status: "stable"
-license: "RSALv2 / SSPLv1"
+license: "AGPL-3.0 / RSALv2 / SSPLv1"
 source: "https://github.com/redis/redis"
 repository: "https://github.com/redis/redis"
 documentation: "https://redis.io/docs"
 docker_image: "redis"
 community: "https://discord.gg/redis"
-autonomy_level: "A2"
-transparency_level: "T1"
+autonomy_level: "A3"
+transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: ["prometheus"]
 depended_by: []
@@ -22,16 +22,20 @@ critical_criteria: ["Exit", "External Dependencies"]
 
 # Redis
 
-> **TAS Score: S3/3 — D2/5 · A2 / T1**
-> _(T1 not T2: RSALv2 and SSPLv1 are NOT OSI-approved licenses — license changed from BSD in 2024. D2: license change ⚠️, governance ⚠️, trajectory closing.)_
+> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> _(T2: since Redis 8 (May 2025) Redis Open Source can be used under AGPL-3.0, an OSI-approved license, as one of three license options. A3: Pause, Exit and Recoverability all pass; the earlier A2 lowered autonomy because of the license, which belongs on the T axis. D4 not D5: D5 Trajectory, the license became more restrictive in March 2024, inside the last 3 years.)_
 
 ## Why the score changed
 
-Redis was BSD-3-Clause (A3/T2, opening) until March 2024 when Redis Ltd. changed the license to RSALv2 / SSPLv1 — neither of which is OSI-approved. This is a textbook trajectory event: a project that was in Lux (A3/T2) moved to Vigil/Stella zone overnight. The community responded with Valkey (Linux Foundation fork, BSD-3-Clause).
+Redis was BSD-3-Clause until March 2024, when Redis Ltd. moved it to RSALv2 / SSPLv1. Neither is OSI-approved, so Redis dropped to T1, and the community forked it as Valkey (Linux Foundation, BSD-3-Clause).
+
+In May 2025 Redis 8 added AGPL-3.0 as a third license option and moved the Redis Stack features (JSON, time series, query engine) into the open core. With an OSI-approved option available, Redis is T2 again.
+
+The autonomy level was also corrected, from A2 to A3. All three structural tests pass, and under the mechanical aggregation table that is A3 with no exceptions. The license affects the T level, not the A level.
 
 ## Brief Description
 
-In-memory data structure store. Used as cache, message broker, and session store. Extremely fast. Redis is no longer open source as of March 2024. **Valkey** is the community fork that preserved the open-source license.
+In-memory data structure store. Used as cache, message broker, and session store. Extremely fast. Since Redis 8 (May 2025), Redis Open Source is available under AGPL-3.0, alongside RSALv2 and SSPLv1. **Valkey**, the Linux Foundation fork from 2024, remains BSD-3-Clause.
 
 ## Architectural Role
 
@@ -52,7 +56,7 @@ Storage layer. In-memory cache and message broker. Used by many applications for
 | Pause                 | ✅     | Clean stop; optional persistence |
 | Exit                  | ✅     | RDB/AOF export; Valkey is wire-compatible |
 | Recoverability        | ✅     | RDB snapshot backup |
-| Visibility            | ⚠️     | Source available but not OSI-approved license |
+| Visibility            | ✅     | Full source; AGPL-3.0 option since Redis 8 |
 | External Dependencies | ✅     | Runs fully self-contained |
 
 ## Autonomous Alternatives
@@ -66,17 +70,17 @@ Storage layer. In-memory cache and message broker. Used by many applications for
 
 ## Trajectory
 
-**Direction: closing**
+**Direction: mixed**
 
-Redis Ltd. changed the license from BSD-3-Clause to RSALv2/SSPLv1 in March 2024 — restricting commercial use of Redis as a managed service. This is not OSI-approved open source. The Linux Foundation immediately forked Redis as Valkey. For new deployments, **Valkey is recommended over Redis**.
+Both movements fall inside the last 3 years. In March 2024 the license left OSI and the community forked the project as Valkey. In May 2025 Redis 8 returned to an OSI-approved option and moved the Stack features into the open core. Across the window the license is OSI-approved at both ends, so License is neutral; the feature move counts as opening and the forced fork as closing. Valkey remains a BSD-licensed, wire-compatible alternative.
 
 **Signal assessment:**
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ⚠️ | BSD-3-Clause → RSALv2/SSPLv1 in March 2024; not OSI-approved |
-| Feature gating | ⚠️ | Redis Stack features (search, JSON) commercial-first |
-| Self-hosting | ✅ | Self-hosting still works; license change affects service providers |
+| License | ➖ | BSD-3-Clause → RSALv2/SSPLv1 in March 2024; AGPL-3.0 added as an option from Redis 8 (May 2025). OSI-approved at both ends of the window. |
+| Feature gating | ✅ | Redis Stack features (JSON, time series, query engine) moved into the AGPL core in Redis 8 (May 2025). |
+| Self-hosting | ➖ | Self-hosting works as before; no cloud dependency added. |
 | Governance | ⚠️ | Redis Ltd. controls direction; community forked to Valkey in response |
 
 ---
@@ -88,3 +92,5 @@ Redis Ltd. changed the license from BSD-3-Clause to RSALv2/SSPLv1 in March 2024 
 - **Repository:** https://github.com/redis/redis
 - **Docker image:** redis
 - **Valkey fork:** https://github.com/valkey-io/valkey
+- **Licenses:** https://redis.io/community/licenses/
+- **AGPL announcement:** https://redis.io/blog/agplv3/

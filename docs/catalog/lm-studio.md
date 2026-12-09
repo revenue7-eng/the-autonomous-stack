@@ -64,7 +64,7 @@ No Docker, no terminal, no configuration files needed.
 
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Fully open source. More setup, more control. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Open source; Open WebUI License (not OSI) since v0.6.6. More setup, more control. |
 | [Jan](jan.md) | A3 / T2 | Open-source desktop alternative. AGPL-3.0. |
 | [GPT4All](gpt4all.md) | A3 / T2 | Open-source. Simpler but less polished. |
 

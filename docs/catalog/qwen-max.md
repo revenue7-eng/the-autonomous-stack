@@ -66,7 +66,7 @@ Cloud-hosted compute/inference. All processing on Alibaba Cloud infrastructure (
 | --- | --- | --- |
 | [Qwen3](qwen3.md) (self-hosted) | A3 / T2 | Alibaba's own open-weight models. Apache-2.0. |
 | [Qwen3.8-Max weights](qwen3-8-max.md) (self-hosted) | A3 / T1 | Same flagship generation as open weights. Custom license, text-only, multi-node hardware. |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Self-hosted chat. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Self-hosted chat. |
 | [DeepSeek-R1](deepseek-r1.md) | A3 / T2 | Open-weight reasoning. |
 
 ---

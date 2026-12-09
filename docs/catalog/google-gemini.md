@@ -62,7 +62,7 @@ Cloud-hosted compute/inference. All processing on Google infrastructure. Deep in
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
 | Gemma (self-hosted) | A3 / T2 | Google's open-weight models. Run via Ollama. |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Self-hosted chat. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Self-hosted chat. |
 | [DeepSeek-R1](deepseek-r1.md) | A3 / T2 | Open-weight reasoning. |
 
 ---

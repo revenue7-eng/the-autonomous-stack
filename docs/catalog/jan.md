@@ -62,7 +62,7 @@ Applications layer: desktop client for local inference. Open-source alternative 
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
 | [LM Studio](lm-studio.md) | A3 / T1 | More polished UI. Closed source. |
-| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T2 | Web-based. More setup. Multi-user. |
+| [Ollama](ollama.md) + [Open WebUI](open-webui.md) | A3 / T1 | Web-based. More setup. Multi-user. |
 | [GPT4All](gpt4all.md) | A3 / T2 | Simpler. Document Q&A focus. |
 
 ---
