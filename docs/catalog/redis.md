@@ -82,7 +82,7 @@ Both movements fall inside the last 3 years. In March 2024 the license left OSI 
 | License | ➖ | BSD-3-Clause → RSALv2/SSPLv1 in March 2024; AGPL-3.0 added as an option from Redis 8 (May 2025). OSI-approved at both ends of the window. |
 | Feature gating | ✅ | Redis Stack features (JSON, time series, query engine) moved into the AGPL core in Redis 8 (May 2025). |
 | Self-hosting | ➖ | Self-hosting works as before; no cloud dependency added. |
-| Governance | ⚠️ | Redis Ltd. controls direction; community forked to Valkey in response |
+| Governance | ⚠️ | Community fork Valkey (March 2024), forced by Redis Ltd.'s license change; Redis Ltd. still controls direction |
 
 ---
 

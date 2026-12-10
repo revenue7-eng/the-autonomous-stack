@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Ubuntu Server
 
-> **TAS Score: S3/3 — D3/5** — A3 / T2
-> D3 not D5: Ubuntu Pro nag messages on login and `apt upgrade` (D2 Urgency); Snap packages auto-update with no user control over timing, phone home to Canonical's Snap Store (D1 Personalisation, D3 Hidden cost); `ubuntu-advantage-tools` installed by default collects system data (D1 Personalisation). Ubuntu is free but increasingly pushes paid services.
+> **TAS Score: S3/3 — D2/5** — A3 / T2
+> D2 not D5: Ubuntu Pro nag messages on login and `apt upgrade`, and Snap packages that refresh with no user control over timing (D2 Urgency); `ubuntu-advantage-tools` installed by default collects system data, and Snap reports to Canonical's Snap Store (D1 Personalisation); Snap packages come only from Canonical's proprietary store backend (D3 Hidden cost: lock-in via a proprietary service). Ubuntu is free but increasingly pushes paid services.
 
 ## Brief Description
 

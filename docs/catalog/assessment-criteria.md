@@ -276,6 +276,8 @@ A single opening change is not lost: a license that becomes OSI-approved also ra
 
 D5 (Trajectory) in the diagnostic score uses the same 3-year window, but it also counts a standing state: governance concentrated in one company or one maintainer. Direction counts only movement. D5 feeds the D-score; direction feeds the maps.
 
+> **Known inconsistency (December 2026).** The standing-state rule above is not applied uniformly. About 31 cards count single-company governance as a D5 concern although their direction is `stable` with no closing signal; about 48 cards record single-company control without a D5 concern. Until this is resolved, D5 scores of company-backed projects are not comparable with each other. The resolution is open in the [roadmap](https://github.com/revenue7-eng/the-autonomous-stack/blob/main/ROADMAP.md) (item 2.2): test whether "the license can be changed by one party alone" separates projects better than "one company controls it", then recount D5 once.
+
 ---
 
 ## Counterarguments (Required)

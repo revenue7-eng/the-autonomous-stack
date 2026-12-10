@@ -24,7 +24,7 @@ last_verified: "2025-05"
 # Nextcloud
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: push notification server is centralized by default (D3 — hidden infrastructure cost)._
+> _D4 not D5: push notification server is centralized by default (D3 Hidden cost: centralized infrastructure)._
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker._
 

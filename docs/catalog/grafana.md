@@ -23,8 +23,8 @@ last_verified: "2026-12-10"
 
 # Grafana
 
-> **TAS Score: S3/3 -- D4/5** -- A3 / T2
-> D4 (not D5): usage reporting to Grafana Labs is enabled by default and must be explicitly disabled (D1 Personalisation).
+> **TAS Score: S3/3 -- D3/5** -- A3 / T2
+> D3 (not D5): usage reporting to Grafana Labs is enabled by default and must be explicitly disabled (D1 Personalisation); preinstalled plugins update themselves on startup without an administrator's action (D2 Urgency: auto-updates without user consent).
 > **Critical criteria for this category:** Recoverability.
 
 
@@ -113,7 +113,7 @@ Add Prometheus as a data source after startup via the web UI or provisioning con
 
 No signal changed direction in the last 3 years. The move from Apache 2.0 to AGPL-3.0 happened in April 2021, outside the window of [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction); AGPL-3.0 is OSI-approved and T2 is unchanged. Core dashboarding and alerting remain open. Enterprise features (SSO with some providers, fine-grained RBAC, reporting, enterprise data source plugins) stay outside the OSS edition.
 
-One change inside the window is recorded as an observation, not a signal: since October 2024 Grafana preinstalls Grafana Labs plugins by default and, in current versions, updates them on startup. Self-hosting is not restricted by it, and it can be switched off (see [Telemetry and outbound connections](#telemetry-and-outbound-connections)). Watch for features migrating from OSS to enterprise-only, and for core functions moving into plugins that are delivered only from grafana.com.
+One change inside the window counts in the D-score (D2 Urgency) but is not a direction signal: since October 2024 Grafana preinstalls Grafana Labs plugins by default and, in current versions, updates them on startup. Self-hosting is not restricted by it, and it can be switched off (see [Telemetry and outbound connections](#telemetry-and-outbound-connections)). Watch for features migrating from OSS to enterprise-only, and for core functions moving into plugins that are delivered only from grafana.com.
 
 **Signal assessment:**
 

@@ -39,6 +39,7 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 | Trajectory signals formalized | ✅ Done | v1.2: change in the last 3 years, evidence rules, mechanical aggregation |
 | `trajectory` field in every card | ✅ Done | Maps and graphs now read the computed direction |
 | `last_verified` field in every card | ✅ Done | Shown on the card and in the index; re-checks continue under 1.2 |
+| Diagnostic labels and D-score check | ✅ Done | D1–D5 labels in every card instead of Q1–Q8; generator warns when the D number does not match the named concerns |
 | Failure Modes in recipes | ✅ Done | 9 of 9 recipes |
 | Dependency graph | ✅ Done | Auto-generated from frontmatter |
 | Autonomy Map | ✅ Done | Interactive SVG, trajectory colors |
@@ -111,13 +112,25 @@ Telemetry needs the same pass. Cards describe it only when someone noticed it: L
 
 ---
 
-### 2.2 Trajectory history
+### 2.2 D5 and single-company governance
+
+**Problem:** Assessment Criteria v1.2 counts "governance concentrated in one company or one maintainer" as a D5 concern. An audit in December 2026 found it applied both ways: about 31 cards count it (direction `stable`, no closing signal), about 48 cards with the same situation do not. Moving all cards to either reading changes 30 to 50 scores.
+
+**Candidate indicator:** the mechanism behind every relicensing is that one party holds the rights to all the code (a CLA with copyright assignment, or a single copyright holder) and can change the license alone. Projects with a DCO and many copyright holders cannot. This separates projects where "one company" is a real risk from those where it is not.
+
+**Test before deciding:** would the indicator have flagged Redis, Vault and MinIO before they changed course, and how many of 10 to 15 control projects does it fire on. Then one decision and one recount of D5, not two.
+
+**Waiting on this:** Tailscale, n8n, Notion, MySQL and DeepSeek-R1-Distill-Llama, whose D score depends on the answer. Their other facts are already checked.
+
+---
+
+### 2.3 Trajectory history
 
 **Mechanism:** a `trajectory_history` array in frontmatter: date, event, signal, direction. Now that direction is computed by a rule, the history shows how a project moved, and the recount itself becomes the first entry.
 
 ---
 
-### 2.3 Wording on the AI tools page
+### 2.4 Wording on the AI tools page
 
 Four sentences on docs/ai-tools.md still follow a pattern that reads as machine-written. They are being rewritten by hand.
 

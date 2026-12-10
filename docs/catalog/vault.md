@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Vault
 
-> **TAS Score: S3/3 — D3/5** — A3 / T1
-> D3 (not D5): license changed from MPL-2.0 to BSL 1.1 in 2023 — no longer OSI-approved (D5 Trajectory, closing); IBM acquisition adds governance uncertainty (D5 Trajectory). Community fork OpenBao (MPL-2.0) is the open alternative.
+> **TAS Score: S3/3 — D4/5** — A3 / T1
+> D4 (not D5): IBM completed its acquisition of HashiCorp in February 2025, a governance change inside the 3-year window (D5 Trajectory). The license change from MPL-2.0 to BSL 1.1 (August 2023) is now outside the window; its result is reflected in T1. Community fork OpenBao (MPL-2.0) is the open alternative.
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -100,7 +100,7 @@ Start with: vault server -config=config.hcl
 
 **Direction: closing**
 
-In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — not an OSI-approved open-source licence. In 2024, IBM acquired HashiCorp. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
+In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — not an OSI-approved open-source licence. IBM announced the acquisition of HashiCorp in April 2024 and completed it in February 2025. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
 
 **Signal assessment:**
 
@@ -109,7 +109,7 @@ In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — no
 | License | ➖ | MPL-2.0 → BSL 1.1 in August 2023, outside the 3-year window; the result is reflected in T1. |
 | Feature gating | ➖ | Enterprise features (namespaces, HSM support, advanced auth) have always been gated; trend continues. |
 | Self-hosting | ➖ | Self-hosting still works; no cloud dependency introduced. |
-| Governance | ⚠️ | IBM acquired HashiCorp in 2024; community fork (OpenBao) created in response. |
+| Governance | ⚠️ | IBM's acquisition of HashiCorp, announced April 2024, completed February 2025; community fork (OpenBao) created in response to the license change. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

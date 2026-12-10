@@ -247,6 +247,7 @@ def load_cards():
             't_num': t_num,
             'trajectory': trajectory,
             'last_verified': last_verified,
+            'body': body,
             'description': description,
             'section': section,
             'subsection': subsection,
@@ -581,6 +582,51 @@ def report_last_verified(cards):
         print(f'  WARNING: {slug}.md has missing or malformed last_verified')
 
 
+# Check: D score against the concerns named in the explanation
+
+D_NAMES = {'Personalisation': 'D1', 'Urgency': 'D2', 'Hidden cost': 'D3',
+           'Transparency fragility': 'D4', 'Trajectory': 'D5'}
+D_FROM_COUNT = {0: 5, 1: 4, 2: 3, 3: 2, 4: 1, 5: 1}
+
+
+def named_concerns(text):
+    """Diagnostic concerns an explanation names, as a set of 'D1'..'D5'."""
+    text = re.sub(r'\bD[1-5]\s*\(?not D5\)?', ' ', text)
+    found = set()
+    for sentence in re.split(r'(?<=[.;])\s+', text):
+        if re.search(r'\bclean\b', sentence, re.I):
+            continue
+        for a, b in re.findall(r'\bD([1-5])[–-]D([1-5])\b', sentence):
+            found.update(f'D{i}' for i in range(int(a), int(b) + 1))
+        for name, label in D_NAMES.items():
+            if re.search(r'\b' + label + r'\s+' + re.escape(name), sentence) or \
+               re.search(re.escape(name) + r'\s*⚠️', sentence, re.I):
+                found.add(label)
+    return found
+
+
+def report_d_scores(cards):
+    mismatched = []
+    for c in cards:
+        m = re.search(r'^> \*\*TAS Score: S\d/3\s*\S+\s*D(\d)/5', c['body'], re.M)
+        if not m:
+            continue
+        d = int(m.group(1))
+        lines = []
+        for line in c['body'][m.end():].split('\n')[1:]:
+            if not line.startswith('>') or 'Critical criteria' in line:
+                break
+            lines.append(line)
+        named = named_concerns(' '.join(lines))
+        if d == 5 and not named:
+            continue
+        if not named or D_FROM_COUNT[len(named)] != d:
+            mismatched.append((c['slug'], d, sorted(named)))
+    print(f'  D-score check: {len(mismatched)} cards where D does not match the named concerns')
+    for slug, d, named in mismatched:
+        print(f"  WARNING: {slug}.md is D{d}/5 but names {', '.join(named) or 'no concern'}")
+
+
 def main():
     print('Loading cards from frontmatter...')
     cards = load_cards()
@@ -595,6 +641,7 @@ def main():
     generate_dependency_graph(cards)
     update_technology_counts(cards)
     report_last_verified(cards)
+    report_d_scores(cards)
 
     print(f'\nDone. All outputs generated from {len(cards)} cards.')
 
