@@ -17,7 +17,7 @@ The catalog includes both autonomous alternatives and the mainstream services th
 
 See [Assessment Scale](assessment-scale.md) for detailed definitions.
 
-*157 technologies evaluated.*
+*159 technologies evaluated.*
 
 ---
 
@@ -29,6 +29,13 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 |------------|----------|--------------|-------------|
 | [AdGuard Home](adguard-home.md) | **A3** | **T2** | Network-wide software for blocking ads, trackers, and malware. |
 | [Pi-hole](pi-hole.md) | **A3** | **T2** | Network-wide ad blocker and DNS sinkhole. |
+
+### Firewall
+
+| Technology | Autonomy | Transparency | Description |
+|------------|----------|--------------|-------------|
+| [OPNsense](opnsense.md) | **A3** | **T2** | Firewall and router distribution based on FreeBSD, developed by Deciso B.V. |
+| [pfSense CE](pfsense.md) | **A3** | **T2** | Firewall and router distribution based on FreeBSD, developed by Netgate. |
 
 ### Proxy
 
