@@ -16,6 +16,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
+last_verified: "never"
 ---
 
 # Ente Photos

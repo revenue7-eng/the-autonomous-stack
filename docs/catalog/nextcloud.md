@@ -18,6 +18,7 @@ critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
+last_verified: "2025-05"
 ---
 
 # Nextcloud
@@ -25,7 +26,7 @@ nav_order: 99
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _D4 not D5: push notification server is centralized by default (D3 — hidden infrastructure cost)._
 >
-> _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker. Last verified: 2025-05._
+> _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker._
 
 ## Brief Description
 

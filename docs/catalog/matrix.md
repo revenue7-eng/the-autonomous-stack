@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Recoverability"]
+last_verified: "never"
 ---
 
 # Matrix / Element

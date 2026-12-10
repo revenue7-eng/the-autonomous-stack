@@ -16,6 +16,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["External Dependencies"]
+last_verified: "never"
 ---
 
 # Aurora Store

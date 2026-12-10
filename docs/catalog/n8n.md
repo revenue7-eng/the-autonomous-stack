@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Trajectory"]
+last_verified: "never"
 ---
 
 # n8n

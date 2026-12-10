@@ -18,6 +18,7 @@ critical_criteria: ["Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
+last_verified: "never"
 ---
 
 # Kopia

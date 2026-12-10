@@ -18,13 +18,14 @@ critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
+last_verified: "2025-05"
 ---
 
 # KeePass
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
 >
-> _Assessment criteria: [v1.1](assessment-criteria.md). Context: desktop app · single-user. Last verified: 2025-05._
+> _Assessment criteria: [v1.1](assessment-criteria.md). Context: desktop app · single-user._
 
 ## Brief Description
 

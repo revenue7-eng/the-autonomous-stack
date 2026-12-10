@@ -15,12 +15,13 @@ depends_on: []                        # required runtime deps — use catalog sl
 optional_deps: []                     # optional integrations e.g. ["prometheus"]
 depended_by: []                       # what uses this — populated by other cards e.g. ["nextcloud", "authentik"]
 critical_criteria: []                 # highest-stakes criteria for this category e.g. ["Exit", "Recoverability"]
+last_verified: "never"                # date facts were last re-checked against sources, "YYYY-MM-DD"
 ---
 
 # Technology Name
 
 > **TAS Score: S_/3 — D_/5** — A_ / T_
-> _(explain any deduction: e.g. "D4 not D5: optional telemetry enabled by default (Q4).")_
+> _(explain any deduction: e.g. "D4 not D5: optional telemetry enabled by default (D1 Personalisation).")_
 > _(if S=3 and D=5, remove the explanation line)_
 
 ## Brief Description

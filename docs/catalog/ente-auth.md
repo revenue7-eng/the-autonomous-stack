@@ -16,6 +16,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Recoverability", "Exit"]
+last_verified: "never"
 ---
 
 # ente Auth

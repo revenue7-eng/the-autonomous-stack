@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: ["prometheus"]
 depended_by: ["nextcloud", "vaultwarden", "authentik", "forgejo", "immich", "plausible", "umami", "joplin", "woodpecker"]
 critical_criteria: ["Exit", "Recoverability"]
+last_verified: "never"
 ---
 
 # PostgreSQL

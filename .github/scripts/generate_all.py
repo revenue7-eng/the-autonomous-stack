@@ -16,6 +16,11 @@ Generates:
 All four outputs are derived from the same frontmatter fields:
   - title, category, autonomy_level, transparency_level, trajectory
 
+last_verified: date the card's facts were last re-checked against its
+sources, "YYYY-MM-DD" (or "YYYY-MM" for older checks), or "never".
+The catalog index shows it; a missing or malformed value is reported
+as a warning at the end of the run.
+
 Marker format:
   HTML files use <!-- AUTO:NAME:START --> / <!-- AUTO:NAME:END -->
   JS blocks use /* AUTO:NAME:START */ / /* AUTO:NAME:END */
@@ -206,6 +211,7 @@ def load_cards():
         transparency = fm.get('transparency_level', '—')
         trajectory = fm.get('trajectory', 'stable')
         slug = filename.replace('.md', '')
+        last_verified = fm.get('last_verified', '')
 
         # Extract description from Brief Description section
         desc_match = re.search(r'## Brief Description\s*\n+(.+?)(?:\n\n|\n##)', body, re.DOTALL)
@@ -240,6 +246,7 @@ def load_cards():
             'a_num': a_num,
             't_num': t_num,
             'trajectory': trajectory,
+            'last_verified': last_verified,
             'description': description,
             'section': section,
             'subsection': subsection,
@@ -344,7 +351,7 @@ def generate_catalog_cards_js(cards):
         lines.append(
             f"  {{name:'{esc_name}',a:{card['a_num']},t:{card['t_num']},"
             f"cat:'{card['group']}',traj:'{card['trajectory']}',"
-            f"url:'{card['slug']}',desc:'{esc_desc}'}},"
+            f"url:'{card['slug']}',lv:'{card['last_verified'] or 'never'}',desc:'{esc_desc}'}},"
         )
 
     replace_between_markers(
@@ -556,6 +563,24 @@ def update_technology_counts(cards):
 
 # ── Main ───────────────────────────────────────────────────────────────────
 
+# Check: last_verified
+
+LAST_VERIFIED_RE = re.compile(r'^(never|\d{4}-\d{2}(-\d{2})?)$')
+
+
+def report_last_verified(cards):
+    bad = [c['slug'] for c in cards if not LAST_VERIFIED_RE.match(c['last_verified'])]
+    never = [c for c in cards if c['last_verified'] == 'never']
+    dated = sorted((c for c in cards if c['last_verified'] != 'never' and c['slug'] not in bad),
+                   key=lambda c: c['last_verified'])
+    print(f'  last_verified: {len(dated)} dated, {len(never)} never')
+    if dated:
+        oldest = ', '.join(f"{c['slug']} ({c['last_verified']})" for c in dated[:3])
+        print(f'    oldest dated: {oldest}')
+    for slug in bad:
+        print(f'  WARNING: {slug}.md has missing or malformed last_verified')
+
+
 def main():
     print('Loading cards from frontmatter...')
     cards = load_cards()
@@ -569,6 +594,7 @@ def main():
     generate_autonomy_map(cards)
     generate_dependency_graph(cards)
     update_technology_counts(cards)
+    report_last_verified(cards)
 
     print(f'\nDone. All outputs generated from {len(cards)} cards.')
 

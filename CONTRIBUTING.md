@@ -22,6 +22,7 @@ Thank you for your interest. TAS is a community-driven project. All contribution
    - `depends_on` — list runtime dependencies using catalog slugs (e.g. `["docker", "postgresql"]`)
    - `optional_deps` — list optional integrations
    - `critical_criteria` — which structural criteria matter most for this category (e.g. `["Exit", "Recoverability"]` for storage tools)
+   - `last_verified`: the date you checked the card's facts against its sources, as `"YYYY-MM-DD"`. Use `"never"` only if you copied facts without checking them. Update it whenever you re-check a card, even if nothing changed.
 3. Assign an **Autonomy Level** (A0–A3) based on the three structural questions: Pause, Exit, Recoverability.
 4. Assign a **Transparency Level** (T0–T2) based on source code availability.
 5. Fill in the **TAS Score** (`S_/3 — D_/5`). If S < 3 or D < 5, add one sentence explaining the deduction directly under the score line.

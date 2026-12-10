@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: ["prometheus", "grafana"]
 depended_by: []
 critical_criteria: ["External Dependencies"]
+last_verified: "never"
 ---
 
 # Netdata

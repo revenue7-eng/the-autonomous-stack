@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: []
 depended_by: []
 critical_criteria: []
+last_verified: "never"
 ---
 
 # BookStack

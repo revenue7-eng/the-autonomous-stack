@@ -16,6 +16,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit"]
+last_verified: "never"
 ---
 
 # K-9 Mail / Thunderbird

@@ -18,6 +18,7 @@ depends_on: []
 optional_deps: []
 depended_by: ["uptime-kuma", "headscale", "joplin", "woodpecker"]
 critical_criteria: ["Exit", "Recoverability"]
+last_verified: "never"
 ---
 
 # SQLite

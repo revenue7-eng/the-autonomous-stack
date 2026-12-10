@@ -18,6 +18,7 @@ critical_criteria: ["Exit", "Recoverability"]
 trajectory: "closing"
 parent: Technology Catalog
 nav_order: 99
+last_verified: "never"
 ---
 
 # Vault

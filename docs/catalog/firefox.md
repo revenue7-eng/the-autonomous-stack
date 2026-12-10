@@ -16,6 +16,7 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Visibility", "External Dependencies"]
+last_verified: "never"
 ---
 
 # Firefox

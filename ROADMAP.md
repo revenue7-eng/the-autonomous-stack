@@ -38,6 +38,7 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 | Assessment Criteria | ✅ Done | v1.1: named sub-cases for partial answers, mechanical A-level table. v1.2: trajectory direction |
 | Trajectory signals formalized | ✅ Done | v1.2: change in the last 3 years, evidence rules, mechanical aggregation |
 | `trajectory` field in every card | ✅ Done | Maps and graphs now read the computed direction |
+| `last_verified` field in every card | ✅ Done | Shown on the card and in the index; re-checks continue under 1.2 |
 | Failure Modes in recipes | ✅ Done | 9 of 9 recipes |
 | Dependency graph | ✅ Done | Auto-generated from frontmatter |
 | Autonomy Map | ✅ Done | Interactive SVG, trajectory colors |
@@ -69,6 +70,8 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 **Solution:** A `last_verified` frontmatter field on every card, shown on the card and in the index. A periodic pass that re-checks the cards with the oldest dates against their sources first.
 
 Telemetry needs the same pass. Cards describe it only when someone noticed it: Loki, for example, sends anonymous usage statistics to Grafana Labs by default, and its card does not say so.
+
+**Status (December 2026):** the field is in every card and shown on the card and in the catalog index. Cards that have not been re-checked read `never` and go first in the pass. Re-checked so far: Loki (2026-12-10), plus KeePass, Nextcloud and Syncthing from 2025-05. The generator prints the count and the oldest dated cards on every run.
 
 **Effort:** Medium. The field is cheap; the re-checks are the work.
 
@@ -166,7 +169,7 @@ Card Builder and the issue templates are the entry points. Missing: a pull reque
 ## Definition of Done for Priority 1
 
 - [ ] Sidebar, catalog index, autonomy map and main page all show the same card count
-- [ ] Every card has `last_verified`
+- [x] Every card has `last_verified`
 - [ ] No trajectory paragraph contradicts its computed direction
 - [ ] Every card has a Critical criteria line
 

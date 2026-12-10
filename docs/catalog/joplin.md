@@ -18,6 +18,7 @@ depends_on: ["docker"]
 optional_deps: ["syncthing", "nextcloud"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
+last_verified: "never"
 ---
 
 # Joplin

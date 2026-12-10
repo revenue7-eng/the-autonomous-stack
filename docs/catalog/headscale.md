@@ -18,6 +18,7 @@ depends_on: ["docker", "wireguard"]
 optional_deps: ["prometheus"]
 depended_by: []
 critical_criteria: ["External Dependencies", "Exit"]
+last_verified: "never"
 ---
 
 # Headscale

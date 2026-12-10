@@ -18,6 +18,7 @@ depends_on: ["docker", "forgejo"]
 optional_deps: ["prometheus"]
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
+last_verified: "never"
 ---
 
 # Woodpecker CI

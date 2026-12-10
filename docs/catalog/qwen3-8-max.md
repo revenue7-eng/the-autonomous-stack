@@ -17,6 +17,7 @@ optional_deps: ["vllm", "sglang"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
+last_verified: "never"
 ---
 
 # Qwen3.8-Max (open weights)

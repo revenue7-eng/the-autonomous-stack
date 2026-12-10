@@ -17,6 +17,7 @@ optional_deps: ["ollama", "vllm", "llama-cpp", "sglang"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
+last_verified: "never"
 ---
 
 # Mistral

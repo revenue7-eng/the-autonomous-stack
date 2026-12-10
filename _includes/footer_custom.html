@@ -1,0 +1,9 @@
+{%- if page.last_verified -%}
+<p class="text-small text-grey-dk-000 mb-0">
+{%- if page.last_verified == "never" -%}
+Facts in this card have not yet been re-checked against their sources.
+{%- else -%}
+Facts in this card last verified against sources: {{ page.last_verified }}.
+{%- endif -%}
+</p>
+{%- endif -%}
