@@ -24,7 +24,7 @@ last_verified: "never"
 # n8n
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
-> D4 not D5: "Sustainable Use License" is source-available but not OSI-approved — commercial use restricted without paid license (D4 Transparency fragility, D5 Trajectory). Self-hosting for personal/internal use is free.
+> D4 not D5: anonymous telemetry to n8n is enabled by default and must be switched off with `N8N_DIAGNOSTICS_ENABLED=false` (D1 Personalisation). The Sustainable Use License (source-available, not OSI-approved, since 2022) is reflected in T1, not in D. Self-hosting for personal/internal use is free.
 
 ## Brief Description
 

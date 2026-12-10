@@ -23,8 +23,7 @@ last_verified: "never"
 
 # Docmost
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: young project (launched 2024) — trajectory needs more time to evaluate; sustainability depends on continued maintainer commitment (D5 Trajectory).
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 ## Brief Description
 

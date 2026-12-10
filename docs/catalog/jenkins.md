@@ -23,8 +23,7 @@ last_verified: "never"
 
 # Jenkins
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: Jenkins is in maintenance mode for new features — development focus has shifted to the ecosystem. Trajectory is stable but not opening (D5 Trajectory).)_
+> **TAS Score: S3/3 — D5/5 · A3 / T2**
 
 ## Brief Description
 

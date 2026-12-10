@@ -21,7 +21,8 @@ last_verified: "never"
 
 # Standard Notes
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 — D4/5** — A3 / T2
+> _(D4 not D5: acquired by Proton in 2024, a governance change inside the 3-year window (D5 Trajectory).)_
 
 ## Brief Description
 

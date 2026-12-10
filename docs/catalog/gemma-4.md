@@ -22,8 +22,7 @@ last_verified: "never"
 
 # Gemma 4
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Google). The self-hosted weights trigger no D1 to D4 indicator.)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **Family:** [Gemma 2 / 3 (Gemma Terms)](gemma.md) · [Gemma 4 (Apache 2.0)](gemma-4.md)
 _This card scores **Gemma 4** — the first Gemma under Apache-2.0. Gemma 3 and earlier remain under the custom Gemma Terms of Use (T1) — see the family link._

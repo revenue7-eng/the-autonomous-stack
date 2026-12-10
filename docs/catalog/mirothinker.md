@@ -22,8 +22,7 @@ last_verified: "never"
 
 # MiroThinker
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (MiroMind). The self-hosted weights trigger no D1 to D4 indicator.)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted app (dr.miromind.ai): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 

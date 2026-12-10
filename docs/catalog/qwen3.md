@@ -22,8 +22,7 @@ last_verified: "never"
 
 # Qwen3
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Alibaba). The self-hosted weights trigger no D1 to D4 indicator.)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **Family:** [Qwen3 (Apache open)](qwen3.md) · [Qwen3.8-Max weights (Qwen3.8-Max License)](qwen3-8-max.md) · [Qwen-Max (API only)](qwen-max.md)
 _This card scores the **Apache-2.0 open-weight line**. The Qwen3.8-Max weights ship under a custom non-OSI license and are a separate object; the hosted Qwen-Max API is a third. See the family links._

@@ -22,8 +22,7 @@ last_verified: "never"
 
 # Mistral
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (Mistral AI). The self-hosted weights trigger no D1 to D4 indicator.)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **Family:** [Mistral (Apache open)](mistral.md) · [Mistral Medium (Modified MIT)](mistral-medium.md)
 _This card scores the **Apache-2.0 open-weight models**. The Modified-MIT tier (Mistral Medium 3.5, Devstral 2) carries a non-OSI revenue clause and is a separate object — see the family link._

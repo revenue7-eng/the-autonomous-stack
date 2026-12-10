@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Logseq
 
-> **TAS Score: S3/3 — D3/5 · A3 / T2**
-> _(D3 not D5: Trajectory ⚠️ — announced DB version with closed sync backend. Hidden cost ⚠️ — community split over direction creates migration uncertainty.)_
+> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> _(D4 not D5: community split over direction creates migration uncertainty (D3 Hidden cost). The closed sync backend of the DB version is recorded in the trajectory signals as neutral, so it does not count in D5.)_
 
 ## Brief Description
 

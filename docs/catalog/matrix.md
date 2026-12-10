@@ -23,8 +23,7 @@ last_verified: "never"
 
 # Matrix / Element
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: Element (the company) is moving toward enterprise features with ESS Pro — some advanced features gated behind paid tiers (D5 Trajectory). Core protocol and Synapse remain fully open.
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 ## Brief Description
 

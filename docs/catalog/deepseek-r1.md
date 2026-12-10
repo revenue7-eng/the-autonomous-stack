@@ -22,8 +22,7 @@ last_verified: "never"
 
 # DeepSeek-R1
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: one diagnostic concern, D5 Trajectory: governance concentrated in a single company (DeepSeek). The self-hosted weights trigger no D1 to D4 indicator.)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
 _This card scores the **full 671B model only.** The distilled variants are separate objects with different base licenses — see the family links above._

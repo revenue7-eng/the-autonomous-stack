@@ -21,8 +21,7 @@ last_verified: "never"
 
 # GrapheneOS
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: limited to Pixel devices only (D5 Trajectory: hardware dependency)._
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 ## Brief Description
 

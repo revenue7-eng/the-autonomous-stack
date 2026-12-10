@@ -35,7 +35,7 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 |------|--------|-------|
 | Catalog | ✅ Done | 151 cards; catalog index, autonomy map and counters agree |
 | /test page | ✅ Done | 30 seconds, 3 questions, share button |
-| Assessment Criteria | ✅ Done | v1.1: named sub-cases for partial answers, mechanical A-level table. v1.2: trajectory direction |
+| Assessment Criteria | ✅ Done | v1.1: named sub-cases for partial answers, mechanical A-level table. v1.2: trajectory direction. v1.2.1: D5 counts movement only |
 | Trajectory signals formalized | ✅ Done | v1.2: change in the last 3 years, evidence rules, mechanical aggregation |
 | `trajectory` field in every card | ✅ Done | Maps and graphs now read the computed direction |
 | `last_verified` field in every card | ✅ Done | Shown on the card and in the index; re-checks continue under 1.2 |
@@ -112,25 +112,33 @@ Telemetry needs the same pass. Cards describe it only when someone noticed it: L
 
 ---
 
-### 2.2 D5 and single-company governance
+### 2.2 D5 and single-company governance: resolved in v1.2.1
 
-**Problem:** Assessment Criteria v1.2 counts "governance concentrated in one company or one maintainer" as a D5 concern. An audit in December 2026 found it applied both ways: about 31 cards count it (direction `stable`, no closing signal), about 48 cards with the same situation do not. Moving all cards to either reading changes 30 to 50 scores.
+**Problem:** v1.2 counted "governance concentrated in one company" as a D5 concern, and the catalog applied it both ways (34 cards counted it, about 48 did not).
 
-**Candidate indicator:** the mechanism behind every relicensing is that one party holds the rights to all the code (a CLA with copyright assignment, or a single copyright holder) and can change the license alone. Projects with a DCO and many copyright holders cannot. This separates projects where "one company" is a real risk from those where it is not.
+**Test:** would "can be relicensed by one party" separate projects better? On 15 projects, no. A CLA is not the mechanism (Redis and MinIO closed their license without one, relying on BSD-3 and Apache-2.0). The working definition, one controlling party plus a permissive license or a CLA, fires on every company-backed control that never relicensed, so it measures nearly the same state.
 
-**Test before deciding:** would the indicator have flagged Redis, Vault and MinIO before they changed course, and how many of 10 to 15 control projects does it fire on. Then one decision and one recount of D5, not two.
+**Decision:** D5 counts movement only. Recount done: 31 cards up, 2 down, 5 with corrected reasons. Details in the Assessment Criteria changelog.
 
-**Waiting on this:** Tailscale, n8n, Notion, MySQL and DeepSeek-R1-Distill-Llama, whose D score depends on the answer. Their other facts are already checked.
+**Borderline, recorded for the next re-check:** OpenBoard (Governance "unmaintained" is marked neutral; if the abandonment falls inside the window it becomes a closing signal) and Logseq (the DB version's sync backend is not self-hostable; marked neutral because the file version keeps all features).
+
+**Still open:** 1Password, ProtonMail and Tuta name fewer concerns than their D number needs; they need a full check against sources before their D changes.
 
 ---
 
-### 2.3 Trajectory history
+### 2.3 Relicensing as card information (optional)
+
+Whether one party can change a project's license alone is a true, checkable fact, even though it is not a direction signal. It could be shown on cards as a `relicensable` field with a one-line reason (permissive license, CLA, or neither), without entering the score. Each card needs its own check of license and contribution terms.
+
+---
+
+### 2.4 Trajectory history
 
 **Mechanism:** a `trajectory_history` array in frontmatter: date, event, signal, direction. Now that direction is computed by a rule, the history shows how a project moved, and the recount itself becomes the first entry.
 
 ---
 
-### 2.4 Wording on the AI tools page
+### 2.5 Wording on the AI tools page
 
 Four sentences on docs/ai-tools.md still follow a pattern that reads as machine-written. They are being rewritten by hand.
 

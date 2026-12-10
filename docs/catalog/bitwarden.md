@@ -23,8 +23,7 @@ last_verified: "never"
 
 # Bitwarden
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: Bitwarden Inc. is a commercial company — enterprise features (SSO, SCIM, advanced policies) are paid-only and growing (D5 Trajectory).)_
+> **TAS Score: S3/3 — D5/5 · A3 / T2**
 
 ## Brief Description
 

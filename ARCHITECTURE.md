@@ -80,7 +80,7 @@ S_/3 — D_/5    e.g. S3/3 — D4/5
 
 The score is always two-part. A single number loses critical information:  
 - S3/3 — D1/5: structurally autonomous, but aggressive telemetry + closing trajectory  
-- S1/3 — D5/5: cloud-dependent, but fully transparent and opening trajectory (e.g. Tailscale)
+- S1/3 — D5/5: cloud-dependent, but fully transparent and opening trajectory
 
 **Score gap explanation** (required in every card):  
 When S < 3 or D < 5, the card must include one sentence explaining the deduction.  

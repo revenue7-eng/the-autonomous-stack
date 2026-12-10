@@ -21,8 +21,7 @@ last_verified: "never"
 
 # OpenBoard
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: development has stalled — HeliBoard is the actively maintained successor (D5 Trajectory)._
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 ## Brief Description
 

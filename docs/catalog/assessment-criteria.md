@@ -212,7 +212,7 @@ Each diagnostic question has **specific observable indicators**. Answer ⚠️ (
 | License changed to more restrictive in last 3 years | License unchanged or became more permissive |
 | Features moved from free to paid tier | All features remain available |
 | Self-hosting became harder in recent versions | Self-hosting maintained or improved |
-| Governance concentrated (single company, single maintainer) | Community-governed or foundation-backed |
+| Governance changed in the last 3 years: acquisition, maintainers leaving or the project abandoned, a fork forced by the owner's decisions | No such change |
 
 ### D-score calculation
 
@@ -243,7 +243,7 @@ Each signal answers one question: **did this change in the 3 years before the as
 | **License** | Moved to an OSI-approved license, or a non-OSI license became more permissive | Moved to a non-OSI license, or a non-OSI license became more restrictive | No change, or a change between two OSI-approved licenses |
 | **Feature gating** | An existing feature moved from a paid tier to the free or community edition | An existing feature moved to a paid tier, or the free or community edition lost a capability | No movement. A new feature launched as paid-only is not a movement |
 | **Self-hosting** | Self-hosting became possible or easier: a new self-hosted option, a cloud dependency removed | A new cloud dependency, or the self-hosted option removed or degraded | No change |
-| **Governance** | Control moved to a foundation or community; independent maintainers added | Acquisition, maintainers leaving or the project abandoned, a fork forced by the owner's decisions | No change. Concentration as such is a state, recorded in D5 |
+| **Governance** | Control moved to a foundation or community; independent maintainers added | Acquisition, maintainers leaving or the project abandoned, a fork forced by the owner's decisions | No change. Concentration as such is a state: name it in the evidence, but it is not a signal and does not count in D5 |
 
 ### Evidence rules
 
@@ -274,9 +274,16 @@ A single opening change is not lost: a license that becomes OSI-approved also ra
 
 ### Relation to D5
 
-D5 (Trajectory) in the diagnostic score uses the same 3-year window, but it also counts a standing state: governance concentrated in one company or one maintainer. Direction counts only movement. D5 feeds the D-score; direction feeds the maps.
+D5 (Trajectory) in the diagnostic score uses the same 3-year window and, like direction, counts only movement: a D5 concern needs at least one closing signal inside the window. D5 feeds the D-score; direction feeds the maps. A card with a closing signal has a D5 concern; a card without one does not.
 
-> **Known inconsistency (December 2026).** The standing-state rule above is not applied uniformly. About 31 cards count single-company governance as a D5 concern although their direction is `stable` with no closing signal; about 48 cards record single-company control without a D5 concern. Until this is resolved, D5 scores of company-backed projects are not comparable with each other. The resolution is open in the [roadmap](https://github.com/revenue7-eng/the-autonomous-stack/blob/main/ROADMAP.md) (item 2.2): test whether "the license can be changed by one party alone" separates projects better than "one company controls it", then recount D5 once.
+A standing state, such as one company controlling a project, is not counted in D5. D5 asks whether a project is moving toward openness or away from it, and a state that holds for years does not answer that. The risk is real, but when it materialises it does so as a change (a license switch, features moved to a paid tier, an acquisition), and D5 counts that change. Counting the state as well would charge the same risk twice.
+
+**Why not "can be relicensed by one party" instead (tested December 2026).** The sharper version of the same idea is that a project is at risk when one party can change its license alone. On 15 projects it did not separate better than "one company controls it":
+
+- A CLA is not the mechanism. Of the three projects that closed their license (Redis, MinIO, Vault), only Vault had a CLA beforehand. Redis added its CLA in the same commit that changed the license; MinIO has none. Both relied on their permissive license (BSD-3, Apache-2.0), which already lets the owner release later versions under any terms.
+- The working definition is therefore "one controlling party, and either a permissive license or a CLA". It fires on all three projects that closed and on none of the foundation or many-holder controls (PostgreSQL, Jenkins, Home Assistant, Nextcloud). But it also fires on every company-backed control that never relicensed (Traefik, authentik, Tailscale, Portainer, Bitwarden). It separates only the rare company project under copyleft without a CLA, so it measures nearly the same state.
+
+The indicator is a true statement about a project, but not a diagnostic of direction. It may be shown on cards as information later; it does not enter the D-score.
 
 ---
 
@@ -307,6 +314,12 @@ A TAS rating passes the reproducibility test if:
 ---
 
 ## Changelog
+
+**v1.2.1** (2026-12)
+
+- **D5 counts movement only.** v1.2 also counted a standing state in D5, governance concentrated in one company or one maintainer, and the catalog applied it both ways: 34 cards counted it although their direction had no closing signal, about 48 cards with the same situation did not. The clause is removed; a D5 concern now requires a closing signal inside the window, so D5 and direction can no longer disagree. A replacement indicator ("can be relicensed by one party") was tested on 15 projects first and rejected, see [Relation to D5](#relation-to-d5).
+- **D5 recount.** 26 cards move from D4 to D5 (Bitwarden, Briar, CrowdSec, DeepSeek-R1, DeepSeek-R1-Distill-Qwen, Docmost, Gemma 4, Gitea, GrapheneOS, Jenkins, Joplin, Matrix, MiroThinker, Mistral, Mistral Medium, OpenBoard, OpenVPN, Phi, PhotoPrism, Plausible, Portainer, Qwen3, Qwen3.8-Max, Stalwart, Umami, Zabbix); MySQL D3 → D5; Logseq, Tailscale and DeepSeek-R1-Distill-Llama D3 → D4; Notion D1 → D2. Two cards had a closing signal without a D5 concern and move down: Llama D4 → D3 (EU exclusion in the 3.2 terms, September 2024), Standard Notes D5 → D4 (acquired by Proton, 2024). Gmail, Slack, Zapier, Google Drive and n8n keep their number with corrected reasons.
+- **Diagnostic labels audited.** Score explanations name failing questions as D1–D5 and structural ones as S1–S3 instead of the old Q1–Q8 numbering. A check of the D number against the named concerns found 9 mismatches, resolved card by card against the indicators: Grafana D4 → D3 (plugin auto-update is a D2 concern), Ubuntu Server D3 → D2, Vault D3 → D4; Brave, Confluence, Telegram, Claude API and Google Analytics keep their number with corrected reasons. The generator now warns when a card's D number does not match the concerns its explanation names.
 
 **v1.2** (2026-12)
 

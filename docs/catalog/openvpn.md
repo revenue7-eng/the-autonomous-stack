@@ -23,8 +23,7 @@ last_verified: "never"
 
 # OpenVPN
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: OpenVPN Inc. is pushing CloudConnexa (SaaS VPN) — commercial focus shifting away from self-hosted (D5 Trajectory).)_
+> **TAS Score: S3/3 — D5/5 · A3 / T2**
 
 ## Brief Description
 

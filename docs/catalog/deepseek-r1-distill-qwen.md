@@ -22,8 +22,7 @@ last_verified: "never"
 
 # DeepSeek-R1-Distill-Qwen
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: parent project's hosted API and Chinese regulatory environment give the family a mixed trajectory. The distilled weights themselves are cleanly licensed (D5 Trajectory).)_
+> **TAS Score: S3/3 — D5/5** — A3 / T2
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
 _Scores the **Qwen-based distilled variants** (1.5B / 7B / 14B / 32B) — a separate object from the full R1 and from the Llama-based distills._

@@ -23,8 +23,8 @@ last_verified: "never"
 
 # CrowdSec
 
-> **TAS Score: S2/3 — D4/5** — A2 / T2
-> S2 not S3: fully autonomous local detection is possible, but the core value proposition — the crowdsourced IP reputation blocklist — requires internet connectivity and sharing data with CrowdSec's central API (S3 Recovery). D4 not D5: premium blocklists and console features are gated behind paid plans (D5 Trajectory).
+> **TAS Score: S2/3 — D5/5** — A2 / T2
+> S2 not S3: fully autonomous local detection is possible, but the core value proposition — the crowdsourced IP reputation blocklist — requires internet connectivity and sharing data with CrowdSec's central API (S3 Recovery).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 
