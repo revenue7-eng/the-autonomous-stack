@@ -25,6 +25,7 @@ last_verified: "2025-05"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _D4 not D5: push notification server is centralized by default (D3 Hidden cost: centralized infrastructure)._
+> **Critical criteria for this category:** Exit, Recoverability.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker._
 

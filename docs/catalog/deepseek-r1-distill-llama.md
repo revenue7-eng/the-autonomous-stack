@@ -15,7 +15,7 @@ transparency_level: "T1"
 depends_on: []
 optional_deps: ["ollama", "vllm"]
 depended_by: []
-critical_criteria: ["Exit", "Visibility"]
+critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
 ---
@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S3/3 — D4/5** — A3 / **T1**
 > _(T1 not T2: the weights carry a contested license — DeepSeek asserts MIT, but the base is Llama-3, which is governed by the Llama Community License (not OSI-approved). The assertion may not hold over the inherited base. This is a Transparency Fragility case: the stated license cannot be relied upon.)_
 > _(D4 not D5: the inherited Llama Community License terms apply at Meta's discretion, as in the Llama card (D4 Transparency fragility). The EU exclusion added in Llama 3.2 covers only the multimodal models, so it does not reach this text-only distillation.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
 _Scores the **Llama-based distilled variants** (8B / 70B). Technically identical in autonomy to the Qwen distills, but scores lower on transparency because of an inherited license conflict._

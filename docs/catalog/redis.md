@@ -17,7 +17,7 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: ["prometheus"]
 depended_by: []
-critical_criteria: ["Exit", "External Dependencies"]
+critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5 · A3 / T2**
 > _(T2: since Redis 8 (May 2025) Redis Open Source can be used under AGPL-3.0, an OSI-approved license, as one of three license options. A3: Pause, Exit and Recoverability all pass; the earlier A2 lowered autonomy because of the license, which belongs on the T axis. D4 not D5: D5 Trajectory, the license became more restrictive in March 2024, inside the last 3 years.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Why the score changed
 

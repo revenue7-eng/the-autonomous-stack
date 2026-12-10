@@ -24,6 +24,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > _(D4 not D5: closed-source application — transparency fragility, value partly depends on proprietary code (D4 Transparency fragility).)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

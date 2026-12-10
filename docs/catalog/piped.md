@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Pause"]
+critical_criteria: ["Exit", "External Dependencies"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S2/3 — D5/5** — A2 / T2
 > S2 not S3: content depends on YouTube's servers — if YouTube blocks your instance or changes API, content becomes unavailable (S2 Exit, S3 Recovery). Your subscriptions and watch history are local, but the content is not.
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

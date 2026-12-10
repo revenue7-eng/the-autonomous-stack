@@ -14,7 +14,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: ["syncthing"]
 depended_by: []
-critical_criteria: ["Exit"]
+critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,7 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S2/3 -- D3/5** -- A2 / T0
 > S2 (not S3): Recoverability is partial — no built-in backup, depends on external tools (S3 Recovery). D3 (not D5): closed-source application (D4 Transparency fragility); Obsidian Sync is a cloud service (D3 Hidden cost); no telemetry audit possible.
-> **Critical criteria for this category:** Exit.
+> **Critical criteria for this category:** Exit, Recoverability.
 
 
 ## Brief Description

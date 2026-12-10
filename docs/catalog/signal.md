@@ -15,7 +15,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Visibility"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S2/3 — D4/5** — A2 / T2
 > _S2 not S3: Exit = Partial-E1 (proprietary backup format). D4 not D5: phone number required (D3 Hidden cost: identity cost)._
+> **Critical criteria for this category:** Exit, External Dependencies.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: mobile app · single-user · Android._
 

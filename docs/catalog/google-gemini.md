@@ -15,7 +15,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "Recoverability"]
+critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
 ---
@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S0/3 — D1/5** — A0 / T0
 > _(S0: Pause ❌ — Google controls the service. Exit ❌ — no model export. Recoverability ❌ — no rollback.)_
 > _(D1: Personalisation ⚠️ deep user profiling. Urgency ⚠️ ecosystem lock-in pressure. Hidden cost ⚠️ data feeds Google's ecosystem. Transparency fragility ⚠️ proprietary.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Note:** Google's open-weight models (Gemma) are a separate product and score A3/T2 when self-hosted. This card covers the Gemini API and web interface.
 

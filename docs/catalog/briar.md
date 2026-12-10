@@ -15,7 +15,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["External Dependencies"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S1/3 — D5/5** — A0 / T2
 > _S2=No (no data export by design), S3=No (no backup/restore)._
+> **Critical criteria for this category:** Exit, External Dependencies.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: mobile app · single-user · Android._
 

@@ -24,6 +24,7 @@ last_verified: "never"
 > **TAS Score: S3/3 — D3/5** — A3 / T1
 > _T1 not T2: browser core is open (MPL-2.0 + Chromium BSD), but Brave Rewards, crypto wallet, and some network services are not fully open-source. The product as a whole is not completely auditable._
 > _D3 not D5: privacy-preserving product analytics (P3A) are on by default and must be switched off in settings (D1 Personalisation); sponsored images on the new tab page are shown by default, so the free browser is partly funded by advertising (D3 Hidden cost). Brave Rewards and Brave Ads notifications are opt-in and not counted; the Chromium base is not a diagnostic indicator._
+> **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
 

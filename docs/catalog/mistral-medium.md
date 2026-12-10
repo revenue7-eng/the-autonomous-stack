@@ -24,6 +24,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D5/5** — A3 / T1
 > _(T1 not T2: the "Modified MIT" license adds a revenue clause — no rights if your company's consolidated monthly revenue exceeds $20M — which is not OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; only license transparency drops.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Mistral (Apache open)](mistral.md) · [Mistral Medium (Modified MIT)](mistral-medium.md)
 _This card scores the **Modified-MIT tier** — Mistral Medium 3.5 and Devstral 2. The Apache-2.0 core lineup is a separate object — see the family link._

@@ -17,7 +17,7 @@ transparency_level: "T1"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "External Dependencies"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S0/3 — D2/5 · A0 / T1**
 > _(S0: cannot pause, exit cleanly, or recover independently — all mail on Proton servers. D2: proprietary server, Bridge requires paid plan, trajectory closing for free tier.)_
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
 

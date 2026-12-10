@@ -15,7 +15,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "Recoverability"]
+critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
 ---
@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S0/3 — D2/5** — A0 / T0
 > _(S0: Pause ❌ — service controlled by Anthropic. Exit ❌ — no model export. Recoverability ❌ — no rollback.)_
 > _(D2: Personalisation ⚠️ conversation data processed. Hidden cost ⚠️ data retention policies. Transparency fragility ⚠️ proprietary model.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S3/3 — D3/5** — A3 / T1
 > _(T1 not T2: the Llama Community License is not OSI-approved — it adds a 700M-MAU commercial threshold, a competitor restriction, a ban on using Llama to train other models, and (since 3.2) an EU multimodal exclusion. Weights are downloadable and self-hostable, so autonomy stays A3; license transparency is capped at T1.)_
 > _(D3 not D5: Meta grants the >700M-MAU license at its "sole discretion," and the Acceptable Use Policy is incorporated by reference — a standing conditionality on continued use at scale (D4 Transparency fragility); the Llama 3.2 terms (September 2024) exclude EU-domiciled parties from the multimodal models, a more restrictive license inside the 3-year window (D5 Trajectory).)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Note:** Meta publishes open weights (Llama 3.x / 4) but has signalled a pivot toward closed models ("Muse Spark"). This card covers the open-weight Llama family.
 

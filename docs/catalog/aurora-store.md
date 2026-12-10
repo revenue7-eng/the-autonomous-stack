@@ -15,7 +15,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["External Dependencies"]
+critical_criteria: ["External Dependencies", "Visibility"]
 last_verified: "never"
 ---
 
@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D3/5** — A3 / T2
 > _D3 not D5: depends on Google Play infrastructure for app delivery (D4 Transparency fragility). Anonymous accounts shared and may break (D3 Hidden cost)._
+> **Critical criteria for this category:** External Dependencies, Visibility.
 
 ## Brief Description
 

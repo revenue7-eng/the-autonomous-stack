@@ -15,7 +15,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "Recoverability"]
+critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
 ---
@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S0/3 — D1/5** — A0 / T0
 > _(S0: Pause ❌ — service controlled by OpenAI, can be discontinued or modified at any time. Exit ❌ — no way to export the model or fully replicate the service. Recoverability ❌ — no rollback, no local backup of model capabilities.)_
 > _(D1: Personalisation ⚠️ builds user profiles. Urgency ⚠️ subscription pressure. Hidden cost ⚠️ data used for training. Transparency fragility ⚠️ value depends on proprietary model.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

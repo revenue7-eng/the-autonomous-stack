@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D5/5 · A3 / T1**
 > _(T1 not T2: Public Domain is not an OSI-approved license — it predates the OSI framework. Functionally more open than any OSI license, but T2 requires OSI-approved license by definition.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

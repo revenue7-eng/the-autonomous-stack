@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5 · A3 / T2**
 > _(D4 not D5: MariaDB Corporation went through financial difficulties in 2023 — acquired by K1 Investment Management. Governance trajectory to watch (D5 Trajectory).)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

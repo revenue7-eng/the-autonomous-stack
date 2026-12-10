@@ -14,7 +14,7 @@ transparency_level: "T0"              # T0 | T1 | T2
 depends_on: []                        # required runtime deps — use catalog slugs e.g. ["docker", "postgresql"]
 optional_deps: []                     # optional integrations e.g. ["prometheus"]
 depended_by: []                       # what uses this — populated by other cards e.g. ["nextcloud", "authentik"]
-critical_criteria: []                 # highest-stakes criteria for this category e.g. ["Exit", "Recoverability"]
+critical_criteria: []                 # the set for this category: CRITICAL_BY_CATEGORY in .github/scripts/generate_all.py
 last_verified: "never"                # date facts were last re-checked against sources, "YYYY-MM-DD"
 ---
 
@@ -23,6 +23,7 @@ last_verified: "never"                # date facts were last re-checked against 
 > **TAS Score: S_/3 — D_/5** — A_ / T_
 > _(explain any deduction: e.g. "D4 not D5: optional telemetry enabled by default (D1 Personalisation).")_
 > _(if S=3 and D=5, remove the explanation line)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

@@ -24,6 +24,7 @@ last_verified: "2025-05"
 # Syncthing
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker._
 

@@ -39,6 +39,7 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 | Trajectory signals formalized | ✅ Done | v1.2: change in the last 3 years, evidence rules, mechanical aggregation |
 | `trajectory` field in every card | ✅ Done | Maps and graphs now read the computed direction |
 | `last_verified` field in every card | ✅ Done | Shown on the card and in the index; re-checks continue under 1.2 |
+| Critical criteria per category | ✅ Done | One set per category, line in every card, generator check |
 | Diagnostic labels and D-score check | ✅ Done | D1–D5 labels in every card instead of Q1–Q8; generator warns when the D number does not match the named concerns |
 | Failure Modes in recipes | ✅ Done | 9 of 9 recipes |
 | Dependency graph | ✅ Done | Auto-generated from frontmatter |
@@ -97,6 +98,8 @@ Telemetry needs the same pass. Cards describe it only when someone noticed it: L
 **Solution:** First decide one set of critical criteria per category, from structural criteria only, and write it into the frontmatter. Then generate the line from the field, so the two cannot drift apart.
 
 **Effort:** Low for the line, a short decision per category for the sets.
+
+**Status (December 2026): done.** One set per category (50 categories), structural criteria only, kept in `CRITICAL_BY_CATEGORY` in the generator. All 151 cards carry the field and the line; the generator warns when a card's field differs from its category set or the line differs from the field. KeePass moved from `security/password-manager` to `security/passwords`. Homepage still sits in `applications/cloud`; a dashboards category is a separate decision.
 
 ---
 
@@ -194,7 +197,7 @@ Card Builder and the issue templates are the entry points. Missing: a pull reque
 - [ ] Sidebar, catalog index, autonomy map and main page all show the same card count
 - [x] Every card has `last_verified`
 - [x] No trajectory paragraph contradicts its computed direction
-- [ ] Every card has a Critical criteria line
+- [x] Every card has a Critical criteria line
 
 ---
 

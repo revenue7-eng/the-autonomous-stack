@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > _(T1 not T2: Gemma 2 and 3 ship under the custom "Gemma Terms of Use" — a source-available license with a prohibited-use policy that Google may revise and enforce remotely. Not OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; license transparency is capped at T1.)_
 > _(D4 not D5: the Gemma Terms are revisable by Google and include a remote-restriction clause — a standing diagnostic concern (D4 Transparency fragility).)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Gemma 2 / 3 (Gemma Terms)](gemma.md) · [Gemma 4 (Apache 2.0)](gemma-4.md)
 _This card scores **Gemma 2 and 3**, under the custom Gemma Terms of Use. Gemma 4 moved to Apache-2.0 — a separate object, see the family link._

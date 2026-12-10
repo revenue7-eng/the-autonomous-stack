@@ -21,7 +21,7 @@ Thank you for your interest. TAS is a community-driven project. All contribution
 2. Fill in the frontmatter — all fields are required. Pay special attention to:
    - `depends_on` — list runtime dependencies using catalog slugs (e.g. `["docker", "postgresql"]`)
    - `optional_deps` — list optional integrations
-   - `critical_criteria` — which structural criteria matter most for this category (e.g. `["Exit", "Recoverability"]` for storage tools)
+   - `critical_criteria`: copy the set for your category from `CRITICAL_BY_CATEGORY` in `.github/scripts/generate_all.py`, and repeat it in the card's "Critical criteria for this category" line. Every category has one set, chosen from the structural criteria only. A new category needs a new entry there.
    - `last_verified`: the date you checked the card's facts against its sources, as `"YYYY-MM-DD"`. Use `"never"` only if you copied facts without checking them. Update it whenever you re-check a card, even if nothing changed.
 3. Assign an **Autonomy Level** (A0–A3) based on the three structural questions: Pause, Exit, Recoverability.
 4. Assign a **Transparency Level** (T0–T2) based on source code availability.

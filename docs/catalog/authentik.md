@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: ["docker", "postgresql"]
 optional_deps: ["redis"]
 depended_by: []
-critical_criteria: ["Pause", "Exit"]
+critical_criteria: ["Pause", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,7 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 -- D4/5** -- A3 / T2
 > D4 (not D5): anonymous startup analytics are sent to Authentik Security by default and must be explicitly disabled (D1 Personalisation).
-> **Critical criteria for this category:** Pause, Exit.
+> **Critical criteria for this category:** Pause, Recoverability.
 
 
 ## Brief Description

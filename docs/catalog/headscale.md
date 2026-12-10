@@ -17,13 +17,14 @@ transparency_level: "T2"
 depends_on: ["docker", "wireguard"]
 optional_deps: ["prometheus"]
 depended_by: []
-critical_criteria: ["External Dependencies", "Exit"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
 # Headscale
 
 > **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

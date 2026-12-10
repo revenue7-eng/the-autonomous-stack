@@ -17,7 +17,7 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: ["prometheus", "grafana"]
 depended_by: []
-critical_criteria: ["External Dependencies"]
+critical_criteria: ["External Dependencies", "Recoverability"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D2/5 · A3 / T2**
 > _(D2 not D5: three concerns. D1 Personalisation: anonymous usage statistics are collected by default, and the dashboard loads PostHog, Google Tag Manager, Reo.dev and Sentry unless you opt out. D4 Transparency fragility: defaults favour the vendor, with telemetry on and the dashboard signing in through Netdata Cloud. D5 Trajectory: since v2.0 (2024) the local dashboard is limited to 5 nodes.)_
+> **Critical criteria for this category:** External Dependencies, Recoverability.
 
 ## Brief Description
 

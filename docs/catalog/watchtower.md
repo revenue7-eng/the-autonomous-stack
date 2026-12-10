@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Recoverability"]
+critical_criteria: ["Recoverability", "Exit"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > D4 not D5: by default pulls updated images from Docker Hub — inherits the Docker Hub dependency (D3 Hidden cost). Automatic updates without testing can break services (S3 Recovery, at risk).
+> **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
 

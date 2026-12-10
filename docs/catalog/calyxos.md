@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _D4 not D5: microG provides partial Google compatibility — some telemetry possible (D1 Personalisation)._
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

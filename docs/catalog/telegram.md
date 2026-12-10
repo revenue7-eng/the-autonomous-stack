@@ -17,7 +17,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Visibility"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S1/3 — D2/5** — A1 / T0
 > S1 not S3: pause is possible (S1 Pause); exit loses channel subscribers, group history, and username — no portable format (S2 Exit); no self-recovery — server is proprietary and centralized (S3 Recovery). D2 not D5: phone number required — identity tied to telecom (D1 Personalisation); notification design creates urgency (D2 Urgency); server is proprietary — no audit of data handling possible (D4 Transparency fragility). D3 Hidden cost and D5 Trajectory are clean: the client code is open and the project is independent from big tech.
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

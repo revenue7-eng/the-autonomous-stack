@@ -23,6 +23,7 @@ last_verified: "never"
 # Mistral
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Mistral (Apache open)](mistral.md) · [Mistral Medium (Modified MIT)](mistral-medium.md)
 _This card scores the **Apache-2.0 open-weight models**. The Modified-MIT tier (Mistral Medium 3.5, Devstral 2) carries a non-OSI revenue clause and is a separate object — see the family link._

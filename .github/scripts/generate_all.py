@@ -247,6 +247,7 @@ def load_cards():
             't_num': t_num,
             'trajectory': trajectory,
             'last_verified': last_verified,
+            'critical_criteria': re.findall(r'"([^"]+)"', fm.get('critical_criteria', '')),
             'body': body,
             'description': description,
             'section': section,
@@ -627,6 +628,63 @@ def report_d_scores(cards):
         print(f"  WARNING: {slug}.md is D{d}/5 but names {', '.join(named) or 'no concern'}")
 
 
+# Check: critical criteria per category
+#
+# One set per category, from the structural criteria only (Pause, Exit,
+# Recoverability, External Dependencies, Visibility). What holds user data gets
+# Exit and Recoverability; what sits in the request path gets Pause; clients that
+# live on someone else's servers get External Dependencies; tools that see
+# everything the user enters get Visibility. At most two per category.
+
+ER = ["Exit", "Recoverability"]; EX = ["Exit", "External Dependencies"]
+CRITICAL_BY_CATEGORY = {
+ # user data
+ "applications/notes": ER, "applications/photos": ER, "applications/documents": ER, "applications/wiki": ER,
+ "applications/finance": ER, "applications/bookmarks": ER, "applications/reading": ER, "applications/news": ER,
+ "applications/household": ER, "applications/files": ER, "applications/cloud": ER, "applications/version-control": ER,
+ "security/passwords": ER, "security/2fa": ["Recoverability", "Exit"], "security/secrets": ER,
+ "storage/database": ER, "storage/sync": ER, "storage/cloud": ER, "storage/cache": ER,
+ "storage/backup": ["Recoverability", "Exit"],
+ # in the request path
+ "network/proxy": ["Pause"], "network/dns": ["Pause", "External Dependencies"],
+ "identity/auth": ["Pause", "Recoverability"], "network/vpn": EX,
+ "communication/notifications": ["External Dependencies", "Pause"],
+ # clients of other people's services
+ "communication/email": EX, "communication/messaging": EX, "analytics/web": EX, "applications/media": EX,
+ "applications/search": ["External Dependencies", "Pause"], "applications/remote-access": ["Pause", "External Dependencies"],
+ "applications/downloads": ["Pause", "Exit"], "security": EX,
+ # mobile
+ "mobile/browser": ["Visibility", "External Dependencies"], "mobile/keyboard": ["Visibility", "External Dependencies"],
+ "mobile/app-store": ["External Dependencies", "Visibility"], "mobile/navigation": ["External Dependencies"],
+ "mobile/camera": ["External Dependencies"],
+ # compute and infrastructure
+ "compute/inference": ER, "compute/container": ["Recoverability", "Exit"], "compute/orchestration": ["Recoverability", "Exit"],
+ "compute/virtualization": ["Recoverability", "Exit"], "compute/os": EX, "applications/ci-cd": EX, "applications/automation": EX,
+ # observability
+ "observability/metrics": ER, "observability/logs": ER, "observability/dashboards": ["Recoverability"],
+ "observability/monitoring": ["External Dependencies", "Recoverability"],
+}
+
+
+def report_critical_criteria(cards):
+    problems = []
+    for c in cards:
+        expected = CRITICAL_BY_CATEGORY.get(c['category'])
+        if expected is None:
+            problems.append(f"{c['slug']}.md: category '{c['category']}' has no critical criteria set")
+            continue
+        if c['critical_criteria'] != expected:
+            problems.append(f"{c['slug']}.md: critical_criteria {c['critical_criteria']} differs from the category set {expected}")
+        m = re.search(r'^> \*\*Critical criteria for this category:\*\* (.*)\.$', c['body'], re.M)
+        if not m:
+            problems.append(f"{c['slug']}.md: Critical criteria line missing")
+        elif m.group(1).split(', ') != c['critical_criteria']:
+            problems.append(f"{c['slug']}.md: Critical criteria line does not match the frontmatter")
+    print(f'  critical criteria check: {len(problems)} problems')
+    for line in problems:
+        print(f'  WARNING: {line}')
+
+
 def main():
     print('Loading cards from frontmatter...')
     cards = load_cards()
@@ -642,6 +700,7 @@ def main():
     update_technology_counts(cards)
     report_last_verified(cards)
     report_d_scores(cards)
+    report_critical_criteria(cards)
 
     print(f'\nDone. All outputs generated from {len(cards)} cards.')
 

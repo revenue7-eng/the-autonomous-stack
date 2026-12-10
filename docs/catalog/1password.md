@@ -17,7 +17,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "External Dependencies"]
+critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S0/3 — D1/5 · A0 / T0**
 > _(S0: cannot pause, exit cleanly, or recover independently — all data on 1Password servers. D1: fully proprietary, no self-hosting, trajectory closing, hidden cost of vendor lock-in.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Why it's in the catalog
 

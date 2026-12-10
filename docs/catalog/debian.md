@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: ["docker"]
-critical_criteria: ["Exit", "Recoverability"]
+critical_criteria: ["Exit", "External Dependencies"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -24,6 +24,7 @@ last_verified: "never"
 # Debian
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

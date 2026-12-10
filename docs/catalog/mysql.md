@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D5/5 · A3 / T1**
 > _(T1 not T2: dual GPL/commercial license — GPL is OSI-approved but Oracle's commercial license adds restrictions. D5: no diagnostic indicator applies. Oracle ownership is a standing state and the dual license is reflected in T1; neither counts in D.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

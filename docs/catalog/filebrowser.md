@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Pause"]
+critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -24,6 +24,7 @@ last_verified: "never"
 # File Browser
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

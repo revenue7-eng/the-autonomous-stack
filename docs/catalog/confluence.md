@@ -17,7 +17,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Trajectory"]
+critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S1/3 — D1/5** — A0 / T0
 > S1 not S3: pause is partial — subscription continues (S1 Pause); exit is lossy — proprietary format, macros and app content lost on export (S2 Exit); recoverability depends on Atlassian infrastructure or valid license for Data Center (S3 Recovery). D1 not D5: Confluence Cloud always collects usage data, with no opt-out (D1 Personalisation); data on Atlassian servers subject to US CLOUD Act (D3 Hidden cost); value depends on ecosystem lock-in — marketplace apps create exit barriers (D4 Transparency fragility); server edition discontinued 2024, cloud-forcing strategy is closing trajectory (D5 Trajectory).
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

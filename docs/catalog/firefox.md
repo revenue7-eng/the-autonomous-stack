@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _D4 not D5: some telemetry enabled by default — opt-out available (D1 Personalisation)._
+> **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
 

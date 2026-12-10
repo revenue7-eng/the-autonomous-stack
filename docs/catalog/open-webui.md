@@ -24,6 +24,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > _(T1 not T2: since v0.6.6 (April 2025) the Open WebUI License adds a branding clause to BSD-3-Clause, and the vendor states it is not OSI-approved. Code up to v0.6.5 remains BSD-3-Clause. D4 not D5: D5 Trajectory, the license became more restrictive within the last 3 years.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

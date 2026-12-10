@@ -17,13 +17,14 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: []
 depended_by: []
-critical_criteria: ["Trajectory"]
+critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
 ---
 
 # Docmost
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

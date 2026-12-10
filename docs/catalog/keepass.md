@@ -1,7 +1,7 @@
 ---
 nav_exclude: false
 title: "KeePass"
-category: "security/password-manager"
+category: "security/passwords"
 status: "stable"
 license: "GPL-2.0"
 source: "https://keepass.info/"
@@ -24,6 +24,7 @@ last_verified: "2025-05"
 # KeePass
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: desktop app · single-user._
 

@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _(D4 not D5: acquired by Proton in 2024, a governance change inside the 3-year window (D5 Trajectory).)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

@@ -15,7 +15,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["External Dependencies"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -23,6 +23,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > _D4 not D5: depends on YouTube/PeerTube/SoundCloud APIs which can break without notice (D4 Transparency fragility)._
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

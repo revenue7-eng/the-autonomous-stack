@@ -17,7 +17,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Hidden cost"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S0/3 — D1/5** — A0 / T0
 > S0 not S3: cannot pause independently from Google account (S1 Pause); exit loses your address and is lossy (S2 Exit); no self-recovery — depends on Google support (S3 Recovery). D1 not D5: builds behavioural profile from email content (D1 Personalisation); manufactures urgency via notifications and promotions tab (D2 Urgency); you pay with data — emails scanned for ad targeting (D3 Hidden cost); value depends on ignorance of data usage (D4 Transparency fragility).
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

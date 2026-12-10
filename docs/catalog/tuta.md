@@ -17,7 +17,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "External Dependencies"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S0/3 — D3/5 · A0 / T1**
 > _(S0: cloud-only, no self-hosting. T1 not T2: client is GPL-3.0 open source but server is closed — partial transparency. D3: trajectory mixed, client open but server direction unclear.)_
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
 

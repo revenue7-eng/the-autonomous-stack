@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: ["docker"]
 depended_by: []
-critical_criteria: ["Pause", "Exit"]
+critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
 > D4 not D5: model downloads require internet and come from Ollama's registry — no built-in way to verify model integrity or provenance beyond SHA checksums (D3 Hidden cost). Once downloaded, models run fully offline.
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

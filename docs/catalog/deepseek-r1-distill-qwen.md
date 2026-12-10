@@ -23,6 +23,7 @@ last_verified: "never"
 # DeepSeek-R1-Distill-Qwen
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
 _Scores the **Qwen-based distilled variants** (1.5B / 7B / 14B / 32B) — a separate object from the full R1 and from the Llama-based distills._

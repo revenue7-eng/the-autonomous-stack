@@ -15,13 +15,14 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["External Dependencies"]
+critical_criteria: ["External Dependencies", "Visibility"]
 last_verified: "never"
 ---
 
 # Neo Store
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** External Dependencies, Visibility.
 
 ## Brief Description
 

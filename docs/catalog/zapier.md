@@ -17,7 +17,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Exit", "Hidden cost"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S0/3 — D1/5** — A0 / T0
 > S0 not S3: cannot pause without breaking active workflows (S1 Pause); exit loses all Zaps — no portable export format (S2 Exit); no self-recovery (S3 Recovery). D1 not D5: tracks usage patterns across connected services (D1 Personalisation); free tier limits create artificial urgency to upgrade (D2 Urgency); you pay with workflow data — Zapier sees credentials and data flowing through every Zap (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility).
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

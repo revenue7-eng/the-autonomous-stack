@@ -15,7 +15,7 @@ transparency_level: "T0"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit", "Recoverability"]
+critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
 ---
@@ -25,6 +25,7 @@ last_verified: "never"
 > **TAS Score: S0/3 — D1/5** — A0 / T0
 > _(S0: Pause ❌ — Alibaba controls the service. Exit ❌ — no model export from the API; open weights exist only for Qwen3.8-Max, under a custom license and with fewer features. Recoverability ❌ — no rollback; the model changes without notice.)_
 > _(D1: Personalisation ⚠️ account-bound API profiling. Urgency ⚠️ subscription/credit pressure. Hidden cost ⚠️ prompts processed on Alibaba servers. Transparency fragility ⚠️ proprietary, plus Chinese regulatory environment.)_
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Qwen3 (Apache open)](qwen3.md) · [Qwen3.8-Max weights (Qwen3.8-Max License)](qwen3-8-max.md) · [Qwen-Max (API only)](qwen-max.md)
 _This card scores the **hosted Qwen-Max API**. The Apache-2.0 open-weight line and the Qwen3.8-Max open weights are separate objects. See the family links._

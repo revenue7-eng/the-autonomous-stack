@@ -17,13 +17,14 @@ transparency_level: "T2"
 depends_on: ["docker"]
 optional_deps: ["prometheus", "grafana"]
 depended_by: []
-critical_criteria: ["Exit", "Recoverability"]
+critical_criteria: ["External Dependencies", "Recoverability"]
 last_verified: "never"
 ---
 
 # Zabbix
 
 > **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **Critical criteria for this category:** External Dependencies, Recoverability.
 
 ## Brief Description
 

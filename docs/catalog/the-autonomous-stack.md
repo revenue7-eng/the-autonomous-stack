@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: []
-critical_criteria: ["Pause", "Exit"]
+critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,7 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S2/3 — D5/5** — A2 / T2
 > S2 not S3: code and content are fully open and cloneable (S1 Pause, partial); exit is clean — `git clone` gives you everything (S2 Exit); but recoverability depends on GitHub — if the repo is suspended or GitHub Pages goes down, the live site disappears (S3 Recovery). The project cannot currently be paused and resumed independently of GitHub's infrastructure.
-> **Critical criteria for this category:** Pause, Exit.
+> **Critical criteria for this category:** Exit, Recoverability.
 
 **Why it's in the catalog:** A framework for digital autonomy should evaluate itself by its own criteria. TAS currently depends on GitHub for hosting, CI/CD, and delivery. This card documents that dependency honestly and outlines a path toward A3.
 

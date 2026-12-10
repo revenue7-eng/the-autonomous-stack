@@ -17,7 +17,7 @@ transparency_level: "T1"
 depends_on: ["docker"]
 optional_deps: ["postgresql"]
 depended_by: []
-critical_criteria: ["Trajectory"]
+critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
 ---
 
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
 > D4 not D5: anonymous telemetry to n8n is enabled by default and must be switched off with `N8N_DIAGNOSTICS_ENABLED=false` (D1 Personalisation). The Sustainable Use License (source-available, not OSI-approved, since 2022) is reflected in T1, not in D. Self-hosting for personal/internal use is free.
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 

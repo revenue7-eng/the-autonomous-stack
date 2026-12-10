@@ -22,6 +22,7 @@ last_verified: "never"
 # Ente Photos
 
 > **TAS Score: S3/3 — D5/5** — A3 / T2
+> **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 

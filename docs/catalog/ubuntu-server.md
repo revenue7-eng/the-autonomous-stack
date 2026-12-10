@@ -14,7 +14,7 @@ transparency_level: "T2"
 depends_on: []
 optional_deps: []
 depended_by: ["docker"]
-critical_criteria: ["Exit", "Recoverability"]
+critical_criteria: ["Exit", "External Dependencies"]
 trajectory: "stable"
 parent: Technology Catalog
 nav_order: 99
@@ -25,6 +25,7 @@ last_verified: "never"
 
 > **TAS Score: S3/3 — D2/5** — A3 / T2
 > D2 not D5: Ubuntu Pro nag messages on login and `apt upgrade`, and Snap packages that refresh with no user control over timing (D2 Urgency); `ubuntu-advantage-tools` installed by default collects system data, and Snap reports to Canonical's Snap Store (D1 Personalisation); Snap packages come only from Canonical's proprietary store backend (D3 Hidden cost: lock-in via a proprietary service). Ubuntu is free but increasingly pushes paid services.
+> **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
