@@ -72,8 +72,10 @@ Self-hosted server: see https://github.com/ente-io/ente/tree/main/server
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Fully open-sourced server in 2024. Active development. Sustainable business model (paid hosted plans fund open-source development). Growing community.
+No signal is recorded as changed in the last 3 years. The server was fully open-sourced in 2024; the trajectory signals treat it as neutral.
+
+Background: development is active, funded by paid hosted plans, and the self-hosted server has all features.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

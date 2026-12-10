@@ -91,9 +91,9 @@ Admin password logged on first run. Requires DNS configuration (MX, SPF, DKIM, D
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Actively developed with EU funding (NGI0 Entrust, NGI Zero Core). Approaching v1.0 — feature complete, focusing on performance. AGPL protects community edition. Dual licensing means enterprise features may diverge over time. Worth monitoring.
+Background: Stalwart is developed with EU funding (NGI0 Entrust, NGI Zero Core) and dual-licensed: AGPL-3.0 for the community edition, SELv1 for enterprise features. Watch whether the editions diverge.
 
 **Signal assessment:**
 

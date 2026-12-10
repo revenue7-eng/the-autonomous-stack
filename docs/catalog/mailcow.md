@@ -83,9 +83,9 @@ Requires DNS configuration (MX, SPF, DKIM, DMARC records) and a VPS with port 25
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Actively maintained with regular releases. Recently moved Docker images from Docker Hub to GitHub Container Registry — reducing external dependency. Community is active. No signs of license changes or feature gating.
+Background: mailcow is GPLv3 and actively maintained with regular releases. Its images moved from Docker Hub to GitHub Container Registry. All features are free; the Stay-Awesome License is a voluntary donation.
 
 **Signal assessment:**
 

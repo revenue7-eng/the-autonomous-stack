@@ -65,9 +65,9 @@ Applications layer. Personal knowledge management with graph structure. Fully lo
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years according to the trajectory signals; the DB version is recorded there as neutral.
 
-In 2023–2024 Logseq announced a major architectural shift — a new "DB version" moving from plain Markdown files to a proprietary database format. This split the community: the DB version offers better performance but breaks the plain-file philosophy that made Logseq attractive. The sync backend for DB version is not self-hostable. The current file-based version remains AGPL-3.0 and functional, but its long-term maintenance status is uncertain as development focus shifts to DB.
+Background: in 2023 and 2024 Logseq announced a DB version that stores notes in a database instead of plain Markdown files. Its sync backend is not self-hostable, and the change split the community. The file-based version remains AGPL-3.0; the two versions are being merged into one open-source app.
 
 **Signal assessment:**
 

@@ -86,9 +86,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-CrowdSec Security Engine is MIT licensed and actively developed. The core detection and local blocking are fully open source. However, the company is building a paid ecosystem around the open-source core: premium blocklists, Console features, and enterprise support tiers. The crowdsourced model inherently creates a dependency on CrowdSec's infrastructure.
+Background: the Security Engine is MIT, and local detection and blocking are fully open. The company builds a paid layer around it (premium blocklists, Console features, enterprise support), and the crowdsourced model depends on CrowdSec's central API by design.
 
 **Signal assessment:**
 

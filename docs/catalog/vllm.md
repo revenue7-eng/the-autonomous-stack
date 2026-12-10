@@ -89,9 +89,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Apache-2.0 licensed. Started at UC Berkeley, now backed by venture funding (vLLM Inc). Rapidly growing community. De facto standard for production self-hosted LLM serving.
+Background: vLLM is Apache-2.0, started at UC Berkeley and now backed by venture-funded vLLM Inc. It is the de facto standard for production self-hosted LLM serving.
 
 **Signal assessment:**
 

@@ -83,9 +83,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Actual was originally a paid SaaS product. The creator open-sourced it in 2022 under MIT license. Community-driven development has accelerated since. More features, more contributors, regular releases.
+Background: Actual started as a paid SaaS product, and its creator open-sourced it under MIT in 2022. Since then development has been community-driven, with regular releases and a growing contributor base.
 
 **Signal assessment:**
 

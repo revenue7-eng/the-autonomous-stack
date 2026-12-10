@@ -100,9 +100,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Active development with strong community momentum. AGPL license protects openness. No enterprise split so far. Young project — sustainability depends on continued maintainer commitment and potential business model development. Worth watching.
+Background: Docmost is a young AGPL-3.0 project with active development and no enterprise split so far. Its sustainability depends on continued maintainer commitment and on how a business model develops.
 
 **Signal assessment:**
 

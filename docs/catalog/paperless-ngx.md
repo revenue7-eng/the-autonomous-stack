@@ -109,9 +109,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Paperless-ngx was created as a community fork of paperless-ng after the original maintainer abandoned the project. It is GPL-3.0, community-governed, and actively developed. No corporate ownership, no monetisation pressure, no enterprise tier.
+Background: Paperless-ngx was forked from paperless-ng after the original maintainer abandoned it. It is GPL-3.0, community-governed and actively developed, with no corporate owner and no paid tier.
 
 **Signal assessment:**
 

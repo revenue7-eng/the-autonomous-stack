@@ -85,9 +85,9 @@ volumes:
 
 **Direction: closing**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+One signal changed in the last 3 years: MariaDB plc, the commercial company behind MariaDB, was acquired by the private equity firm K1 Investment Management, completed in 2024. That is a closing governance signal. License, features and self-hosting did not change.
 
-MariaDB was created to provide a community alternative to Oracle-controlled MySQL. The MariaDB Foundation provides independent governance. However, MariaDB Corporation (the commercial entity) went through financial difficulties in 2023 and was acquired by K1 Investment Management — a private equity firm. The Foundation remains independent but the corporate trajectory adds uncertainty.
+Background: MariaDB was created as a community alternative to Oracle-controlled MySQL. The MariaDB Foundation, separate from the company, still provides independent governance of the server. Watch whether the new owner shifts effort from the GPL-2.0 server to enterprise features.
 
 **Signal assessment:**
 

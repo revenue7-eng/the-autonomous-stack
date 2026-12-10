@@ -85,9 +85,9 @@ bash models/download-ggml-model.sh base.en
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-MIT licensed, same author as llama.cpp, active community. Expanding hardware support (CoreML, CUDA, Vulkan). GGML model format widely adopted. No commercial entity behind it — pure open-source.
+Background: whisper.cpp is MIT, by the author of llama.cpp, community-driven, with expanding hardware support (CoreML, CUDA, Vulkan).
 
 **Signal assessment:**
 

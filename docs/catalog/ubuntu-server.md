@@ -82,9 +82,9 @@ sudo apt-mark hold snapd
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Ubuntu Server itself is open source and functional. But Canonical is increasingly adding commercial friction: Snap packages (forced for some core tools, auto-update, phone home), Ubuntu Pro nag messages, telemetry. The OS works perfectly without these — but removing them takes effort that shouldn't be necessary.
+Background: Ubuntu Server is open source and works without Canonical's additions, but Canonical adds commercial friction: Snap packages (required for some core tools, auto-updating, centralised store), Ubuntu Pro messages and telemetry. Removing them takes effort.
 
 **Signal assessment:**
 

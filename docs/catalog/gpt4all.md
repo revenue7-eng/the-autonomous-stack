@@ -72,9 +72,9 @@ Applications layer: desktop client for local inference with RAG. Differentiator 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-MIT licensed. Backed by Nomic AI (also behind Nomic Embed). Active development. LocalDocs feature expanding. No paid tier for the desktop app.
+Background: GPT4All is MIT, backed by Nomic AI, actively developed, with no paid tier for the desktop app.
 
 **Signal assessment:**
 

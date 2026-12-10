@@ -84,9 +84,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-PhotoPrism is AGPL-3.0 and self-hosting is a first-class use case. However, the project introduced PhotoPrism+ in 2022 — a paid tier with additional features (expandable library limit, priority support). The core remains open. Watch for more features migrating to the paid tier over time.
+Background: PhotoPrism is AGPL-3.0 with self-hosting as a first-class use case. PhotoPrism+ (2022) is a paid tier with additional features; watch whether more features move there.
 
 **Signal assessment:**
 

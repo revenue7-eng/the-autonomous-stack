@@ -69,9 +69,9 @@ Cannot be self-hosted. All mail stored on Tuta's servers in Germany. The open-so
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Tuta's client being GPL-3.0 is a genuine positive signal — rare for a commercial email service. The company is bootstrapped with no VC funding, which reduces commercial pressure. However, the server remains closed and there is no self-hosting roadmap. The lack of IMAP/SMTP support is a deliberate lock-in decision. Renamed from Tutanota to Tuta in 2024.
+Background: Tuta's client is GPL-3.0, rare for a commercial email service, and the company is bootstrapped without VC funding. The server is closed with no self-hosting roadmap, and IMAP/SMTP is deliberately not supported. Tutanota was renamed Tuta in 2024.
 
 **Signal assessment:**
 

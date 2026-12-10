@@ -65,9 +65,9 @@ Storage layer. Relational database for web applications. Many legacy self-hosted
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Oracle acquired MySQL in 2010 via Sun Microsystems. The community edition remains GPL-2.0 but Oracle controls the roadmap and licenses key features (thread pool, audit log) only in the commercial edition. The MySQL community forked to MariaDB precisely because of Oracle ownership concerns. Oracle has not changed the GPL license but the governance structure creates ongoing uncertainty.
+Background: Oracle acquired MySQL in 2010 through Sun Microsystems. The community edition remains GPL-2.0, while Oracle controls the roadmap and keeps some features (thread pool, audit log) in the commercial edition. Concern about Oracle ownership led to the MariaDB fork.
 
 **Signal assessment:**
 

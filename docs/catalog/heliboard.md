@@ -69,8 +69,10 @@ Install from F-Droid. Go to Settings → System → Keyboard → select HeliBoar
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development. Growing feature set. Maintained fork of OpenBoard with many improvements. Community contributions welcomed.
+No signal changed in the last 3 years.
+
+Background: HeliBoard is the actively maintained fork of OpenBoard, Apache-2.0, with a growing feature set and community contributions.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

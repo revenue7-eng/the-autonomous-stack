@@ -88,9 +88,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Created by Louis Lam (same developer as Uptime Kuma). MIT licensed, rapidly growing, simple by design. Philosophy: no vendor lock-in, compose files are the source of truth.
+Background: Dockge is MIT, created by Louis Lam (also behind Uptime Kuma), simple by design, with compose files as the source of truth. A single developer means a bus factor of one.
 
 **Signal assessment:**
 

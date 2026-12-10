@@ -77,9 +77,9 @@ Slack is the de facto standard for team communication — and a textbook example
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Acquired by Salesforce in 2021. Enterprise features expanding. Free tier increasingly limited (90-day history introduced 2022). Pricing increases. Deeper Salesforce integration. The trend is toward enterprise monetization, not user independence.
+Background: Salesforce acquired Slack in 2021. The free tier's 90-day history limit dates from 2022, prices have risen, and enterprise features and Salesforce integration keep growing.
 
 **Signal assessment:**
 

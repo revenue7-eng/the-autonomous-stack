@@ -69,9 +69,9 @@ Cannot be self-hosted. All mail stored on Proton's servers in Switzerland. Encry
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years; no free-tier reduction is documented in the window.
 
-Proton has progressively restricted the free tier — reducing storage, limiting Bridge to paid plans, and adding features only in paid tiers. The acquisition of SimpleLogin and Standard Notes signals a platform play. Privacy from surveillance is genuine, but the trajectory for self-hosting and autonomy is closing.
+Background: Bridge (IMAP/SMTP) is a paid feature, the server is proprietary, and there is no self-hosting path. Proton's acquisitions of SimpleLogin and Standard Notes point to a platform strategy.
 
 **Signal assessment:**
 

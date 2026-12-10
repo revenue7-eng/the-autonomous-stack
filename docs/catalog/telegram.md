@@ -78,9 +78,9 @@ The open client code gives visibility into what runs on your device — but not 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Telegram remains independent from big tech. Client code stays open source. However, the platform is increasingly monetized (Premium subscriptions, ads in channels). Server remains proprietary with no indication of change. Founder's legal situation (French arrest 2024) adds governance uncertainty. No self-hosting or federation roadmap.
+Background: Telegram is independent of big tech and its clients are open source (GPL-2.0), while the server stays proprietary with no self-hosting or federation roadmap. Monetisation has grown (Premium, ads in channels), and the founder's arrest in France in 2024 adds governance uncertainty.
 
 **Signal assessment:**
 

@@ -109,9 +109,9 @@ What this means for a deployment on this card:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years for the models on this card; Qwen3.8-27B continued the Apache-2.0 line in August 2026.
 
-Alibaba runs one of the most aggressive open-weight strategies of any major lab: every core Qwen3 size, including the 235B MoE, is Apache-2.0, and Qwen3.8-27B continued that in August 2026. In the same release the flagship moved the other way. The Qwen3.8-Max weights were published under a custom license with revenue and attribution triggers instead of Apache-2.0. Qwen is a corporate project from a Chinese company subject to its regulatory environment.
+Background: every core Qwen3 size, including the 235B MoE, is Apache-2.0. In the same August 2026 release the flagship Qwen3.8-Max weights came under a custom license instead (own card). Qwen is a corporate project from a Chinese company subject to its regulatory environment.
 
 **Signal assessment:**
 

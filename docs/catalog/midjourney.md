@@ -70,9 +70,9 @@ Cloud-hosted compute/inference: image generation. All processing on Midjourney s
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Started Discord-only, now web app — but still cloud-locked. Subscription price increasing. Content policies tightening. No open model. No API for third-party integration. Increasingly walled garden.
+Background: Midjourney moved from Discord-only to a web app but stays cloud-only, with no open model and no API for third parties. The free tier has effectively been eliminated.
 
 **Signal assessment:**
 

@@ -74,9 +74,9 @@ Notion is one of the most popular productivity tools. Its power comes from flexi
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Notion has no trajectory toward openness. It is a fully proprietary cloud product. The company has added AI features (paid add-on), tightened API rate limits, and moved some functionality behind higher-tier plans. The direction is stable-to-closing — value increasingly depends on continued subscription.
+Background: Notion is fully proprietary and cloud-only. AI features are a paid add-on, API rate limits have tightened, and some functionality is limited to higher plans.
 
 **Signal assessment:**
 

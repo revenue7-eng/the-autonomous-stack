@@ -81,9 +81,9 @@ ollama run gemma4:31b
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+One signal changed in the last 3 years, an opening one: Gemma 4 (April 2026) is the first Gemma under an OSI-approved license, Apache-2.0. One signal is not enough for `opening`, which needs two, so the direction stays stable; the license change itself raised the T level.
 
-Gemma 4 is one of the clearest *opening* moves in the catalog: a major lab taking an established restrictive-license family and relicensing its newest generation under OSI Apache 2.0. Google's own open-source blog frames it as the first Gemma with a truly open license. The remaining caveats are that training data stays unpublished and the hosted path (AI Studio / Vertex) is a separate, data-collecting mode.
+Background: training data stays unpublished, and the hosted path (AI Studio, Vertex) is a separate, data-collecting mode.
 
 **Signal assessment:**
 

@@ -84,17 +84,19 @@ Telemetry needs the same pass. Cards describe it only when someone noticed it: L
 
 **Solution:** Rewrite those paragraphs card by card, starting with the cards that now read `closing`, `opening` or `mixed`.
 
-**Effort:** Medium, spread over time.
+**Status (December 2026): done.** All 90 paragraphs rewritten (Loki and Grafana earlier, 88 in one pass). Each now opens with what changed in the last 3 years according to the signal table, or says that nothing did, and labels older events and standing state as background. No new facts were added; the recompute note is gone from every card.
+
+**Borderline, recorded for the next re-check:** Ente Photos (server fully open-sourced in 2024) and Phi (Phi-4 moved to MIT in 2025) describe an opening event inside the window that the signal table records as neutral. Neither would change the direction (opening needs two signals) or the D-score.
 
 ---
 
 ### 1.4 Critical criteria line
 
-**Problem:** The one-line "Critical criteria" context exists in 30 of 151 cards.
+**Problem:** The one-line "Critical criteria" context exists in 31 of 151 cards. The `critical_criteria` frontmatter field is filled in 149 cards, but it is not consistent: in 22 of 50 categories cards of the same category list different criteria, and some lists mix structural criteria (Pause, Exit, Recoverability, External Dependencies, Visibility) with diagnostic questions (Trajectory, Hidden cost).
 
-**Solution:** Add it to the rest, by category.
+**Solution:** First decide one set of critical criteria per category, from structural criteria only, and write it into the frontmatter. Then generate the line from the field, so the two cannot drift apart.
 
-**Effort:** Low.
+**Effort:** Low for the line, a short decision per category for the sets.
 
 ---
 
@@ -191,7 +193,7 @@ Card Builder and the issue templates are the entry points. Missing: a pull reque
 
 - [ ] Sidebar, catalog index, autonomy map and main page all show the same card count
 - [x] Every card has `last_verified`
-- [ ] No trajectory paragraph contradicts its computed direction
+- [x] No trajectory paragraph contradicts its computed direction
 - [ ] Every card has a Critical criteria line
 
 ---

@@ -103,9 +103,9 @@ derp:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Headscale is a community project created specifically to provide a self-hosted alternative to Tailscale's proprietary control plane. BSD-3-Clause licensed, no commercial entity, growing contributor base. Tailscale has not moved against Headscale and has even acknowledged its existence positively. The project is maturing rapidly.
+Background: Headscale is a BSD-3-Clause community project created as a self-hosted alternative to Tailscale's proprietary control plane, with no commercial entity behind it. Tailscale has not moved against it.
 
 **Signal assessment:**
 

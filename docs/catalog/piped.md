@@ -79,9 +79,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Active development, growing instance network, AGPL-3.0. Community-driven alternative to YouTube's frontend. Main risk: YouTube actively blocks alternative frontends.
+Background: Piped is an AGPL-3.0, community-driven YouTube frontend with a growing instance network. Its main risk is YouTube blocking alternative frontends.
 
 **Signal assessment:**
 

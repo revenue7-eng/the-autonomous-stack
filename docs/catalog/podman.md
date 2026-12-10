@@ -90,9 +90,9 @@ alias docker=podman
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Podman is growing as the Docker alternative for users concerned about Docker Inc.'s commercial direction. Red Hat-backed but Apache-2.0 licensed and community-governed under the Containers GitHub organization. Rootless by default — better security model than Docker.
+Background: Podman is Apache-2.0, Red Hat-backed but maintained in the Containers organisation by several companies, rootless by default, and a common alternative for users wary of Docker Inc.
 
 **Signal assessment:**
 

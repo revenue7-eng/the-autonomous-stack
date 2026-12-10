@@ -90,9 +90,9 @@ volumes:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Umami launched Umami Cloud in 2023, shifting some development focus toward the commercial offering. MIT license ensures the self-hosted version remains fully open. Watch for features appearing in Cloud before making it to self-hosted, or self-hosted setup becoming more complex as Cloud features diverge.
+Background: Umami launched Umami Cloud in 2023, and the company raised funding in 2022. The self-hosted version stays MIT and fully featured; watch whether Cloud features reach self-hosting later or not at all.
 
 **Signal assessment:**
 

@@ -82,9 +82,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Home Assistant has consistently moved toward local control and away from cloud dependencies. Matter protocol integration strengthens local-first device communication. The project rejected acquisition offers and remains community-governed under the Open Home Foundation. Nabu Casa monetises through optional cloud subscription — no features are gated.
+Background: Home Assistant is local-first by mission, and Matter support strengthens local device communication. The project rejected acquisition offers and is governed by the non-profit Open Home Foundation. Nabu Casa sells an optional cloud subscription without gating local features.
 
 **Signal assessment:**
 

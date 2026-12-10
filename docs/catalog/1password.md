@@ -70,9 +70,9 @@ Cannot be self-hosted. Operates entirely on 1Password's infrastructure. Clients 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-1Password has moved steadily toward deeper cloud integration. The product requires an active subscription to access the vault — there is no perpetual license or local-only mode. The company raised $620M in 2021 and is focused on enterprise B2B growth. Individual users are a declining priority. The 1PUX export format is proprietary and requires tooling to convert.
+Background: 1Password has no local-only mode or perpetual license; the vault requires an active subscription. The company raised $620M in 2021 and focuses on enterprise B2B growth. The 1PUX export format is proprietary and needs tooling to convert.
 
 **Signal assessment:**
 

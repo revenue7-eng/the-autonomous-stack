@@ -105,9 +105,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Traefik is MIT licenced and widely adopted. Traefik Labs also develops Traefik Enterprise (closed-source) with advanced features. The open-source version remains functional and well-maintained. The risk is gradual migration of useful features to the enterprise edition — this has been a slow trend in recent releases.
+Background: Traefik is MIT and widely adopted. Traefik Labs also sells the closed-source Traefik Enterprise, and some advanced features (API management, OIDC, advanced routing) are only there. Watch whether more features move to the enterprise edition.
 
 **Signal assessment:**
 

@@ -70,8 +70,10 @@ Install from F-Droid (search "Fossify Gallery" — the maintained fork).
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Original Simple Mobile Tools was acquired by ZipoApps in 2023. Community forked to Fossify. The Fossify fork is actively maintained under GPL-3.0.
+No signal changed in the last 3 years.
+
+Background: the original Simple Mobile Tools was sold to ZipoApps in December 2023, just before the window, and the community forked it as Fossify. The Fossify fork scored here is GPL-3.0 and actively maintained.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

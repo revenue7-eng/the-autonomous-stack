@@ -86,9 +86,9 @@ services:
 
 **Direction: closing**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+Three signals changed in the last 3 years, all closing. In May 2025 the admin console was removed from the Community Edition; full management is only in the paid AIStor edition. In October 2025 pre-built binaries and container images for the Community Edition stopped, so it has been source-only since. In December 2025 the upstream repository was put into maintenance mode. The code stays AGPL-3.0, so existing versions remain open and can be forked.
 
-MinIO core is AGPL-3.0 and fully functional for self-hosting. However, MinIO Inc. has been aggressively enforcing trademarks and pushing the commercial SUBNET license for enterprise features (SSE, LDAP, bucket replication). The AGPL license itself is strong copyleft which may deter some commercial adopters, but it guarantees the code stays open.
+Background: MinIO Inc. has long enforced its trademarks and pushed the commercial SUBNET license for enterprise features (SSE, LDAP, bucket replication).
 
 **Signal assessment:**
 

@@ -83,9 +83,9 @@ volumes:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Gitea Actions is part of both Gitea and Forgejo — both community-governed projects with MIT/MIT licensing. GitHub Actions syntax compatibility is a deliberate choice to reduce vendor lock-in: your pipelines are portable. The act runner is developed in the open with active contributions.
+Background: Gitea Actions ships with both Gitea and Forgejo under MIT. Its GitHub Actions syntax compatibility keeps pipelines portable, and the act runner is developed in the open.
 
 **Signal assessment:**
 

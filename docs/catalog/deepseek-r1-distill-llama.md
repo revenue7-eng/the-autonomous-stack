@@ -81,9 +81,9 @@ _If uncontested licensing matters to you, prefer the [Qwen-based distills](deeps
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Open weights, permissive intent — but the inherited Llama licensing creates a standing ambiguity that the distiller cannot resolve. Provenance flows downstream: the derivative cannot be cleaner than its base.
+Background: the weights are open and DeepSeek asserts MIT, but the inherited Llama license creates an ambiguity the distiller cannot resolve: the derivative cannot be cleaner than its base.
 
 **Signal assessment:**
 

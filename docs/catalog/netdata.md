@@ -96,9 +96,9 @@ volumes:
 
 **Direction: closing**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+Two signals changed in the last 3 years, both closing, and both with v2.0 (2024): the local Agent dashboard is limited to 5 nodes, the same limit as the Netdata Cloud Community plan, and the default dashboard requires sign-in through Netdata Cloud, with the older unauthenticated dashboard kept only as a fallback. The agent stays GPL-3.0.
 
-Netdata launched Netdata Cloud in 2020 and has been increasingly integrating the agent with cloud features. Since 2022, the agent ships with cloud connectivity and telemetry enabled by default — requiring explicit opt-out. New features (alert notification routing, dashboards) are being developed cloud-first. The GPL-3.0 core remains open, but the default experience is pushing toward cloud dependency.
+Background: Netdata Cloud launched in 2020, and since 2022 the agent has shipped with cloud connectivity and telemetry enabled by default, requiring explicit opt-out. Watch for new features built cloud-first.
 
 **Signal assessment:**
 

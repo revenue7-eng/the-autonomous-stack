@@ -79,9 +79,9 @@ vllm serve openai/gpt-oss-120b --tensor-parallel-size 2
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-gpt-oss is OpenAI's first open-weight release in years, under a clean Apache license — a notable opening from a company otherwise defined by closed APIs. Whether it becomes a sustained line or a one-off is the signal to watch; for now the released weights are permanently yours.
+Background: gpt-oss is OpenAI's first open-weight release in years, under Apache-2.0. Whether it becomes a sustained line or a one-off is the signal to watch; the released weights stay usable either way.
 
 **Signal assessment:**
 

@@ -81,9 +81,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Portainer Community Edition remains open source under the Zlib license. However, Portainer has a Business Edition with advanced features (RBAC, registry management, GitOps) behind a paid license. The CE/BE feature gap has been growing. Core container management remains solid in CE.
+Background: Portainer Community Edition is Zlib. The Business Edition puts RBAC, registry management and GitOps behind a paid license, and the gap between the editions has been growing.
 
 **Signal assessment:**
 

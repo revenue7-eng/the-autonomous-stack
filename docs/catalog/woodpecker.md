@@ -96,9 +96,9 @@ volumes:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Woodpecker was created as a community fork of Drone CI after Harness acquired it in 2021 and began moving it toward a commercial model. Apache-2.0 licensed, community-governed, no corporate control. The project has grown rapidly since its fork with an active contributor base. A clear example of the open-source ecosystem self-correcting after a vendor lock-in attempt.
+Background: Woodpecker was forked from Drone CI after Harness acquired Drone in 2021. It is Apache-2.0 and community-governed, with an active contributor base.
 
 **Signal assessment:**
 

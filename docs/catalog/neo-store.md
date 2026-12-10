@@ -70,8 +70,10 @@ Install from F-Droid. Comes pre-configured with default F-Droid repository. Add 
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development. Growing as the preferred F-Droid client for users who want a modern UI. Community-driven.
+No signal changed in the last 3 years.
+
+Background: Neo Store is a GPL-3.0, community-developed F-Droid client with a modern interface.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

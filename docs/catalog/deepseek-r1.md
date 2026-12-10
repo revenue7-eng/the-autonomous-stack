@@ -83,9 +83,9 @@ _For consumer hardware, see [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) (Apac
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-MIT licensed — maximally permissive. Groundbreaking open release that challenged frontier labs. But: DeepSeek is a Chinese company subject to regulatory environment. Hosted API subject to content filtering. Future open releases not guaranteed.
+Background: the weights are MIT, including the full 671B model. DeepSeek is a Chinese company subject to its regulatory environment, the hosted API applies content filtering, and future open releases are not guaranteed.
 
 **Signal assessment:**
 

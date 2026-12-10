@@ -101,9 +101,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Caddy is Apache-2.0 licensed with no enterprise-only gating of features. All features are free for everyone. The project is actively developed with strong focus on security (first server to support automatic ECH, post-quantum key exchange). No signs of feature gating or license changes.
+Background: Caddy is Apache-2.0 with no enterprise-only features; the EULA controversy of the v1 era is resolved. Development is active, with a strong security focus (automatic ECH, post-quantum key exchange).
 
 **Signal assessment:**
 

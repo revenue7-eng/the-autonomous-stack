@@ -82,8 +82,10 @@ services:
 ## Trajectory
 **Direction: closing**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Sustainable business model (paid hosted plans). All code open-source. Acquired by Proton in 2024 — future direction to watch.
+One signal changed in the last 3 years: Proton acquired Standard Notes in 2024, a closing governance signal. License (AGPL-3.0), features and self-hosting did not change; the self-hosted server still has all features.
+
+Background: the project is funded by paid hosted plans, and all code is open source. Watch how Proton integrates it with its own services.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

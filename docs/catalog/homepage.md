@@ -104,9 +104,9 @@ Example `services.yaml`:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Homepage is GPL-3.0 licensed with active development and a growing community. No enterprise edition, no paid features, no telemetry. The project accepts contributions and has a transparent roadmap. One of the fastest-growing self-hosted dashboard projects.
+Background: Homepage is GPL-3.0, actively developed, with no paid features, no enterprise edition and no telemetry.
 
 **Signal assessment:**
 

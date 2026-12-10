@@ -82,9 +82,9 @@ cd llama.cpp && cmake -B build && cmake --build build --config Release
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-The most active open-source LLM infrastructure project. Created by Georgi Gerganov, MIT licensed, massive contributor community. GGUF format became the de facto standard. Continuously expanding hardware support.
+Background: llama.cpp is MIT, created by Georgi Gerganov, with a very large contributor community. GGUF became the de facto model format, and hardware support keeps expanding.
 
 **Signal assessment:**
 

@@ -125,9 +125,9 @@ docker push localhost:5000/nginx:latest
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years. Docker Hub pull-limit changes announced for April 2025 were not enforced.
 
-Docker Engine (Moby project) remains open source and stable. But Docker Inc. is increasingly monetizing the ecosystem around it: Docker Desktop licensing (2021), Docker Hub rate limits (2020), login requirements, Docker Scout (cloud-only). The engine is opening; the ecosystem is closing.
+Background: Docker Engine (the Moby project) remains Apache-2.0. Docker Inc. monetises the ecosystem around it: Docker Hub rate limits (2020), a commercial Docker Desktop licence for large organisations (2021), login requirements and the cloud-only Docker Scout. Podman is a credible drop-in replacement.
 
 **Signal assessment:**
 

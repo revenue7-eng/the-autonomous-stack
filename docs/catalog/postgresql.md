@@ -83,9 +83,9 @@ volumes:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-PostgreSQL has been developed by the PostgreSQL Global Development Group (PGDG) since 1996 — a community of volunteers and companies with no single corporate controller. The PostgreSQL License is OSI-approved and permissive. No commercial entity can change the license or gate features. Development is active, with major releases annually. The gold standard for autonomous database infrastructure.
+Background: PostgreSQL has been developed by the PostgreSQL Global Development Group since 1996, with no single corporate controller. The PostgreSQL License is OSI-approved and permissive, and major releases ship every year.
 
 **Signal assessment:**
 

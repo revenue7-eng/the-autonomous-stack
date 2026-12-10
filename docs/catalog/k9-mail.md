@@ -73,8 +73,10 @@ Android email client. Install from:
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Acquired by Thunderbird/MZLA. Rebranding to Thunderbird for Android underway. More resources, larger team, active development. Strong trajectory.
+No signal changed in the last 3 years.
+
+Background: K-9 Mail was taken over by Thunderbird (MZLA Technologies, a Mozilla subsidiary) and is becoming Thunderbird for Android, with a larger team behind it.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

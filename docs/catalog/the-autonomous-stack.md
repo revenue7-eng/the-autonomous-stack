@@ -107,9 +107,9 @@ This is not a tool with alternatives — it is a framework. But alternative appr
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-TAS is moving toward greater autonomy. The project started on GitHub as a practical choice, and is incrementally reducing its GitHub dependency. Every automation added (generate_all.py, frontmatter-driven generation) makes the project more portable — the same scripts work on any CI system.
+Background: TAS is hosted on GitHub as a practical choice. Its generation scripts (generate_all.py, frontmatter-driven output) run on any CI system, which keeps the project portable.
 
 **Signal assessment:**
 

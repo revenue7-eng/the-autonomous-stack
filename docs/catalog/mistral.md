@@ -82,9 +82,9 @@ vllm serve mistralai/Mixtral-8x22B-Instruct-v0.1 --tensor-parallel-size 4
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+One signal changed in the last 3 years, an opening one: Mistral Large 3 was released under Apache-2.0 in December 2025. One signal is not enough for `opening`, which needs two, so the direction stays stable.
 
-Mistral is the clearest permissive-open bet among major labs — Large 3, Small 4, Ministral, Mixtral, and Nemo all ship under Apache-2.0, with EU data residency. The caveats are a Modified-MIT tier (Medium 3.5, Devstral 2) with a revenue clause and a few research / non-production licenses; the core lineup stays Apache.
+Background: the core lineup (Large 3, Small 4, Ministral, Mixtral, Nemo) is Apache-2.0 with EU data residency. A Modified-MIT tier (Medium 3.5, Devstral 2) and a few research licenses are the exceptions.
 
 **Signal assessment:**
 

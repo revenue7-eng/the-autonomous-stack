@@ -76,9 +76,9 @@ vllm serve microsoft/phi-4
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal is recorded as changed in the last 3 years. Microsoft moved Phi-4 from an Azure-only research license to MIT within weeks of its launch; the trajectory signals treat the MIT state as neutral.
 
-Microsoft moved Phi-4 from an Azure-only research license to fully MIT-released weights within weeks of launch — a clear opening step, and one of the most permissive licenses in the catalog. Continued MIT releases across the Phi-4 variants reinforce the direction.
+Background: later Phi-4 variants (mini, multimodal, reasoning) are MIT as well.
 
 **Signal assessment:**
 

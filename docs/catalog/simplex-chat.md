@@ -83,8 +83,10 @@ services:
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development, growing user base. Trail of Bits audit completed. Adding group features and file transfer. Fully funded without VC pressure.
+No signal changed in the last 3 years.
+
+Background: SimpleX Chat is AGPL-3.0 and actively developed, has completed a Trail of Bits audit, and its SMP and XFTP servers are easy to self-host.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

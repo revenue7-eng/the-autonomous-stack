@@ -73,9 +73,9 @@ Tailscale is the best example of A2: it works mostly offline, data flows peer‑
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Tailscale's client remains open source (BSD-3-Clause). The company is growing toward enterprise features (SSO, audit logs, policy controls). The coordination server remains proprietary — but Headscale exists as a community alternative and Tailscale has not moved against it. Watch for changes to the client licence or Headscale compatibility.
+Background: the Tailscale client is BSD-3-Clause; the coordination server is proprietary. Enterprise features (SSO, audit logs, device posture) are paid. Headscale exists as an open coordination server, and Tailscale has not moved against it. Watch the client license and Headscale compatibility.
 
 **Signal assessment:**
 

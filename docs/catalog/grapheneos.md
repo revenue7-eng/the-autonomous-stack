@@ -76,8 +76,10 @@ No server deployment required.
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development. Expanding Pixel device support with each release. Growing community. Funded by donations. No commercial pressure.
+No signal changed in the last 3 years.
+
+Background: development is active, Pixel support expands with each release, and the project is funded by donations through the GrapheneOS Foundation.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

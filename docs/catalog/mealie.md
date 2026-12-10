@@ -86,9 +86,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Mealie v1 was a complete rewrite from v0, showing active development and architectural investment. Growing community, regular releases, expanding feature set without feature gating.
+Background: Mealie v1 was a full rewrite of v0. The project is AGPL-3.0 with regular releases and no paid tier.
 
 **Signal assessment:**
 

@@ -76,9 +76,9 @@ Cloud-hosted compute/inference. All processing on Alibaba Cloud infrastructure (
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years for the hosted service.
 
-The hosted Qwen-Max service is proprietary. Alibaba's open Qwen3 line is aggressively permissive, and the Qwen3.8-Max weights were the first Max-tier release outside the API. But those weights came under a custom license with fewer features than the hosted model, and newer Max tiers are subscription-gated: the capability ceiling stays behind the API.
+Background: Qwen-Max is proprietary. Alibaba's open Qwen3 line is Apache-2.0, and the Qwen3.8-Max weights (own card) were the first Max-tier release outside the API, under a custom license and with fewer features. Newer Max tiers are subscription-gated, so the capability ceiling stays behind the API.
 
 **Signal assessment:**
 

@@ -76,9 +76,9 @@ Gmail is the baseline A0/T0 in the email category. It works well, it's free, and
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Gmail's core functionality is stable, but Google increasingly integrates AI features that process email content on their servers. Workspace pricing has increased. Smart Compose, Smart Reply, and AI summarization require cloud processing of your email content. The trend is toward deeper integration, not user independence.
+Background: Gmail's core is stable, while Google integrates AI features (Smart Compose, Smart Reply, summarisation) that process email content on its servers, and Workspace pricing has risen.
 
 **Signal assessment:**
 

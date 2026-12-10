@@ -90,9 +90,9 @@ Runs on ~128 MB RAM. Works on Raspberry Pi. No database required — flows store
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Originally IBM project, now under OpenJS Foundation. Apache-2.0 license since inception — no changes. Active community with 4,000+ contributed node packages. No corporate pressure to monetize. Foundation governance provides long-term stability. One of the most mature selfhosted automation tools.
+Background: Node-RED started at IBM and is now an OpenJS Foundation project, Apache-2.0 since inception, with over 4,000 contributed node packages and no paid tier.
 
 **Signal assessment:**
 

@@ -87,9 +87,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Gitea was community-driven until 2022 when Gitea Ltd. was created as a for-profit company, transferring the domain and trademark from the community. This triggered the Forgejo fork (under Codeberg e.V., a non-profit). Gitea remains MIT-licensed and functional, but governance is now corporate. For new deployments, Forgejo is recommended due to its non-profit governance model.
+Background: Gitea was community-driven until 2022, when the for-profit Gitea Ltd. was created and took over the domain and trademark. That triggered the Forgejo fork under the non-profit Codeberg e.V. Gitea remains MIT and fully featured for self-hosting, with governance now corporate. For new deployments, Forgejo is the recommended choice.
 
 **Signal assessment:**
 

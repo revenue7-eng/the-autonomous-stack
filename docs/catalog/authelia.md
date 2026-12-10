@@ -85,9 +85,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Authelia has grown significantly as the lightweight alternative to heavy identity providers. Apache-2.0, active development, growing feature set without complexity bloat. OpenID Connect support added, making it a viable SSO provider.
+Background: Authelia is Apache-2.0, actively developed and positioned as the lightweight alternative to heavier identity providers. OpenID Connect support makes it usable as an SSO provider.
 
 **Signal assessment:**
 

@@ -90,9 +90,9 @@ Runs on ~256 MB RAM for basic workflows. PostgreSQL recommended for production.
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-n8n changed from Apache-2.0 to Sustainable Use License in 2022 — a significant closing signal. However: source remains fully available, selfhosting for personal/internal use is free, and development is very active (106K+ stars, regular releases). The company offers n8n Cloud as paid SaaS. Commercial selfhosting requires paid license. The license change is worth noting but hasn't affected the selfhosted experience for most users.
+Background: n8n moved from Apache-2.0 to the Sustainable Use License in 2022, outside the window; the result is reflected in T1. The source stays available, self-hosting for personal and internal use is free, commercial self-hosting needs a paid license, and n8n Cloud is the paid SaaS. Development is very active.
 
 **Signal assessment:**
 

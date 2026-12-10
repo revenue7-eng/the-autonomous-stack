@@ -81,9 +81,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Jellyfin was created in 2018 as a fork of Emby after Emby's source was closed. It is governed by the Jellyfin project organisation (non-corporate), GPL-2.0 licenced, and has no paid tier. The trajectory since inception has been consistently toward openness and community governance.
+Background: Jellyfin was forked from Emby in 2018 after Emby closed its source. It is GPL-2.0, governed by the non-corporate Jellyfin project, with no paid tier.
 
 **Signal assessment:**
 

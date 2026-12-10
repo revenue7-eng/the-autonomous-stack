@@ -81,9 +81,9 @@ vllm serve mistralai/Devstral-2-123B-Instruct-2512 --tensor-parallel-size 4
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Modified MIT keeps the weights open and self-hostable for nearly everyone, but the >$20M revenue clause is a deliberate monetization gate that OSI would not accept — a small step back from Mistral's otherwise Apache-first stance. Whether future flagships stay Apache or drift into this tier is the signal to watch.
+Background: the Modified MIT license keeps the weights open and self-hostable for almost everyone, but its revenue clause is not OSI-approved, a step away from Mistral's Apache-first lineup. Whether future flagships stay Apache or move into this tier is the signal to watch.
 
 **Signal assessment:**
 

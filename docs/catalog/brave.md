@@ -72,8 +72,10 @@ Install from brave.com or Play Store. Disable Brave Rewards for maximum autonomy
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development. Growing user base. But crypto/BAT integration and Chromium dependency create structural tensions with autonomy goals.
+No signal changed in the last 3 years.
+
+Background: development is active. The crypto (BAT) integration and the dependency on Chromium remain structural tensions with autonomy goals.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

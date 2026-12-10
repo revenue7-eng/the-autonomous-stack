@@ -69,8 +69,10 @@ Install from F-Droid, App Store, or Play Store. Download maps. Navigate.
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Active development. Growing community. Clean fork of Maps.me with ethical foundation. No ads, no tracking. Funded by donations.
+No signal changed in the last 3 years.
+
+Background: Organic Maps is an Apache-2.0 fork of Maps.me with no ads and no tracking, funded by donations and community-governed.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

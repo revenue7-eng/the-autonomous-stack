@@ -100,9 +100,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Consistently maintained since 2015 by single developer (Dan Brown). MIT license with no signs of change. No VC funding, no enterprise edition, no dual licensing. Development is slow but steady — the trajectory pattern that builds trust.
+Background: BookStack has been maintained since 2015 by a single developer (Dan Brown) under MIT, with no VC funding, no enterprise edition and no dual licensing. Development is slow but steady.
 
 **Signal assessment:**
 

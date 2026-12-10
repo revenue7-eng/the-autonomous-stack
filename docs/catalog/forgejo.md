@@ -87,9 +87,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Forgejo was created in 2022 as a community fork of Gitea after governance concerns arose when the Gitea organisation moved toward corporate control. Forgejo is governed by the Codeberg e.V. non-profit, uses MIT licence, and explicitly positions itself as a community-first alternative. The trajectory since inception has been consistently toward openness.
+Background: Forgejo was created in 2022 as a community fork of Gitea after Gitea moved toward corporate control. It is governed by the non-profit Codeberg e.V., MIT-licensed, and positions itself as community-first.
 
 **Signal assessment:**
 

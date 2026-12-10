@@ -69,8 +69,10 @@ Install from F-Droid. Select as default keyboard. Consider migrating to HeliBoar
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Development has largely stopped. HeliBoard has taken over as the maintained fork. Use HeliBoard for new installations.
+No signal changed in the last 3 years according to the trajectory signals.
+
+Background: development has largely stopped, and HeliBoard has taken over as the maintained fork. Use HeliBoard for new installations.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

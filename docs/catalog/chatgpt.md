@@ -82,9 +82,9 @@ No self-hosted option exists.
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+One signal changed in the last 3 years, an opening one: in August 2026 text chat limits were removed from the free tier, previously a paid-tier advantage. One signal is not enough for `opening`, which needs two, so the direction stays stable. Image, file and voice limits remain.
 
-OpenAI started as a non-profit research lab committed to open AI. GPT-2 was released with open weights. Since then: GPT-3, GPT-4, o1, o3 — all proprietary. Corporate restructuring from non-profit to capped-profit. Increasing prices, feature gating behind Plus/Pro/Team/Enterprise tiers.
+Background: OpenAI started as a non-profit research lab and released GPT-2 with open weights. GPT-3, GPT-4, o1 and o3 are proprietary, and the company restructured from non-profit to capped-profit. Higher tiers (Plus, Pro, Team, Enterprise) gate further features.
 
 **Signal assessment:**
 

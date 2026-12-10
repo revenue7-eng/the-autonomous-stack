@@ -74,9 +74,9 @@ Google Drive is the de facto standard for file sync. Most people use it without 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Google Drive has no meaningful trajectory toward openness. Google has reduced free storage (15GB shared across services), changed pricing multiple times, and maintains full proprietary control. The service is valuable because of network effects, not architectural openness. Direction is stable-to-closing.
+Background: Google Drive is fully proprietary. Free storage is 15 GB shared across Google services, pricing has changed several times, and its value rests on network effects rather than openness.
 
 **Signal assessment:**
 

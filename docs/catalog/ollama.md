@@ -112,9 +112,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Ollama is one of the fastest-growing open-source projects in the AI space. MIT licensed, single binary, rapidly expanding model support. The project makes local LLM inference accessible to non-ML-engineers.
+Background: Ollama is MIT, a single binary with broad model support, backed by the venture-funded Ollama Inc.
 
 **Signal assessment:**
 

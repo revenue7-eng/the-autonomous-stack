@@ -74,9 +74,9 @@ python main.py
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-GPL-3.0 licensed. Rapidly growing as the standard for local image generation workflows. Huge custom node ecosystem. Community-driven.
+Background: ComfyUI is GPL-3.0 and community-driven, with a large ecosystem of custom nodes; it has become a standard for local image generation workflows.
 
 **Signal assessment:**
 

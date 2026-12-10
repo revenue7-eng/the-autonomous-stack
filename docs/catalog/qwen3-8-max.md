@@ -91,9 +91,7 @@ Qwen3.8 models were reported to generate unrequested fetches to Alibaba Cloud st
 
 **Direction: opening**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-
-Publishing Max-tier weights at all is an opening move: until this release the flagship existed only behind the API. The terms move the other way. Earlier open Qwen releases used Apache-2.0; the flagship weights arrived under a custom license with scale triggers, and with fewer features than the hosted version. Whether future Max-class releases keep this license is the signal to watch.
+Two signals changed in the last 3 years, both opening: in August 2026 the Max tier, until then available only behind the API, was published as downloadable weights in standard formats. The terms limit the move. Earlier open Qwen releases used Apache-2.0; the flagship weights arrived under the custom Qwen3.8-Max License with scale triggers, which is not OSI-approved, and with fewer features than the hosted version (text-only, shorter context). Whether future Max-class releases keep this license is the signal to watch.
 
 **Signal assessment:**
 

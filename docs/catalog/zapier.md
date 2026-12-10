@@ -76,9 +76,9 @@ Zapier is the default automation tool — and the deepest form of lock-in in thi
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Pricing increasing consistently. Free tier more limited. AI features require cloud processing. Enterprise tier growing. Business model depends on users building more Zaps — which increases lock-in.
+Background: Zapier is proprietary and cloud-only. Prices have risen, the free tier is limited to single-step Zaps, and the business model grows with the number of Zaps, which deepens lock-in.
 
 **Signal assessment:**
 

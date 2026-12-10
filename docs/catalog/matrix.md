@@ -100,9 +100,9 @@ Generate config first: `docker run --rm -v ./synapse:/data -e SYNAPSE_SERVER_NAM
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Matrix protocol is an open standard governed by the Matrix.org Foundation. Synapse development is led by Element (the company). Element is introducing enterprise products (ESS Pro) with features behind paid tiers. However, the core protocol, Synapse server, and Element clients remain open source. Alternative homeservers exist (Conduit, Dendrite). The open standard means no single entity controls the ecosystem.
+Background: the Matrix protocol is an open standard governed by the Matrix.org Foundation. Element leads Synapse development and sells ESS Pro with enterprise features, while Synapse and the Element clients stay open and fully featured. Other homeservers (Conduit, Dendrite) exist.
 
 **Signal assessment:**
 

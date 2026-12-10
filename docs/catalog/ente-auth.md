@@ -69,8 +69,10 @@ Install from F-Droid, App Store, or GitHub. Use standalone or create Ente accoun
 ## Trajectory
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
-Part of the Ente ecosystem. Active development. Cross-platform advantage over Aegis. Sustainable business model via Ente Photos subscriptions.
+No signal changed in the last 3 years.
+
+Background: Ente Auth is part of the Ente ecosystem, AGPL-3.0, cross-platform, and funded through Ente Photos subscriptions.
+
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|

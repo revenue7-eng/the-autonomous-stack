@@ -90,9 +90,9 @@ ollama run mirothinker:30b
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-Open weights published on HuggingFace (Apache-2.0). Active research team. But commercial direction is visible: hosted app with account requirement, enterprise pitch for financial services. Classic pattern of open-core with closing commercial layer.
+Background: the weights are Apache-2.0 on Hugging Face. The company also runs a hosted app with an account requirement and pitches an enterprise offering to financial services; watch whether the hosted app gets features the open weights do not.
 
 **Signal assessment:**
 

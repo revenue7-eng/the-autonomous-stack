@@ -85,9 +85,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-SearXNG is a community fork of searx with more active development, better maintenance, and modern features. The project is growing in contributors and instances.
+Background: SearXNG is an AGPL-3.0 community fork of searx with more active development and a growing number of public instances.
 
 **Signal assessment:**
 

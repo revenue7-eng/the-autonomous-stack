@@ -101,9 +101,9 @@ On clients: enter your server's IP in Settings → Network → ID/Relay Server.
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-RustDesk has grown rapidly as the self-hosted TeamViewer alternative. AGPL-3.0 licensed, written in Rust for performance and security. Active development, growing community, expanding platform support.
+Background: RustDesk is AGPL-3.0, backed by RustDesk GmbH, and a common self-hosted TeamViewer alternative. Pro features exist, but the self-hosted version is fully functional.
 
 **Signal assessment:**
 

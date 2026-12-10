@@ -82,9 +82,9 @@ _Note: in Ollama, the `1.5b / 7b / 14b / 32b` tags are Qwen-based. The `8b` and 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-The distilled weights are cleanly and permissively licensed (MIT + Apache). Trajectory is marked mixed at the family level because the parent DeepSeek project's hosted API and governance carry the caveats noted on the [full R1 card](deepseek-r1.md) — not because of anything in these weights.
+Background: the distilled weights are cleanly and permissively licensed (MIT weights, Apache-2.0 base). The caveats of the parent DeepSeek project, its hosted API and regulatory environment, are covered on the [full R1 card](deepseek-r1.md) and do not touch these weights.
 
 **Signal assessment:**
 

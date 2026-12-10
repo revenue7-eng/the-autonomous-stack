@@ -77,9 +77,9 @@ services:
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-MIT licensed, active community. Growing multi-modal support. No commercial entity — community-driven project by Ettore Di Giacinto.
+Background: LocalAI is MIT and community-driven, led by Ettore Di Giacinto, with no commercial entity behind it.
 
 **Signal assessment:**
 

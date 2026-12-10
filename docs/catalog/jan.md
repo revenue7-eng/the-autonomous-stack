@@ -72,9 +72,9 @@ Applications layer: desktop client for local inference. Open-source alternative 
 
 **Direction: stable**
 
-_Recomputed under [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction): only changes in the last 3 years count. The text below is background and may describe older events._
+No signal changed in the last 3 years.
 
-AGPL-3.0 licensed. Active development by Homebrew Computer Company. Growing community. No paid tier. Edge computing focus.
+Background: Jan is AGPL-3.0, developed by Homebrew Computer Company, with no paid tier.
 
 **Signal assessment:**
 
