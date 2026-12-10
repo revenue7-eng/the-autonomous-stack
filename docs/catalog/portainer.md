@@ -53,6 +53,10 @@ Compute management layer: sits on top of Docker or Kubernetes to provide visual 
 | Visibility            | Yes     | Community Edition is open source (Zlib license), fully auditable. |
 | External Dependencies | None    | Fully local. Optional: Portainer Hub for templates (not required). |
 
+## Telemetry
+
+Since version 2.38.0 Portainer has removed its Matomo integration and no longer collects anonymous usage statistics; before that, collection was opt-in. No usage data is sent by default.
+
 ## Configuration (Minimal)
 
 ```yaml
@@ -104,3 +108,4 @@ Background: Portainer Community Edition is Zlib. The Business Edition puts RBAC,
 * [Documentation](https://docs.portainer.io)
 * [Repository](https://github.com/portainer/portainer)
 * [Docker image](https://hub.docker.com/r/portainer/portainer-ce)
+* [What information does Portainer collect](https://docs.portainer.io/faqs/getting-started/what-information-does-portainer-collect)

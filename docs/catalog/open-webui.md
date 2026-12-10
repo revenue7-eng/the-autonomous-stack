@@ -53,6 +53,10 @@ Applications layer: the user-facing frontend for local AI inference. Pairs with 
 | Visibility | ⚠️ | Full source on GitHub, but the Open WebUI License (v0.6.6 and later) is not OSI-approved, so T1. Versions up to v0.6.5 are BSD-3-Clause. |
 | External Dependencies | ✅ | None required. Optional web search and RAG features work locally. |
 
+## Outbound connections
+
+Checked against the Open WebUI source (`Dockerfile`, `backend/open_webui/env.py`), December 2026. The image sets `ANONYMIZED_TELEMETRY=false`, `DO_NOT_TRACK=true` and `SCARF_NO_ANALYTICS=true`, so bundled libraries do not report usage, and OpenTelemetry export is off unless configured. The one default outbound call is a version check to `update.openwebui.com` when the interface asks for updates; set `ENABLE_VERSION_UPDATE_CHECK=false`, or `OFFLINE_MODE=true` to also stop Hugging Face model downloads. A version check sends no usage data and is not counted as D1.
+
 ## Configuration (Minimal)
 
 ```yaml
@@ -66,6 +70,7 @@ services:
       - ./data/open-webui:/app/backend/data
     environment:
       - OLLAMA_BASE_URL=http://ollama:11434
+      - ENABLE_VERSION_UPDATE_CHECK=false
     restart: unless-stopped
     depends_on:
       - ollama
@@ -120,3 +125,4 @@ In April 2025 (v0.6.6) the project replaced BSD-3-Clause with the Open WebUI Lic
 - **Repository:** [github.com/open-webui/open-webui](https://github.com/open-webui/open-webui)
 - **Docker image:** `ghcr.io/open-webui/open-webui`
 - **License:** [docs.openwebui.com/license](https://docs.openwebui.com/license/)
+- **Environment defaults:** https://github.com/open-webui/open-webui/blob/main/backend/open_webui/env.py

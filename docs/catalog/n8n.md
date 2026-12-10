@@ -55,6 +55,18 @@ Integration/automation layer: connects services, automates workflows, API orches
 
 **Rating key:** ✅ fully meets · ⚠️ partially meets or requires configuration · ❌ does not meet
 
+## Telemetry and outbound connections
+
+By default a self-hosted n8n instance contacts n8n's servers in three ways, and n8n documents how to turn each off:
+
+| What | Default | Switch |
+|------|---------|--------|
+| Anonymous telemetry: UI usage, diagnostics, version and selected settings | on | `N8N_DIAGNOSTICS_ENABLED=false` |
+| New version notifications | on | `N8N_VERSION_NOTIFICATIONS_ENABLED=false` |
+| Workflow templates (background calls to `api.n8n.io`) | on | `N8N_TEMPLATES_ENABLED=false` |
+
+The telemetry counts as D1. For a fully isolated instance n8n also recommends leaving `N8N_DIAGNOSTICS_CONFIG_FRONTEND`, `N8N_DIAGNOSTICS_CONFIG_BACKEND` and `EXTERNAL_FRONTEND_HOOKS_URLS` empty.
+
 ## Configuration (Minimal)
 
 ```yaml
@@ -65,6 +77,9 @@ services:
       - N8N_BASIC_AUTH_ACTIVE=true
       - N8N_BASIC_AUTH_USER=admin
       - N8N_BASIC_AUTH_PASSWORD=changeme
+      - N8N_DIAGNOSTICS_ENABLED=false
+      - N8N_VERSION_NOTIFICATIONS_ENABLED=false
+      - N8N_TEMPLATES_ENABLED=false
     ports:
       - 5678:5678
     volumes:
@@ -115,3 +130,4 @@ Background: n8n moved from Apache-2.0 to the Sustainable Use License in 2022, ou
 - **Repository:** https://github.com/n8n-io/n8n
 - **Docker image:** n8nio/n8n
 - **Community:** https://community.n8n.io
+- **Isolate n8n:** https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/isolate-n8n

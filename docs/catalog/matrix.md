@@ -81,7 +81,7 @@ services:
       - ./pgdata:/var/lib/postgresql/data
 ```
 
-Generate config first: `docker run --rm -v ./synapse:/data -e SYNAPSE_SERVER_NAME=matrix.example.com matrixdotorg/synapse:latest generate`. Requires reverse proxy for TLS. ~350 MB RAM for single-user server.
+Generate config first: `docker run --rm -v ./synapse:/data -e SYNAPSE_SERVER_NAME=matrix.example.com -e SYNAPSE_REPORT_STATS=no matrixdotorg/synapse:latest generate`. Synapse refuses to generate a config until `SYNAPSE_REPORT_STATS` is set to `yes` or `no`, so there is no default: usage reporting to Matrix.org happens only if you answer yes. Requires reverse proxy for TLS. ~350 MB RAM for single-user server.
 
 ## Related Recipes
 
@@ -125,3 +125,4 @@ Background: the Matrix protocol is an open standard governed by the Matrix.org F
 - **Repository:** https://github.com/element-hq/synapse
 - **Docker image:** matrixdotorg/synapse
 - **Community:** https://matrix.to/#/#synapse:matrix.org
+- **Usage statistics:** https://element-hq.github.io/synapse/latest/usage/administration/monitoring/reporting_homeserver_usage_statistics.html

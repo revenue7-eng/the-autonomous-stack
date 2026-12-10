@@ -23,7 +23,8 @@ last_verified: "never"
 
 # Jenkins
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> _(D4 not D5: Jenkins sends anonymous usage statistics to the Jenkins project by default; administrators have to opt out (D1 Personalisation).)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -52,6 +53,10 @@ Applications layer. CI/CD pipeline orchestration. Highly flexible — can build,
 | Visibility            | ✅     | MIT license, fully auditable |
 | External Dependencies | ✅     | Runs fully self-contained |
 
+## Telemetry
+
+Jenkins core submits anonymous usage statistics (installed plugins and versions, job types and counts, node setup) to the Jenkins project every day unless the administrator opts out. The aggregated results are published at stats.jenkins.io. Opting out also stops Uplink telemetry. To opt out, clear **Manage Jenkins → System → Usage Statistics**, or start Jenkins with `-Dhudson.model.UsageStatistics.disabled=true`. Without network access the submission fails and Jenkins keeps working.
+
 ## Configuration (Minimal)
 
 ```yaml
@@ -62,6 +67,8 @@ services:
     volumes:
       - jenkins_home:/var/jenkins_home
       - /var/run/docker.sock:/var/run/docker.sock
+    environment:
+      JAVA_OPTS: "-Dhudson.model.UsageStatistics.disabled=true"
     ports:
       - "8080:8080"
       - "50000:50000"
@@ -103,3 +110,4 @@ Jenkins has been MIT licensed since its fork from Hudson in 2011. The Jenkins pr
 - **Repository:** https://github.com/jenkinsci/jenkins
 - **Docker image:** jenkins/jenkins
 - **Community:** https://community.jenkins.io
+- **Usage statistics:** https://www.jenkins.io/doc/developer/publishing/usage-statistics/
