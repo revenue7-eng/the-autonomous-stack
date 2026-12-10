@@ -11,7 +11,7 @@ layout: default
 
 ## Where TAS stands now
 
-TAS has 151 technology cards, 9 deployment recipes (each with a Failure Modes section), a formal assessment model ([Assessment Criteria v1.2](docs/catalog/assessment-criteria.md)), a 30-second public test (/test.html), four pilot validations with counterarguments, a dependency graph, an autonomy map, a card builder, and issue templates for disputing a rating or suggesting a technology.
+TAS has 151 technology cards, 9 deployment recipes (each with a Failure Modes section), a formal assessment model ([Assessment Criteria v1.2.1](docs/catalog/assessment-criteria.md)), a 30-second public test (/test.html), four pilot validations with counterarguments, a dependency graph, an autonomy map, a card builder, and issue templates for disputing a rating or suggesting a technology.
 
 The model is applied to itself. Signal went from A3 to A2 and Briar from A3 to A0 when the criteria were tightened. In December 2026 the whole catalog was recounted under v1.2: 509 of 604 trajectory signals changed, because most of them described the current state of a project, and a signal must record a change. The same pass corrected Redis from A2 to A3 (the license had been lowering the A level, which belongs to the T level) and moved Open WebUI from T2 to T1 after its license change.
 
@@ -63,7 +63,7 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 
 **Effort:** Low.
 
-**Status (December 2026): done.** Every card now has `parent: Technology Catalog` and `nav_exclude: true`. The sidebar shows Technology Catalog with its two method pages; the Technology Catalog page lists all 151 cards, including the 26 mobile apps that were missing there before. The generator warns when a card lacks either field.
+**Status (December 2026): done, revised.** The first version took every card out of the sidebar and listed all 151 on the Technology Catalog page; readers could no longer browse from the sidebar. The sidebar now shows category groups (pages in `docs/catalog/groups/`), each with its cards: `parent` is the group, `grand_parent` is Technology Catalog. AI models have their own group so Compute stays short. Every card, including the mobile apps, appears exactly once, under its group. The generator checks that each card's group matches its category.
 
 ---
 
@@ -196,7 +196,7 @@ Card Builder and the issue templates are the entry points. Missing: a pull reque
 
 ## Definition of Done for Priority 1
 
-- [x] Sidebar, catalog index, autonomy map and main page all show the same card count (sidebar no longer lists cards; confirm on the live site after deploy)
+- [x] Sidebar, catalog index, autonomy map and main page all show the same card count (sidebar lists every card once, under its category group; confirm on the live site after deploy)
 - [x] Every card has `last_verified`
 - [x] No trajectory paragraph contradicts its computed direction
 - [x] Every card has a Critical criteria line
