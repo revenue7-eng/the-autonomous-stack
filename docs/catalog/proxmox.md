@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Proxmox VE"
 category: "compute/virtualization"
 status: "stable"

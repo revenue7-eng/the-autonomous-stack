@@ -17,6 +17,7 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["External Dependencies", "Visibility"]
 last_verified: "never"
+parent: Technology Catalog
 ---
 
 # Neo Store

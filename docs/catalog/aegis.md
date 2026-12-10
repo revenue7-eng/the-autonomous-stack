@@ -17,6 +17,7 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Recoverability", "Exit"]
 last_verified: "never"
+parent: Technology Catalog
 ---
 
 # Aegis Authenticator

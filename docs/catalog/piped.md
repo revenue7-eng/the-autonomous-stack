@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Piped"
 category: "applications/media"
 status: "stable"

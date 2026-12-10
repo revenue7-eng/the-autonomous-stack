@@ -18,6 +18,7 @@ depended_by: ["ollama"]
 critical_criteria: ["Exit", "Recoverability"]
 nav_order: 99
 last_verified: "never"
+nav_exclude: true
 ---
 
 # llama.cpp

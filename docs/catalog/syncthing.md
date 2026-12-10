@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Syncthing"
 category: "storage/sync"
 status: "stable"

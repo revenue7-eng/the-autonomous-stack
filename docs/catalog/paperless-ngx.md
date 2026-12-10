@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Paperless-ngx"
 category: "applications/documents"
 status: "stable"

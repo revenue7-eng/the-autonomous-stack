@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Uptime Kuma"
 category: "observability/monitoring"
 status: "stable"

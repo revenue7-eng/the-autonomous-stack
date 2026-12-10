@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Actual Budget"
 category: "applications/finance"
 status: "stable"

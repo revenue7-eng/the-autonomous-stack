@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Google Drive"
 category: "storage/sync"
 status: "stable"

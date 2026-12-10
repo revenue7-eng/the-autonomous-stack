@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 autonomy_level: A3
 category: storage/backup
 license: Apache-2.0

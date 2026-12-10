@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Debian"
 category: "compute/os"
 status: "stable"

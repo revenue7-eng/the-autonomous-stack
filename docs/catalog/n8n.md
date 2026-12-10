@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "n8n"
 trajectory: "stable"
 parent: "Technology Catalog"

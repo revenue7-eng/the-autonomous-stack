@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "File Browser"
 category: "applications/files"
 status: "stable"

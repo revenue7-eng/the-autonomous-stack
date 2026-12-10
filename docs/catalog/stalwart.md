@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Stalwart"
 trajectory: "stable"
 parent: "Technology Catalog"

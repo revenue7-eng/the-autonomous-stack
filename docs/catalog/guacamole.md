@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Apache Guacamole"
 category: "applications/remote-access"
 status: "stable"

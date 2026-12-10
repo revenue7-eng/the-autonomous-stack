@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Forgejo"
 category: "applications/version-control"
 status: "stable"

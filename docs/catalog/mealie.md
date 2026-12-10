@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Mealie"
 category: "applications/household"
 status: "stable"

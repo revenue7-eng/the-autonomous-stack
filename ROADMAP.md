@@ -63,6 +63,8 @@ Features that make TAS bigger are only valuable if the core is trustworthy.
 
 **Effort:** Low.
 
+**Status (December 2026): done.** Every card now has `parent: Technology Catalog` and `nav_exclude: true`. The sidebar shows Technology Catalog with its two method pages; the Technology Catalog page lists all 151 cards, including the 26 mobile apps that were missing there before. The generator warns when a card lacks either field.
+
 ---
 
 ### 1.2 Stale facts in cards
@@ -194,7 +196,7 @@ Card Builder and the issue templates are the entry points. Missing: a pull reque
 
 ## Definition of Done for Priority 1
 
-- [ ] Sidebar, catalog index, autonomy map and main page all show the same card count
+- [x] Sidebar, catalog index, autonomy map and main page all show the same card count (sidebar no longer lists cards; confirm on the live site after deploy)
 - [x] Every card has `last_verified`
 - [x] No trajectory paragraph contradicts its computed direction
 - [x] Every card has a Critical criteria line

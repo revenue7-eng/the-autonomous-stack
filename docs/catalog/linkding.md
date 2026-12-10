@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Linkding"
 category: "applications/bookmarks"
 status: "stable"

@@ -685,6 +685,23 @@ def report_critical_criteria(cards):
         print(f'  WARNING: {line}')
 
 
+# Check: sidebar fields. Cards are listed on the Technology Catalog page (via
+# parent) and kept out of the sidebar (via nav_exclude), so every card counts
+# the same everywhere.
+
+def report_nav_fields(cards):
+    problems = []
+    for c in cards:
+        fm_text = c['body'].split('---', 2)[1] if c['body'].startswith('---') else ''
+        if not re.search(r'^parent:\s*"?Technology Catalog"?\s*$', fm_text, re.M):
+            problems.append(f"{c['slug']}.md: missing parent: Technology Catalog")
+        if not re.search(r'^nav_exclude:\s*true\s*$', fm_text, re.M):
+            problems.append(f"{c['slug']}.md: nav_exclude is not true")
+    print(f'  sidebar fields check: {len(problems)} problems')
+    for line in problems:
+        print(f'  WARNING: {line}')
+
+
 def main():
     print('Loading cards from frontmatter...')
     cards = load_cards()
@@ -701,6 +718,7 @@ def main():
     report_last_verified(cards)
     report_d_scores(cards)
     report_critical_criteria(cards)
+    report_nav_fields(cards)
 
     print(f'\nDone. All outputs generated from {len(cards)} cards.')
 

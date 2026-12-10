@@ -17,6 +17,7 @@ optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
+parent: Technology Catalog
 ---
 
 # Standard Notes

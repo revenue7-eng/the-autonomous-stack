@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Node-RED"
 trajectory: "stable"
 parent: "Technology Catalog"

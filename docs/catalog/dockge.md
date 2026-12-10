@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Dockge"
 category: "compute/container"
 status: "stable"

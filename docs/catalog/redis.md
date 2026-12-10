@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 trajectory: "mixed"
 parent: "Technology Catalog"
 nav_order: 99

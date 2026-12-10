@@ -1,5 +1,5 @@
 ---
-nav_exclude: false
+nav_exclude: true
 title: "Immich"
 category: "applications/photos"
 status: "stable"
