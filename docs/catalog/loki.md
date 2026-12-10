@@ -97,7 +97,7 @@ volumes:
 
 **Direction: stable**
 
-No signal changed in the last 3 years. Grafana Labs moved Loki from Apache-2.0 to AGPL-3.0 in April 2021, together with Grafana and Tempo. That is outside the window of [Assessment Criteria v1.2](assessment-criteria.md#trajectory-direction), so it does not count. AGPL-3.0 is OSI-approved, and T2 is unchanged. The self-hosted version remains fully functional; enterprise features (multi-tenancy at scale, SSO) are in Grafana Enterprise Logs and Grafana Cloud. Watch for further migration of features to the enterprise tier, consistent with the broader Grafana Labs pattern.
+No signal changed in the last 3 years. The 2021 move to AGPL-3.0, together with Grafana and Tempo, is outside the [3-year window](assessment-criteria.md#trajectory-direction). Watch for further migration of features to the enterprise tier (Grafana Enterprise Logs, Grafana Cloud), consistent with the broader Grafana Labs pattern.
 
 **Signal assessment:**
 
