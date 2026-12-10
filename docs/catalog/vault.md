@@ -23,7 +23,7 @@ last_verified: "never"
 # Vault
 
 > **TAS Score: S3/3 · D4/5** · A3 / T1
-> D4 (not D5): IBM completed its acquisition of HashiCorp in February 2025, a governance change inside the 3-year window (D5 Trajectory). The license change from MPL-2.0 to BSL 1.1 (August 2023) is now outside the window; its result is reflected in T1. Community fork OpenBao (MPL-2.0) is the open alternative.
+> D4 (not D5): IBM completed its acquisition of HashiCorp in February 2025, a governance change inside the 3-year window (D5 Trajectory). The license change from MPL-2.0 to BSL 1.1 (August 2023) is now outside the window; its result is reflected in T1. Community fork [OpenBao](openbao.md) (MPL-2.0) is the open alternative.
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -56,7 +56,7 @@ Security layer: centralised secrets management and encryption as a service. Prot
 | Pause | Yes | Vault service can be stopped; secrets remain encrypted. |
 | Exit | Yes | Storage backend can be copied; no lock‑in. |
 | Recoverability | Yes | Full recovery from storage backend backup. |
-| Visibility | Yes | Open source, auditable. |
+| Visibility | Partial | Source is public under BSL 1.1, which is not OSI-approved. |
 | External Dependencies | Yes | No required cloud services; can run entirely offline. |
 
 ---
@@ -67,9 +67,11 @@ Development server (for testing):
 
 ```bash
 vault server -dev
-For production, configure file storage backend (example config.hcl):
+```
 
-hcl
+For production, configure a file storage backend (example `config.hcl`):
+
+```hcl
 storage "file" {
   path = "/opt/vault/data"
 }
@@ -80,26 +82,29 @@ listener "tcp" {
 }
 
 api_addr = "http://127.0.0.1:8200"
-Start with: vault server -config=config.hcl
 ```
+
+Start with `vault server -config=config.hcl`.
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) – can be extended with Vault for secrets management.
+- [Minimal Autonomous Server](../recipes/minimal-server.md): can be extended with Vault for secrets management.
 
 ## Alternatives
 
-- SOPS – simpler, file‑based, no API.
+- [OpenBao](openbao.md): MPL-2.0 fork of Vault 1.14 under the Linux Foundation; Vault-compatible API.
 
-- Sealed Secrets – Kubernetes‑specific.
+- SOPS: simpler, file‑based, no API.
 
-- Hashicorp Consul – includes key‑value store but not dedicated secrets.
+- Sealed Secrets: Kubernetes‑specific.
+
+- Hashicorp Consul: includes key‑value store but not dedicated secrets.
 
 ## Trajectory
 
 **Direction: closing**
 
-In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1, not an OSI-approved open-source licence. IBM announced the acquisition of HashiCorp in April 2024 and completed it in February 2025. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
+In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1, not an OSI-approved open-source licence. IBM announced the acquisition of HashiCorp in April 2024 and completed it in February 2025. The community responded with [OpenBao](openbao.md) (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
 
 **Signal assessment:**
 

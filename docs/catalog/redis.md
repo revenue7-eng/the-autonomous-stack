@@ -55,7 +55,7 @@ Storage layer. In-memory cache and message broker. Used by many applications for
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Clean stop; optional persistence |
-| Exit                  | ✅     | RDB/AOF export; Valkey is wire-compatible |
+| Exit                  | ✅     | RDB/AOF export; data can be copied key by key with any Redis client. RDB files from Redis 7.4 and later do not load into Valkey |
 | Recoverability        | ✅     | RDB snapshot backup |
 | Visibility            | ✅     | Full source; AGPL-3.0 option since Redis 8 |
 | External Dependencies | ✅     | Runs fully self-contained |
@@ -64,7 +64,7 @@ Storage layer. In-memory cache and message broker. Used by many applications for
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| Valkey | A3 / T2 | Linux Foundation fork; BSD-3-Clause; wire-compatible drop-in |
+| [Valkey](valkey.md) | A3 / T2 | Linux Foundation fork; BSD-3-Clause; same wire protocol, shares RDB/AOF formats up to Redis 7.2 |
 | KeyDB | A3 / T2 | BSD-3-Clause fork; multithreaded |
 
 ---

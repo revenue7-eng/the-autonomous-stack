@@ -88,7 +88,8 @@ volumes:
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
 | [Prometheus](prometheus.md) | A3 / T2 | Metrics not logs: complementary, not alternative |
-| Elasticsearch | A3 / T1 | Full-text search, heavier, SSPL license (not OSI) |
+| [Elasticsearch](elasticsearch.md) | A3 / T2 | Full-text search, heavier; AGPL-3.0 source option since 2024, binaries under the Elastic License |
+| [OpenSearch](opensearch.md) | A3 / T2 | Apache-2.0 fork of Elasticsearch 7.10; Linux Foundation since 2024 |
 
 ---
 
