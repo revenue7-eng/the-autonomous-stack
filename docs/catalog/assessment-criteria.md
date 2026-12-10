@@ -287,9 +287,14 @@ The indicator is a true statement about a project, but not a diagnostic of direc
 
 ---
 
-## Counterarguments (Required)
+## Counterarguments
 
-Every card in the catalog MUST include a **Counterarguments** section listing known challenges to the assigned rating. This is not optional.
+A **Counterarguments** section lists known challenges to the assigned rating. It is required in two cases:
+
+- a card that has been fully verified against its sources (it shows a verification date);
+- an independent assessment submitted through the [assessment template](../assessment-template.md).
+
+Other cards may include it. When a reader disputes a rating, the answer goes into this section of the card.
 
 Format:
 
@@ -299,7 +304,7 @@ Format:
 | A3 | Requires phone number → identity dependency | Does not affect S1/S2/S3. Captured in D3. |
 ```
 
-If there are no counterarguments, the evaluator hasn't looked hard enough.
+If a required section has no counterarguments, the evaluator hasn't looked hard enough.
 
 ---
 
@@ -320,6 +325,7 @@ A TAS rating passes the reproducibility test if:
 - **D5 counts movement only.** v1.2 also counted a standing state in D5, governance concentrated in one company or one maintainer, and the catalog applied it both ways: 34 cards counted it although their direction had no closing signal, about 48 cards with the same situation did not. The clause is removed; a D5 concern now requires a closing signal inside the window, so D5 and direction can no longer disagree. A replacement indicator ("can be relicensed by one party") was tested on 15 projects first and rejected, see [Relation to D5](#relation-to-d5).
 - **D5 recount.** 26 cards move from D4 to D5 (Bitwarden, Briar, CrowdSec, DeepSeek-R1, DeepSeek-R1-Distill-Qwen, Docmost, Gemma 4, Gitea, GrapheneOS, Jenkins, Joplin, Matrix, MiroThinker, Mistral, Mistral Medium, OpenBoard, OpenVPN, Phi, PhotoPrism, Plausible, Portainer, Qwen3, Qwen3.8-Max, Stalwart, Umami, Zabbix); MySQL D3 → D5; Logseq, Tailscale and DeepSeek-R1-Distill-Llama D3 → D4; Notion D1 → D2. Two cards had a closing signal without a D5 concern and move down: Llama D4 → D3 (EU exclusion in the 3.2 terms, September 2024), Standard Notes D5 → D4 (acquired by Proton, 2024). Gmail, Slack, Zapier, Google Drive and n8n keep their number with corrected reasons.
 - **Diagnostic labels audited.** Score explanations name failing questions as D1–D5 and structural ones as S1–S3. A check of the D number against the named concerns found 9 mismatches, resolved card by card against the indicators: Grafana D4 → D3 (plugin auto-update is a D2 concern), Ubuntu Server D3 → D2, Vault D3 → D4; Brave, Confluence, Telegram, Claude API and Google Analytics keep their number with corrected reasons.
+- **Counterarguments scoped.** The section is required for fully verified cards and independent assessments, not for every card.
 
 **v1.2** (2026-12)
 
