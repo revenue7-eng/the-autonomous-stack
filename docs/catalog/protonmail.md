@@ -18,13 +18,13 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
-last_verified: "never"
+last_verified: "2026-12-10"
 ---
 
 # Proton Mail
 
-> **TAS Score: S0/3 — D2/5 · A0 / T1**
-> _(S0: cannot pause, exit cleanly, or recover independently — all mail on Proton servers. D2: proprietary server, Bridge requires paid plan, trajectory closing for free tier.)_
+> **TAS Score: S0/3 — D3/5 · A0 / T1**
+> _(S0: cannot pause, exit cleanly, or recover independently — all mail on Proton servers. D3 not D5: Proton Mail, Calendar, Drive and Bridge share usage statistics by default (D1 Personalisation); IMAP/SMTP access through Bridge needs a paid plan, so free accounts are tied to Proton's own clients (D3 Hidden cost: lock-in via protocol). The closed server is reflected in T1.)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
@@ -90,3 +90,4 @@ Background: Bridge (IMAP/SMTP) is a paid feature, the server is proprietary, and
 - **Website:** https://proton.me/mail
 - **Documentation:** https://proton.me/support/mail
 - **Community:** https://www.reddit.com/r/ProtonMail
+- **Usage statistics:** https://proton.me/support/share-usage-statistics

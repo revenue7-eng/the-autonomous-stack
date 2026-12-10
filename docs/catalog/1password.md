@@ -18,13 +18,13 @@ depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-last_verified: "never"
+last_verified: "2026-12-10"
 ---
 
 # 1Password
 
-> **TAS Score: S0/3 — D1/5 · A0 / T0**
-> _(S0: cannot pause, exit cleanly, or recover independently — all data on 1Password servers. D1: fully proprietary, no self-hosting, trajectory closing, hidden cost of vendor lock-in.)_
+> **TAS Score: S0/3 — D4/5 · A0 / T0**
+> _(S0: cannot pause, exit cleanly, or recover independently — all data on 1Password servers. D4 not D5: usage data sharing is on by default in Teams and Business accounts, collected since November 2024 (D1 Personalisation). The vault exports losslessly to the documented 1PUX format, so there is no format lock-in; the proprietary service is reflected in S0 and T0.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Why it's in the catalog
@@ -52,7 +52,7 @@ Cannot be self-hosted. Operates entirely on 1Password's infrastructure. Clients 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ❌     | Stopping subscription locks vault access |
-| Exit                  | ⚠️     | Export exists but 1PUX format requires conversion; attachments not exported |
+| Exit                  | ⚠️     | 1PUX export is complete, including attachments (passkeys excepted), in a documented JSON format; CSV export covers logins and passwords only. Few other managers import 1PUX directly |
 | Recoverability        | ❌     | Recovery depends entirely on 1Password's infrastructure |
 | Visibility            | ❌     | Fully proprietary; no code to inspect |
 | External Dependencies | ❌     | 100% dependent on 1Password servers |
@@ -91,3 +91,5 @@ Background: 1Password has no local-only mode or perpetual license; the vault req
 - **Website:** https://1password.com
 - **Documentation:** https://support.1password.com
 - **Community:** https://1password.community
+- **Usage data (Teams and Business):** https://support.1password.com/telemetry-teams/
+- **1PUX format:** https://support.1password.com/1pux-format/

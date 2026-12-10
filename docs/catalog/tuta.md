@@ -13,18 +13,18 @@ documentation: "https://tuta.com/support"
 docker_image: "-"
 community: "https://github.com/tutao/tutanota/discussions"
 autonomy_level: "A0"
-transparency_level: "T2"
+transparency_level: "T1"
 depends_on: []
 optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
-last_verified: "never"
+last_verified: "2026-12-10"
 ---
 
 # Tuta (Tutanota)
 
-> **TAS Score: S0/3 — D3/5 · A0 / T1**
-> _(S0: cloud-only, no self-hosting. T1 not T2: client is GPL-3.0 open source but server is closed — partial transparency. D3: trajectory mixed, client open but server direction unclear.)_
+> **TAS Score: S0/3 — D4/5 · A0 / T1**
+> _(S0: cloud-only, no self-hosting. T1 not T2: client is GPL-3.0 open source but server is closed — partial transparency. D4 not D5: no IMAP, POP3 or SMTP on any plan, so mail is used only through Tuta's own clients and protocol (D3 Hidden cost: lock-in via protocol). Tuta's stated reason is end-to-end encryption; the indicator counts the effect. Tuta states it uses no analytics tools.)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
@@ -91,3 +91,4 @@ Background: Tuta's client is GPL-3.0, rare for a commercial email service, and t
 - **Documentation:** https://tuta.com/support
 - **Repository:** https://github.com/tutao/tutanota
 - **Community:** https://github.com/tutao/tutanota/discussions
+- **Why no IMAP:** https://tuta.com/blog/desktop-clients-tutanota

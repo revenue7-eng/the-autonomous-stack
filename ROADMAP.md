@@ -129,7 +129,7 @@ Telemetry needs the same pass. Cards describe it only when someone noticed it: L
 
 **Borderline, recorded for the next re-check:** OpenBoard (Governance "unmaintained" is marked neutral; if the abandonment falls inside the window it becomes a closing signal) and Logseq (the DB version's sync backend is not self-hostable; marked neutral because the file version keeps all features).
 
-**Still open:** 1Password, ProtonMail and Tuta name fewer concerns than their D number needs; they need a full check against sources before their D changes.
+**Closed (December 2026):** 1Password, Proton Mail and Tuta checked against sources. 1Password D1 → D4 (usage data on by default in business accounts; 1PUX export is complete), Proton Mail D2 → D3 (usage statistics on by default; IMAP/SMTP only on paid plans), Tuta D3 → D4 (no IMAP/POP3/SMTP on any plan; no analytics) and T2 → T1 in its frontmatter, matching its own score line. The generator now reports no D mismatches.
 
 ---
 
