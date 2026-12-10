@@ -22,7 +22,7 @@ last_verified: "never"
 # Firefox
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: some telemetry enabled by default — opt-out available (Q4)._
+> _D4 not D5: some telemetry enabled by default — opt-out available (D1 Personalisation)._
 
 ## Brief Description
 

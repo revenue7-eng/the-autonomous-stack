@@ -22,7 +22,7 @@ last_verified: "never"
 # Aurora Store
 
 > **TAS Score: S3/3 — D3/5** — A3 / T2
-> _D3 not D5: depends on Google Play infrastructure for app delivery (Q7 — transparency fragility). Anonymous accounts shared and may break (Q6)._
+> _D3 not D5: depends on Google Play infrastructure for app delivery (D4 Transparency fragility). Anonymous accounts shared and may break (D3 Hidden cost)._
 
 ## Brief Description
 

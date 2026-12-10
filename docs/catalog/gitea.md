@@ -24,7 +24,7 @@ last_verified: "never"
 # Gitea
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: Gitea Ltd. (for-profit company) controls development direction. The community forked to Forgejo over governance concerns (Q8). Commercial features (Gitea Actions cloud runners) are being developed for the hosted offering.
+> D4 not D5: Gitea Ltd. (for-profit company) controls development direction. The community forked to Forgejo over governance concerns (D5 Trajectory). Commercial features (Gitea Actions cloud runners) are being developed for the hosted offering.
 
 ## Brief Description
 

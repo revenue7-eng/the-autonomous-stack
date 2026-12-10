@@ -22,7 +22,7 @@ last_verified: "never"
 # Briar
 
 > **TAS Score: S1/3 — D4/5** — A0 / T2
-> _S2=No (no data export by design), S3=No (no backup/restore). D4 not D5: Android only (Q8)._
+> _S2=No (no data export by design), S3=No (no backup/restore). D4 not D5: Android only (D5 Trajectory)._
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: mobile app · single-user · Android._
 

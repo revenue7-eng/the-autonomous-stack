@@ -24,7 +24,7 @@ last_verified: "never"
 # Notion
 
 > **TAS Score: S0/3 -- D1/5** -- A0 / T0
-> S0 (not S3): no structural Pause, lossy Exit (databases don't survive export), no user-controlled Recoverability (Q1–Q3). D1 (not D5): closed proprietary system; value depends on continued Notion access (Q6–Q8).
+> S0 (not S3): no structural Pause, lossy Exit (databases don't survive export), no user-controlled Recoverability (S1–S3). D1 (not D5): closed proprietary system; value depends on continued Notion access (D3–D5).
 > **Critical criteria for this category:** Exit, Recoverability.
 
 

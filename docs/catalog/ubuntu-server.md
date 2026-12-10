@@ -24,7 +24,7 @@ last_verified: "never"
 # Ubuntu Server
 
 > **TAS Score: S3/3 — D3/5** — A3 / T2
-> D3 not D5: Ubuntu Pro nag messages on login and `apt upgrade` (Q5 urgency); Snap packages auto-update with no user control over timing, phone home to Canonical's Snap Store (Q4, Q6); `ubuntu-advantage-tools` installed by default collects system data (Q4). Ubuntu is free but increasingly pushes paid services.
+> D3 not D5: Ubuntu Pro nag messages on login and `apt upgrade` (D2 Urgency); Snap packages auto-update with no user control over timing, phone home to Canonical's Snap Store (D1 Personalisation, D3 Hidden cost); `ubuntu-advantage-tools` installed by default collects system data (D1 Personalisation). Ubuntu is free but increasingly pushes paid services.
 
 ## Brief Description
 

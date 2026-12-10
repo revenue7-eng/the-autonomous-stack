@@ -24,7 +24,7 @@ last_verified: "never"
 # Zabbix
 
 > **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: Zabbix LLC sells enterprise support and certified training — commercial focus exists but does not gate features.)_
+> _(D4 not D5: Zabbix LLC sells enterprise support and certified training — commercial focus exists but does not gate features (D5 Trajectory).)_
 
 ## Brief Description
 

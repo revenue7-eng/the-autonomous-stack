@@ -24,7 +24,7 @@ last_verified: "never"
 # Stalwart
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: dual licensing (AGPL-3.0 + proprietary SELv1) — enterprise features gated behind paid license (Q8).
+> D4 not D5: dual licensing (AGPL-3.0 + proprietary SELv1) — enterprise features gated behind paid license (D5 Trajectory).
 
 ## Brief Description
 

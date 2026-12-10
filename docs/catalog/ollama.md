@@ -24,7 +24,7 @@ last_verified: "never"
 # Ollama
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: model downloads require internet and come from Ollama's registry — no built-in way to verify model integrity or provenance beyond SHA checksums (Q6). Once downloaded, models run fully offline.
+> D4 not D5: model downloads require internet and come from Ollama's registry — no built-in way to verify model integrity or provenance beyond SHA checksums (D3 Hidden cost). Once downloaded, models run fully offline.
 
 ## Brief Description
 

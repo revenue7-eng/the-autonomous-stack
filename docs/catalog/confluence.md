@@ -24,7 +24,7 @@ last_verified: "never"
 # Confluence
 
 > **TAS Score: S1/3 — D1/5** — A0 / T0
-> S1 not S3: pause is partial — subscription continues (Q1); exit is lossy — proprietary format, macros and app content lost on export (Q2); recoverability depends on Atlassian infrastructure or valid license for Data Center (Q3). D1 not D5: data on Atlassian servers subject to US CLOUD Act (Q6); value depends on ecosystem lock-in — marketplace apps create exit barriers (Q7); server edition discontinued 2024, cloud-forcing strategy is closing trajectory (Q8).
+> S1 not S3: pause is partial — subscription continues (S1 Pause); exit is lossy — proprietary format, macros and app content lost on export (S2 Exit); recoverability depends on Atlassian infrastructure or valid license for Data Center (S3 Recovery). D1 not D5: data on Atlassian servers subject to US CLOUD Act (D3 Hidden cost); value depends on ecosystem lock-in — marketplace apps create exit barriers (D4 Transparency fragility); server edition discontinued 2024, cloud-forcing strategy is closing trajectory (D5 Trajectory).
 
 ## Brief Description
 

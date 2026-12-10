@@ -22,7 +22,7 @@ last_verified: "never"
 # NewPipe
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: depends on YouTube/PeerTube/SoundCloud APIs which can break without notice (Q7 — transparency fragility)._
+> _D4 not D5: depends on YouTube/PeerTube/SoundCloud APIs which can break without notice (D4 Transparency fragility)._
 
 ## Brief Description
 

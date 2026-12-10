@@ -23,7 +23,7 @@ last_verified: "never"
 # gpt-oss
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: OpenAI attaches a short "gpt-oss usage policy" alongside the Apache-2.0 license — a minor overlay on otherwise OSI-clean weights. The license governing the weights is Apache-2.0, so transparency stays T2.)_
+> _(D4 not D5: OpenAI attaches a short "gpt-oss usage policy" alongside the Apache-2.0 license — a minor overlay on otherwise OSI-clean weights. The license governing the weights is Apache-2.0, so transparency stays T2 (D4 Transparency fragility).)_
 
 **Note:** gpt-oss is OpenAI's open-weight family (Apache-2.0), a separate object from OpenAI's proprietary hosted models — see [ChatGPT](chatgpt.md) (A0/T0) for the same company's closed offering.
 

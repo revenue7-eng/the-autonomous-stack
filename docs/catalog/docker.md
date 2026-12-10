@@ -24,7 +24,7 @@ last_verified: "never"
 # Docker
 
 > **TAS Score: S3/3 — D3/5** — A3 / T2
-> D3 not D5: Docker Engine is A3/T2 but almost every `docker compose up` depends on Docker Hub (A0/T0) for pulling images — a centralized registry controlled by Docker Inc. that can enforce rate limits, restrict regions, or change terms at any time (Q5, Q6). Docker Desktop requires a paid subscription for organizations with 250+ employees (Q6). Engagement pressure through Docker Hub's login requirements and pull rate limits nudges users toward paid accounts (Q5).
+> D3 not D5: Docker Engine is A3/T2 but almost every `docker compose up` depends on Docker Hub (A0/T0) for pulling images — a centralized registry controlled by Docker Inc. that can enforce rate limits, restrict regions, or change terms at any time (D2 Urgency, D3 Hidden cost). Docker Desktop requires a paid subscription for organizations with 250+ employees (D3 Hidden cost). Engagement pressure through Docker Hub's login requirements and pull rate limits nudges users toward paid accounts (D2 Urgency).
 > **Critical criteria for this category:** Recoverability.
 
 **Why this matters:** Docker is the most depended-upon technology in the TAS catalog. 43 out of 73 technologies require it. A failure or policy change in Docker's ecosystem affects everything built on top of it. Understanding this dependency honestly is critical.

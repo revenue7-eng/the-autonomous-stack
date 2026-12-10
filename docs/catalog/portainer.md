@@ -24,7 +24,7 @@ last_verified: "never"
 # Portainer
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: Community Edition is free and open source, but Business Edition gates advanced features behind a paid license (Q8).
+> D4 not D5: Community Edition is free and open source, but Business Edition gates advanced features behind a paid license (D5 Trajectory).
 > **Critical criteria for this category:** Recoverability.
 
 

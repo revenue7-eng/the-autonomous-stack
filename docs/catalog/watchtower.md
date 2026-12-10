@@ -24,7 +24,7 @@ last_verified: "never"
 # Watchtower
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: by default pulls updated images from Docker Hub — inherits the Docker Hub dependency (Q6). Automatic updates without testing can break services (Q3 recoverability risk).
+> D4 not D5: by default pulls updated images from Docker Hub — inherits the Docker Hub dependency (D3 Hidden cost). Automatic updates without testing can break services (S3 Recovery, at risk).
 
 ## Brief Description
 

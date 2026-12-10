@@ -23,7 +23,7 @@ last_verified: "never"
 # LM Studio
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
-> _(D4 not D5: closed-source application — transparency fragility, value partly depends on proprietary code (Q7).)_
+> _(D4 not D5: closed-source application — transparency fragility, value partly depends on proprietary code (D4 Transparency fragility).)_
 
 ## Brief Description
 

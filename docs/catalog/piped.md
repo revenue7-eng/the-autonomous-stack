@@ -24,7 +24,7 @@ last_verified: "never"
 # Piped
 
 > **TAS Score: S2/3 — D5/5** — A2 / T2
-> S2 not S3: content depends on YouTube's servers — if YouTube blocks your instance or changes API, content becomes unavailable (Q2, Q3). Your subscriptions and watch history are local, but the content is not.
+> S2 not S3: content depends on YouTube's servers — if YouTube blocks your instance or changes API, content becomes unavailable (S2 Exit, S3 Recovery). Your subscriptions and watch history are local, but the content is not.
 
 ## Brief Description
 

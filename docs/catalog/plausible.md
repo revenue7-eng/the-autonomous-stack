@@ -24,7 +24,7 @@ last_verified: "never"
 # Plausible Analytics
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: Plausible Cloud is the primary commercial product — self-hosted is supported but not the main focus of the company's development effort.)_
+> _(D4 not D5: Plausible Cloud is the primary commercial product — self-hosted is supported but not the main focus of the company's development effort (D5 Trajectory).)_
 
 ## Brief Description
 

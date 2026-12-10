@@ -24,7 +24,7 @@ last_verified: "never"
 # Slack
 
 > **TAS Score: S0/3 — D1/5** — A0 / T0
-> S0 not S3: cannot pause without losing workspace access (Q1); exit loses message history, integrations, and channel structure (Q2); no self-recovery — depends on Salesforce/Slack infrastructure (Q3). D1 not D5: builds usage profiles and analytics on team behaviour (Q4); notification design creates urgency (Q5); free tier limits message history to 90 days — you pay with data loss (Q6); closed platform, no audit possible (Q7). D1 for trajectory only: acquired by Salesforce, enterprise features growing (Q8).
+> S0 not S3: cannot pause without losing workspace access (S1 Pause); exit loses message history, integrations, and channel structure (S2 Exit); no self-recovery — depends on Salesforce/Slack infrastructure (S3 Recovery). D1 not D5: builds usage profiles and analytics on team behaviour (D1 Personalisation); notification design creates urgency (D2 Urgency); free tier limits message history to 90 days — you pay with data loss (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility). D1 for trajectory only: acquired by Salesforce, enterprise features growing (D5 Trajectory).
 
 ## Brief Description
 

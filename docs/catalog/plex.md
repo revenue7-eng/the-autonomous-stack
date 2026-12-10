@@ -24,7 +24,7 @@ last_verified: "never"
 # Plex
 
 > **TAS Score: S1/3 -- D1/5** -- A1 / T0
-> S1 (not S3): Pause and Recoverability are partial — requires Plex auth servers to be reachable; Plex-specific metadata (playlists, watch history) is not fully recoverable (Q1, Q3). D1 (not D5): four concerns. D1 Personalisation: telemetry cannot be fully disabled and viewing activity is tracked. D3 Hidden cost: the free tier is subsidised by ad-supported content. D4 Transparency fragility: defaults favour the vendor (watch-history visibility defaulted to Friends, exposed by the Week in Review emails in November 2023). D5 Trajectory: remote streaming moved from free to paid (April 2025).
+> S1 (not S3): Pause and Recoverability are partial — requires Plex auth servers to be reachable; Plex-specific metadata (playlists, watch history) is not fully recoverable (S1 Pause, S3 Recovery). D1 (not D5): four concerns. D1 Personalisation: telemetry cannot be fully disabled and viewing activity is tracked. D3 Hidden cost: the free tier is subsidised by ad-supported content. D4 Transparency fragility: defaults favour the vendor (watch-history visibility defaulted to Friends, exposed by the Week in Review emails in November 2023). D5 Trajectory: remote streaming moved from free to paid (April 2025).
 > **Critical criteria for this category:** Exit.
 
 

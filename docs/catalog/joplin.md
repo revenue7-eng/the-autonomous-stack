@@ -24,7 +24,7 @@ last_verified: "never"
 # Joplin
 
 > **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: Joplin Cloud exists as a paid sync option — commercial focus growing alongside self-hosted.)_
+> _(D4 not D5: Joplin Cloud exists as a paid sync option — commercial focus growing alongside self-hosted (D5 Trajectory).)_
 
 ## Brief Description
 

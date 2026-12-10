@@ -24,7 +24,7 @@ last_verified: "never"
 # Proxmox VE
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: subscription nag popup on every login for users without a paid subscription (Q5 urgency). Functionally identical with or without subscription — the popup is the only difference.
+> D4 not D5: subscription nag popup on every login for users without a paid subscription (D2 Urgency). Functionally identical with or without subscription — the popup is the only difference.
 
 ## Brief Description
 

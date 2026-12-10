@@ -24,7 +24,7 @@ last_verified: "never"
 # PhotoPrism
 
 > **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: PhotoPrism+ is a paid closed tier with additional features — trajectory is mixed.)_
+> _(D4 not D5: PhotoPrism+ is a paid closed tier with additional features — trajectory is mixed (D5 Trajectory).)_
 
 ## Brief Description
 

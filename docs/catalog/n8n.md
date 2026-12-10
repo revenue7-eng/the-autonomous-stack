@@ -24,7 +24,7 @@ last_verified: "never"
 # n8n
 
 > **TAS Score: S3/3 — D4/5** — A3 / T1
-> D4 not D5: "Sustainable Use License" is source-available but not OSI-approved — commercial use restricted without paid license (Q7, Q8). Self-hosting for personal/internal use is free.
+> D4 not D5: "Sustainable Use License" is source-available but not OSI-approved — commercial use restricted without paid license (D4 Transparency fragility, D5 Trajectory). Self-hosting for personal/internal use is free.
 
 ## Brief Description
 

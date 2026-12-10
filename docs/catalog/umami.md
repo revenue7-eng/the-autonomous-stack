@@ -24,7 +24,7 @@ last_verified: "never"
 # Umami
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _(D4 not D5: Umami Cloud launched in 2023 — commercial focus is growing alongside the self-hosted version. Watch for feature divergence.)_
+> _(D4 not D5: Umami Cloud launched in 2023 — commercial focus is growing alongside the self-hosted version. Watch for feature divergence (D5 Trajectory).)_
 
 ## Brief Description
 

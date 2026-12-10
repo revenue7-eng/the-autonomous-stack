@@ -22,7 +22,7 @@ last_verified: "never"
 # CalyxOS
 
 > **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: microG provides partial Google compatibility — some telemetry possible (Q4)._
+> _D4 not D5: microG provides partial Google compatibility — some telemetry possible (D1 Personalisation)._
 
 ## Brief Description
 
