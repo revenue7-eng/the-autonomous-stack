@@ -40,6 +40,7 @@ CATEGORY_LABELS = {
     'network/vpn':              ('Network', 'VPN'),
     'network/dns':              ('Network', 'DNS'),
     'network/proxy':            ('Network', 'Proxy'),
+    'network/firewall':         ('Network', 'Firewall'),
     'network':                  ('Network', 'General'),
     'identity':                 ('Identity', ''),
     'identity/auth':            ('Identity', ''),
@@ -659,7 +660,7 @@ CRITICAL_BY_CATEGORY = {
  "storage/database": ER, "storage/sync": ER, "storage/cloud": ER, "storage/cache": ER,
  "storage/backup": ["Recoverability", "Exit"],
  # in the request path
- "network/proxy": ["Pause"], "network/dns": ["Pause", "External Dependencies"],
+ "network/proxy": ["Pause"], "network/firewall": ["Pause", "Recoverability"], "network/dns": ["Pause", "External Dependencies"],
  "identity/auth": ["Pause", "Recoverability"], "network/vpn": EX,
  "communication/notifications": ["External Dependencies", "Pause"],
  # clients of other people's services
