@@ -37,7 +37,7 @@ Network layer: edge router that sits in front of all your services, handles HTTP
 
 ## Technical Autonomy
 
-- ✅ Works without internet (routing and proxying are local; Let's Encrypt requires internet for certificate renewal)
+- ✅ Works without internet (routing and proxying are local; Let's Encrypt requires internet for certificate renewal). By default Traefik checks `update.traefik.io` for new versions; usage statistics are opt-in
 - ✅ Stores data locally (configuration, certificates, access logs)
 - ✅ Does not require external accounts
 - ✅ Allows data export (configuration is YAML/TOML files, portable)
@@ -52,6 +52,15 @@ Network layer: edge router that sits in front of all your services, handles HTTP
 | Recoverability        | Yes     | Configuration files can be version-controlled. Certificates can be backed up. |
 | Visibility            | Yes     | Open source (MIT), fully auditable. Dashboard shows real-time routing. |
 | External Dependencies | Partial | Core routing is fully local. Automatic HTTPS via Let's Encrypt requires internet. For air-gapped use, bring your own certificates. |
+
+## Telemetry and outbound connections
+
+| What | Default | Where it goes | Switch |
+|------|---------|---------------|--------|
+| New version check | on | `update.traefik.io` | `--global.checkNewVersion=false` |
+| Anonymous usage statistics (version, configuration hash, once a day) | off | Traefik Labs | `--global.sendAnonymousUsage` (opt-in) |
+
+Traefik logs at startup whether each option is on. The version check is not counted as D1 (no usage data is sent); the usage statistics are opt-in, so D5 stands.
 
 ## Configuration (Minimal)
 
@@ -75,6 +84,7 @@ services:
       - "--providers.docker=true"
       - "--entrypoints.web.address=:80"
       - "--entrypoints.websecure.address=:443"
+      - "--global.checkNewVersion=false"
     restart: unless-stopped
 ```
 
@@ -119,4 +129,5 @@ Traefik is MIT licenced and widely adopted. Traefik Labs also develops Traefik E
 * [Repository](https://github.com/traefik/traefik)
 * [Docker image](https://hub.docker.com/_/traefik)
 * [Community](https://community.traefik.io)
+* [Data collection](https://doc.traefik.io/traefik/master/contributing/data-collection/)
 -e

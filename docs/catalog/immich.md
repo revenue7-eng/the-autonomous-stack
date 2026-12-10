@@ -40,7 +40,7 @@ entirely on your own infrastructure, preserving ownership and privacy.
 
 ## Technical Autonomy
 
--   Works without internet (after initial setup)
+-   Works without internet (after initial setup). By default the server checks `version.immich.cloud` and the map loads tiles from `tiles.immich.cloud`, see [Outbound connections](#outbound-connections)
 -   Stores data locally (media files, thumbnails, database)
 -   Does not require external accounts
 -   Allows data export (media files are ordinary files; database can be
@@ -72,6 +72,17 @@ entirely on your own infrastructure, preserving ownership and privacy.
                                                  required; can run
                                                  completely offline.
   -----------------------------------------------------------------------
+
+## Outbound connections
+
+Checked against the Immich source (`server/src/dtos/config.dto.ts`, `machine-learning`), December 2026. Immich sends no usage statistics. With default settings:
+
+| What | Default | Where it goes | Switch |
+|------|---------|---------------|--------|
+| New version check | on | `version.immich.cloud` | Administration → Settings → Version Check |
+| Map style and tiles, loaded by the browser or app when the map is opened | on | `tiles.immich.cloud` | Administration → Settings → Map, disable or point to your own tile server |
+
+The machine-learning container explicitly disables ONNX Runtime telemetry (`ORT_DISABLE_TELEMETRY=1`). Before a fix in November 2026 it inherited the runtime's own telemetry setting; the fix was Immich's decision, so this card records it as resolved, not as a closing signal.
 
 ## Configuration (Minimal)
 
@@ -143,3 +154,4 @@ Immich is a relatively new project (2022) that has grown rapidly. It uses AGPL-3
 - [Docker image](https://hub.docker.com/r/immich-app/immich-server)
 
 - [Community](https://github.com/immich-app/immich/discussions)
+- [Default system configuration (`config.dto.ts`)](https://github.com/immich-app/immich/blob/main/server/src/dtos/config.dto.ts)

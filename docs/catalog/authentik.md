@@ -23,7 +23,8 @@ last_verified: "never"
 
 # Authentik
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 -- D4/5** -- A3 / T2
+> D4 (not D5): anonymous startup analytics are sent to Authentik Security by default and must be explicitly disabled (D1 Personalisation).
 > **Critical criteria for this category:** Pause, Exit.
 
 
@@ -37,7 +38,7 @@ Identity layer: central authentication and authorization for your self-hosted se
 
 ## Technical Autonomy
 
-* Works without internet (after initial setup)
+* Works without internet (after initial setup). By default it still contacts goauthentik.io and Gravatar, see [Telemetry and outbound connections](#telemetry-and-outbound-connections)
 * Stores data locally (PostgreSQL, Redis, files)
 * Does not require external accounts
 * Allows data export (database and config backups)
@@ -51,7 +52,20 @@ Identity layer: central authentication and authorization for your self-hosted se
 | Exit                  | Yes    | All user data can be exported; you can migrate to another IdP.    |
 | Recoverability        | Yes    | Database and configuration can be backed up and restored.         |
 | Visibility            | Yes    | Open source, full documentation.                                  |
-| External Dependencies | Yes    | None; runs entirely offline.                                      |
+| External Dependencies | Yes    | None required. Default outbound connections for analytics, update checks and avatars can all be switched off. |
+
+## Telemetry and outbound connections
+
+Checked against the authentik source (`lifecycle/gunicorn.conf.py`, `authentik/lib/default.yml`, tenant defaults), December 2026. With default settings:
+
+| What | Default | Where it goes | Switch |
+|------|---------|---------------|--------|
+| Startup analytics: one event per server start with the authentik version, the deployment type and a hashed installation ID | on | `goauthentik.io/api/event` | `AUTHENTIK_DISABLE_STARTUP_ANALYTICS=true` |
+| Update check | on | `version.goauthentik.io` | `AUTHENTIK_DISABLE_UPDATE_CHECK=true` |
+| User avatars: the default avatar setting is `gravatar,initials`, so browsers load avatars by email hash | on | `secure.gravatar.com` | Admin interface: System → Settings → Avatars, set to `initials` |
+| Error reporting to Sentry | off | `authentik.error-reporting.a7k.io` | `AUTHENTIK_ERROR_REPORTING__ENABLED` |
+
+The project documents all of these on its [air-gapped environments](https://docs.goauthentik.io/docs/installation/air-gapped) page. Without network access the calls fail and authentik keeps working.
 
 ## Configuration (Minimal)
 
@@ -85,6 +99,8 @@ services:
       AUTHENTIK_POSTGRESQL__USER: authentik
       AUTHENTIK_POSTGRESQL__PASSWORD: change-me
       AUTHENTIK_REDIS__HOST: redis
+      AUTHENTIK_DISABLE_STARTUP_ANALYTICS: "true"
+      AUTHENTIK_DISABLE_UPDATE_CHECK: "true"
     volumes:
       - ./authentik-media:/media
     depends_on:
@@ -134,3 +150,4 @@ Authentik uses a dual-license model: MIT for the core, and a separate enterprise
 * [Docker image](https://hub.docker.com/r/goauthentik/authentik)
 
 * [Community](https://github.com/goauthentik/authentik/discussions)
+* [Air-gapped environments: outbound connections](https://docs.goauthentik.io/docs/installation/air-gapped)

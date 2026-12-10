@@ -49,7 +49,16 @@ Network layer. Replaces Tailscale's cloud coordination server with a self-hosted
 | Exit                  | ✅     | SQLite database is portable; WireGuard configs exportable |
 | Recoverability        | ✅     | Standard SQLite backup; config is code |
 | Visibility            | ✅     | BSD-3-Clause, fully auditable |
-| External Dependencies | ✅     | No cloud dependency; fully self-contained |
+| External Dependencies | ⚠️     | Control plane is self-contained. The default DERP relay map comes from Tailscale Inc. (see below); run the embedded DERP server or your own map to remove it |
+
+## Outbound connections
+
+Checked against `docs/ref/config-example.yaml` in the Headscale repository, December 2026.
+
+- **DERP relays.** By default `derp.urls` points to `https://controlplane.tailscale.com/derpmap/default`, reloaded every 3 hours, and the embedded DERP server is off. Clients that cannot connect directly relay their (end-to-end encrypted) WireGuard traffic through Tailscale Inc.'s servers. To keep everything on your own infrastructure, set `derp.server.enabled: true` and `derp.urls: []`.
+- **Client logs.** `logtail.enabled` is `false` by default, so Headscale tells Tailscale clients not to send their logs to Tailscale Inc. This is stricter than the default with Tailscale's own control server.
+
+Headscale itself sends no usage statistics.
 
 ## Configuration (Minimal)
 
@@ -73,6 +82,12 @@ listen_addr: 0.0.0.0:8080
 private_key_path: /var/lib/headscale/private.key
 db_type: sqlite3
 db_path: /var/lib/headscale/db.sqlite
+derp:
+  server:
+    enabled: true          # embedded relay; needs https server_url
+    region_id: 999
+    stun_listen_addr: 0.0.0.0:3478
+  urls: []                 # do not use Tailscale Inc. relays
 ```
 
 ## Alternatives
@@ -110,3 +125,4 @@ Headscale is a community project created specifically to provide a self-hosted a
 - **Repository:** https://github.com/juanfont/headscale
 - **Docker image:** headscale/headscale
 - **Community:** https://github.com/juanfont/headscale/discussions
+- **Example configuration:** https://github.com/juanfont/headscale/blob/main/docs/ref/config-example.yaml

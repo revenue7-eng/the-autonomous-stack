@@ -35,7 +35,7 @@ Integration/automation layer: flow-based programming for event-driven applicatio
 
 ## Technical Autonomy
 
-- [x] Works without internet — flows execute locally; external integrations require internet
+- [x] Works without internet — flows execute locally; external integrations require internet. Since 4.1 the editor asks once whether to enable update notifications, which send anonymous usage data
 - [x] Stores data locally — flows stored as JSON files on disk
 - [x] Does not require external accounts
 - [x] Allows data export — flows are JSON files, fully portable between any Node-RED instance
@@ -52,6 +52,10 @@ Integration/automation layer: flow-based programming for event-driven applicatio
 | External Dependencies | ✅     | Requires Node.js only. No external services. Runs on anything from Raspberry Pi to cloud. |
 
 **Rating key:** ✅ fully meets · ⚠️ partially meets or requires configuration · ❌ does not meet
+
+## Telemetry
+
+Since version 4.1 (July 2025) Node-RED can send anonymous usage information to the Node-RED team once a day, in exchange for update notifications in the editor. It is opt-in: the first time the editor opens, the user is asked; until then telemetry stays off. The setting can be changed in the editor settings dialog or in `settings.js` (`telemetry.enabled`). Aggregated results are published on a public dashboard. Because consent is asked first, this is not counted as D1.
 
 ## Configuration (Minimal)
 
@@ -110,3 +114,4 @@ Originally IBM project, now under OpenJS Foundation. Apache-2.0 license since in
 - **Repository:** https://github.com/node-red/node-red
 - **Docker image:** nodered/node-red
 - **Community:** https://discourse.nodered.org
+- **Usage telemetry:** https://nodered.org/docs/telemetry
