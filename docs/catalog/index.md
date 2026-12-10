@@ -231,7 +231,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | [Stalwart](stalwart.md) | **A3** | **T2** | All-in-one mail and collaboration server written in Rust. |
 | [Gmail](gmail.md) | **A0** | **T0** | Google's cloud email service. |
 | [Proton Mail](protonmail.md) | **A0** | **T1** | Encrypted email service with zero-knowledge architecture. |
-| [Tuta (Tutanota)](tuta.md) | **A0** | **T2** | End-to-end encrypted email and calendar. |
+| [Tuta (Tutanota)](tuta.md) | **A0** | **T1** | End-to-end encrypted email and calendar. |
 
 ### General
 
