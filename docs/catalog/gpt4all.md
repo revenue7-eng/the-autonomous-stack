@@ -23,23 +23,23 @@ nav_exclude: true
 
 # GPT4All
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Desktop application for running local LLMs by Nomic AI. Chat interface with local document Q&A (LocalDocs). Optimized for consumer hardware — runs on CPU without GPU. Available on macOS, Windows, Linux.
+Desktop application for running local LLMs by Nomic AI. Chat interface with local document Q&A (LocalDocs). Optimized for consumer hardware: runs on CPU without GPU. Available on macOS, Windows, Linux.
 
 ## Architectural Role
 
-Applications layer: desktop client for local inference with RAG. Differentiator is LocalDocs — local document question-answering without cloud. Replaces ChatGPT for personal use.
+Applications layer: desktop client for local inference with RAG. Differentiator is LocalDocs: local document question-answering without cloud. Replaces ChatGPT for personal use.
 
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts
-- [x] Allows data export — standard GGUF models
+- [x] Allows data export: standard GGUF models
 - [x] MIT licensed, fully auditable
 
 ## Philosophical Assessment (whose.world criteria)

@@ -23,19 +23,19 @@ nav_exclude: true
 
 # Gemma
 
-> **TAS Score: S3/3 — D4/5** — A3 / T1
-> _(T1 not T2: Gemma 2 and 3 ship under the custom "Gemma Terms of Use" — a source-available license with a prohibited-use policy that Google may revise and enforce remotely. Not OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; license transparency is capped at T1.)_
-> _(D4 not D5: the Gemma Terms are revisable by Google and include a remote-restriction clause — a standing diagnostic concern (D4 Transparency fragility).)_
+> **TAS Score: S3/3 · D4/5** · A3 / T1
+> _(T1 not T2: Gemma 2 and 3 ship under the custom "Gemma Terms of Use": a source-available license with a prohibited-use policy that Google may revise and enforce remotely. Not OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; license transparency is capped at T1.)_
+> _(D4 not D5: the Gemma Terms are revisable by Google and include a remote-restriction clause: a standing diagnostic concern (D4 Transparency fragility).)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Gemma 2 / 3 (Gemma Terms)](gemma.md) · [Gemma 4 (Apache 2.0)](gemma-4.md)
-_This card scores **Gemma 2 and 3**, under the custom Gemma Terms of Use. Gemma 4 moved to Apache-2.0 — a separate object, see the family link._
+_This card scores **Gemma 2 and 3**, under the custom Gemma Terms of Use. Gemma 4 moved to Apache-2.0: a separate object, see the family link._
 
 ## Brief Description
 
-Google DeepMind's open-weight model family, built on the same research as Gemini. Gemma 2 (June 2024) and Gemma 3 (March 2025) span roughly 2B to 27B parameters, run on consumer hardware, and are widely supported (Ollama, vLLM, llama.cpp). The weights are downloadable and self-hostable — but the license is the custom **Gemma Terms of Use**, a source-available license with a prohibited-use policy that Google can update and enforce remotely. That is not OSI-approved, which is why these versions land at T1 despite running fully offline.
+Google DeepMind's open-weight model family, built on the same research as Gemini. Gemma 2 (June 2024) and Gemma 3 (March 2025) span roughly 2B to 27B parameters, run on consumer hardware, and are widely supported (Ollama, vLLM, llama.cpp). The weights are downloadable and self-hostable, but the license is the custom **Gemma Terms of Use**, a source-available license with a prohibited-use policy that Google can update and enforce remotely. That is not OSI-approved, which is why these versions land at T1 despite running fully offline.
 
-Gemma 4 (April 2026) changed this — see the family card. Gemma 3 and everything earlier remain under the original terms.
+Gemma 4 (April 2026) changed this: see the family card. Gemma 3 and everything earlier remain under the original terms.
 
 ## Architectural Role
 
@@ -46,7 +46,7 @@ Compute/inference layer: general-purpose open-weight LLM run on your own hardwar
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts (self-hosted)
-- [x] Allows data export — weights downloadable (Gemma Terms of Use; prohibited-use policy applies)
+- [x] Allows data export: weights downloadable (Gemma Terms of Use; prohibited-use policy applies)
 - [ ] Subject to Google's revisable usage policy
 
 ## Philosophical Assessment (whose.world criteria)
@@ -71,7 +71,7 @@ ollama run gemma3      # multimodal, Gemma Terms of Use
 
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
-| [Gemma 4](gemma-4.md) | A3 / T2 | Same family — Apache-2.0, OSI-clean. |
+| [Gemma 4](gemma-4.md) | A3 / T2 | Same family. Apache-2.0, OSI-clean. |
 | [Qwen3](qwen3.md) | A3 / T2 | Apache open weights, no custom terms. |
 | [DeepSeek-R1-Distill-Llama](deepseek-r1-distill-llama.md) | A3 / T1 | Same "open weights, non-OSI license" shape. |
 
@@ -89,7 +89,7 @@ Background: Gemma launched in 2024 under the custom Gemma Terms of Use and staye
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ➖ | Gemma Terms of Use — custom, non-OSI, revisable. (Gemma 4 fixed this.) |
+| License | ➖ | Gemma Terms of Use: custom, non-OSI, revisable. (Gemma 4 fixed this.) |
 | Feature gating | ➖ | All sizes released as weights; no capability withheld. |
 | Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp. |
 | Governance | ➖ | Google may update the usage policy and restrict use remotely. |

@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Organic Maps
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Fast, lightweight offline maps. Fork of Maps.me without ads, tracking, or data c
 
 ## Architectural Role
 
-Client-side application layer — navigation and mapping. OpenStreetMap data. Fully offline.
+Client-side application layer: navigation and mapping. OpenStreetMap data. Fully offline.
 
 ## Technical Autonomy
 
@@ -90,5 +90,5 @@ Background: Organic Maps is an Apache-2.0 fork of Maps.me with no ads and no tra
 - **Website:** https://organicmaps.app
 - **Documentation:** https://organicmaps.app/faq
 - **Repository:** https://github.com/organicmaps/organicmaps
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/organicmaps/organicmaps/discussions

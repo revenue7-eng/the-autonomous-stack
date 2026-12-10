@@ -23,16 +23,16 @@ last_verified: "never"
 
 # Umami
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Simple, fast, privacy-focused web analytics. Single database (PostgreSQL or MySQL), minimal setup. No cookies, GDPR compliant. MIT licensed — the most permissive of the self-hosted analytics options.
+Simple, fast, privacy-focused web analytics. Single database (PostgreSQL or MySQL), minimal setup. No cookies, GDPR compliant. MIT licensed: the most permissive of the self-hosted analytics options.
 
 ## Architectural Role
 
-Applications layer. Lightest self-hosted analytics option — single container + single database. Good fit for small to medium sites where Plausible's ClickHouse requirement is overkill.
+Applications layer. Lightest self-hosted analytics option: single container + single database. Good fit for small to medium sites where Plausible's ClickHouse requirement is overkill.
 
 ## Technical Autonomy
 
@@ -100,7 +100,7 @@ Background: Umami launched Umami Cloud in 2023, and the company raised funding i
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | MIT since launch; no changes |
-| Feature gating | ➖ | No gating yet; Cloud launched 2023 — trend to watch |
+| Feature gating | ➖ | No gating yet; Cloud launched 2023: trend to watch |
 | Self-hosting | ➖ | Still well-supported; Cloud launch adds some uncertainty |
 | Governance | ➖ | VC-backed (raised funding in 2022); commercial pressure increasing |
 

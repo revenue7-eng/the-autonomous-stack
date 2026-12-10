@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Grocy
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -70,7 +70,7 @@ services:
 
 ## Related Recipes
 
-- [Family Cloud](../recipes/family-cloud.md) — add Grocy for household management
+- [Family Cloud](../recipes/family-cloud.md): add Grocy for household management
 
 ## Alternatives
 

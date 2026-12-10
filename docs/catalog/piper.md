@@ -23,7 +23,7 @@ nav_exclude: true
 
 # Piper
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -37,9 +37,9 @@ Compute/inference layer: local text-to-speech. Replaces Google TTS, Amazon Polly
 ## Technical Autonomy
 
 - [x] Works completely offline
-- [x] Stores data locally — voice models are local files
+- [x] Stores data locally: voice models are local files
 - [x] Does not require external accounts
-- [x] Allows data export — standard audio output
+- [x] Allows data export: standard audio output
 - [x] Runs on minimal hardware (Raspberry Pi)
 
 ## Philosophical Assessment (whose.world criteria)

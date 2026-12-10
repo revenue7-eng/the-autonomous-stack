@@ -23,7 +23,7 @@ nav_exclude: true
 
 # vLLM
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -39,7 +39,7 @@ Compute/inference layer: production serving engine for LLMs. Sits between llama.
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts
-- [x] Allows data export — standard HuggingFace model format
+- [x] Allows data export: standard HuggingFace model format
 - [x] Full source on GitHub
 
 ## Philosophical Assessment (whose.world criteria)

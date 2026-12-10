@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Homepage
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -33,7 +33,7 @@ Highly customizable, self-hosted application dashboard with Docker auto-discover
 
 ## Architectural Role
 
-Presentation layer: a read-only dashboard that aggregates status and information from your other services. Does not store data itself — purely a visualization and navigation tool. Sits behind your reverse proxy as the entry point to your homelab.
+Presentation layer: a read-only dashboard that aggregates status and information from your other services. Does not store data itself: purely a visualization and navigation tool. Sits behind your reverse proxy as the entry point to your homelab.
 
 ## Technical Autonomy
 
@@ -49,7 +49,7 @@ Presentation layer: a read-only dashboard that aggregates status and information
 | --------------------- | ------- | -------- |
 | Pause                 | Yes     | Dashboard can be stopped. All underlying services continue running independently. |
 | Exit                  | Yes     | Configuration is YAML files. Can migrate to Dashy, Homer, or any alternative. Services are unaffected. |
-| Recoverability        | Yes     | Stateless — just config files. Backup is a single directory copy. |
+| Recoverability        | Yes     | Stateless, just config files. Backup is a single directory copy. |
 | Visibility            | Yes     | Open source (GPL-3.0), fully auditable. |
 | External Dependencies | None    | Core dashboard is fully local. Optional weather/search widgets use external APIs. |
 
@@ -92,11 +92,11 @@ Example `services.yaml`:
 
 ## Alternatives
 
-* Dashy — more feature-rich, heavier, MIT licensed
-* Homer — simpler, static YAML-based, Apache-2.0
-* Flame — easiest setup, GUI-based editing
-* Heimdall — PHP-based, visual app organizer
-* Homarr — modern UI, drag-and-drop editing
+* Dashy: more feature-rich, heavier, MIT licensed
+* Homer: simpler, static YAML-based, Apache-2.0
+* Flame: easiest setup, GUI-based editing
+* Heimdall: PHP-based, visual app organizer
+* Homarr: modern UI, drag-and-drop editing
 
 ---
 

@@ -23,31 +23,31 @@ last_verified: "never"
 
 # Matrix / Element
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Matrix is an open standard for decentralized, end-to-end encrypted communication. Synapse is the reference homeserver (Python). Element is the primary client (web, iOS, Android). Supports federation — your server talks to any other Matrix server. E2EE enabled by default in private chats.
+Matrix is an open standard for decentralized, end-to-end encrypted communication. Synapse is the reference homeserver (Python). Element is the primary client (web, iOS, Android). Supports federation: your server talks to any other Matrix server. E2EE enabled by default in private chats.
 
 ## Architectural Role
 
-Communication layer: messaging, voice/video calls, file sharing, bridges to other platforms (Slack, Telegram, WhatsApp, Signal). Federated — no single point of control.
+Communication layer: messaging, voice/video calls, file sharing, bridges to other platforms (Slack, Telegram, WhatsApp, Signal). Federated: no single point of control.
 
 ## Technical Autonomy
 
-- [x] Works without internet — functions on local network; federation requires internet
-- [x] Stores data locally — all messages and media on your server
-- [x] Does not require external accounts — register on your own server
-- [x] Allows data export — messages stored in PostgreSQL; standard database export; IMAP-like portability via federation
-- [x] Provides offline updates — Docker image or package manager, updated manually
+- [x] Works without internet: functions on local network; federation requires internet
+- [x] Stores data locally: all messages and media on your server
+- [x] Does not require external accounts: register on your own server
+- [x] Allows data export: messages stored in PostgreSQL; standard database export; IMAP-like portability via federation
+- [x] Provides offline updates. Docker image or package manager, updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Stop Synapse. Messages queued by federated servers. Resume without loss. |
-| Exit                  | ✅     | Your server, your data. PostgreSQL export. Domain-based identity (@user:yourdomain.com) — change server, keep identity via DNS. |
+| Exit                  | ✅     | Your server, your data. PostgreSQL export. Domain-based identity (@user:yourdomain.com): change server, keep identity via DNS. |
 | Recoverability        | ✅     | PostgreSQL backup + media storage. Standard restore. Federation means room history exists on other servers too. |
 | Visibility            | ✅     | Open standard (Matrix spec). Synapse: Apache-2.0. Element clients: AGPL-3.0. Full source available. |
 | External Dependencies | ✅     | Requires PostgreSQL (selfhosted). Optional: coturn for VoIP NAT traversal. No mandatory external services. |

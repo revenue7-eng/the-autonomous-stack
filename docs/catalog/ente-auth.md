@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # ente Auth
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
 
-Cross-platform 2FA authenticator with end-to-end encrypted cloud backup. Works on Android, iOS, desktop, and web. By the same team as Ente Photos. Never lose your 2FA codes again — encrypted sync across all devices.
+Cross-platform 2FA authenticator with end-to-end encrypted cloud backup. Works on Android, iOS, desktop, and web. By the same team as Ente Photos. Never lose your 2FA codes again: encrypted sync across all devices.
 
 ## Architectural Role
 
-Client-side security layer — two-factor authentication. E2E encrypted cloud sync optional.
+Client-side security layer: two-factor authentication. E2E encrypted cloud sync optional.
 
 ## Technical Autonomy
 
@@ -90,5 +90,5 @@ Background: Ente Auth is part of the Ente ecosystem, AGPL-3.0, cross-platform, a
 - **Website:** https://ente.io/auth
 - **Documentation:** https://help.ente.io
 - **Repository:** https://github.com/ente-io/ente/tree/main/auth
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://ente.io/community

@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Gmail
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> S0 not S3: cannot pause independently from Google account (S1 Pause); exit loses your address and is lossy (S2 Exit); no self-recovery — depends on Google support (S3 Recovery). D1 not D5: builds behavioural profile from email content (D1 Personalisation); manufactures urgency via notifications and promotions tab (D2 Urgency); you pay with data — emails scanned for ad targeting (D3 Hidden cost); value depends on ignorance of data usage (D4 Transparency fragility).
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> S0 not S3: cannot pause independently from Google account (S1 Pause); exit loses your address and is lossy (S2 Exit); no self-recovery: depends on Google support (S3 Recovery). D1 not D5: builds behavioural profile from email content (D1 Personalisation); manufactures urgency via notifications and promotions tab (D2 Urgency); you pay with data: emails scanned for ad targeting (D3 Hidden cost); value depends on ignorance of data usage (D4 Transparency fragility).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -40,7 +40,7 @@ Communication layer: email sending, receiving, and storage. Tightly integrated w
 - [ ] Works without internet
 - [ ] Stores data locally
 - [ ] Does not require external accounts
-- [x] Allows data export — Google Takeout provides mbox export; labels, filters, and contacts require separate export
+- [x] Allows data export. Google Takeout provides mbox export; labels, filters, and contacts require separate export
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)
@@ -57,12 +57,12 @@ Communication layer: email sending, receiving, and storage. Tightly integrated w
 
 ## Why it's in the catalog
 
-Gmail is the baseline A0/T0 in the email category. It works well, it's free, and it's deeply integrated — but you own nothing. Your email address belongs to Google. Your data lives on their servers. Your access depends on their terms. The hidden cost is not $0 — it's that your communications are scanned to build an advertising profile.
+Gmail is the baseline A0/T0 in the email category. It works well, it's free, and it's deeply integrated, but you own nothing. Your email address belongs to Google. Your data lives on their servers. Your access depends on their terms. The hidden cost is not $0: it's that your communications are scanned to build an advertising profile.
 
 ## Autonomous Alternatives
 
-- [Mailcow](mailcow.html) (A3/T2) — full-featured selfhosted email suite, Docker-based
-- [Stalwart](stalwart.html) (A3/T2) — modern all-in-one mail server written in Rust
+- [Mailcow](mailcow.html) (A3/T2): full-featured selfhosted email suite, Docker-based
+- [Stalwart](stalwart.html) (A3/T2): modern all-in-one mail server written in Rust
 
 ## Alternatives
 

@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Briar
 
-> **TAS Score: S1/3 — D5/5** — A0 / T2
+> **TAS Score: S1/3 · D5/5** · A0 / T2
 > _S2=No (no data export by design), S3=No (no backup/restore)._
 > **Critical criteria for this category:** Exit, External Dependencies.
 >
@@ -30,22 +30,22 @@ parent: Technology Catalog
 
 ## Why A0 Is Not a Criticism
 
-Briar intentionally prevents data export and backup — this is a security feature for its target audience (journalists, activists under surveillance). Losing your phone means losing your messages, and that's by design. TAS measures autonomy, not security. Briar is an excellent tool that scores A0 because it prioritises security over data portability. These are different axes.
+Briar intentionally prevents data export and backup: this is a security feature for its target audience (journalists, activists under surveillance). Losing your phone means losing your messages, and that's by design. TAS measures autonomy, not security. Briar is an excellent tool that scores A0 because it prioritises security over data portability. These are different axes.
 
 ## Brief Description
 
-Peer-to-peer encrypted messenger that works over Tor, Wi-Fi, or Bluetooth. No servers at all — messages sync directly between devices. Designed for journalists, activists, and anyone who needs communication that survives infrastructure outages.
+Peer-to-peer encrypted messenger that works over Tor, Wi-Fi, or Bluetooth. No servers at all: messages sync directly between devices. Designed for journalists, activists, and anyone who needs communication that survives infrastructure outages.
 
 ## Architectural Role
 
-Client-side application layer — messaging. Fully peer-to-peer. No server component. Can operate without internet via local Wi-Fi or Bluetooth.
+Client-side application layer: messaging. Fully peer-to-peer. No server component. Can operate without internet via local Wi-Fi or Bluetooth.
 
 ## Technical Autonomy
 
 - [x] Works without internet (Bluetooth, Wi-Fi direct)
 - [x] Stores data locally (on-device only)
 - [x] Does not require external accounts (no identifiers)
-- [ ] Allows data export (no export feature — by design for security)
+- [ ] Allows data export (no export feature: by design for security)
 - [x] Provides offline updates (F-Droid, APK)
 
 ## Philosophical Assessment (whose.world criteria)
@@ -53,7 +53,7 @@ Client-side application layer — messaging. Fully peer-to-peer. No server compo
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Stop anytime. No server to maintain. |
-| Exit                  | ⚠️     | No data export — messages exist only on device. Security feature, not a limitation. |
+| Exit                  | ⚠️     | No data export: messages exist only on device. Security feature, not a limitation. |
 | Recoverability        | ⚠️     | No backup/restore. Lose device = lose messages. |
 | Visibility            | ✅     | Fully open-source. Audited. |
 | External Dependencies | ✅     | Zero. Works without internet entirely. |
@@ -87,7 +87,7 @@ Mature project backed by academic research. Desktop client expanding platform re
 |--------|--------|----------|
 | License | ➖ | GPL-3.0, unchanged. |
 | Feature gating | ➖ | All features free. |
-| Self-hosting | ➖ | Nothing to host — fully P2P. |
+| Self-hosting | ➖ | Nothing to host: fully P2P. |
 | Governance | ➖ | Briar Project, community-governed. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
@@ -97,5 +97,5 @@ Mature project backed by academic research. Desktop client expanding platform re
 - **Website:** https://briarproject.org
 - **Documentation:** https://briarproject.org/manual
 - **Repository:** https://code.briarproject.org/briar/briar
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://briarproject.org/get-involved

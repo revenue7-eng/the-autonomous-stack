@@ -22,17 +22,17 @@ parent: Technology Catalog
 
 # NewPipe
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
+> **TAS Score: S3/3 · D4/5** · A3 / T2
 > _D4 not D5: depends on YouTube/PeerTube/SoundCloud APIs which can break without notice (D4 Transparency fragility)._
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Lightweight YouTube frontend for Android. No ads, no tracking, no Google account required. Background playback, downloads, subscriptions — all without Google Play Services. Also supports PeerTube, SoundCloud, Bandcamp, and media.ccc.de.
+Lightweight YouTube frontend for Android. No ads, no tracking, no Google account required. Background playback, downloads, subscriptions: all without Google Play Services. Also supports PeerTube, SoundCloud, Bandcamp, and media.ccc.de.
 
 ## Architectural Role
 
-Client-side application layer — media streaming. Scrapes public APIs without authentication.
+Client-side application layer: media streaming. Scrapes public APIs without authentication.
 
 ## Technical Autonomy
 
@@ -56,7 +56,7 @@ Client-side application layer — media streaming. Scrapes public APIs without a
 
 ## Configuration (Minimal)
 
-Install from F-Droid. Open and use — no account or setup needed.
+Install from F-Droid. Open and use: no account or setup needed.
 
 ## Related Recipes
 
@@ -71,7 +71,7 @@ Install from F-Droid. Open and use — no account or setup needed.
 ---
 ## Trajectory
 **Direction: stable**
-Active development. Occasional breakage when YouTube changes its API — typically fixed within days. Large contributor community.
+Active development. Occasional breakage when YouTube changes its API: typically fixed within days. Large contributor community.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
@@ -87,5 +87,5 @@ Active development. Occasional breakage when YouTube changes its API — typical
 - **Website:** https://newpipe.net
 - **Documentation:** https://github.com/TeamNewPipe/NewPipe/wiki
 - **Repository:** https://github.com/TeamNewPipe/NewPipe
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/TeamNewPipe/NewPipe/discussions

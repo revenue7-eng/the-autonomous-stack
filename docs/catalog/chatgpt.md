@@ -23,14 +23,14 @@ nav_exclude: true
 
 # ChatGPT
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> _(S0: Pause ❌ — service controlled by OpenAI, can be discontinued or modified at any time. Exit ❌ — no way to export the model or fully replicate the service. Recoverability ❌ — no rollback, no local backup of model capabilities.)_
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> _(S0: Pause ❌: service controlled by OpenAI, can be discontinued or modified at any time. Exit ❌: no way to export the model or fully replicate the service. Recoverability ❌: no rollback, no local backup of model capabilities.)_
 > _(D1: Personalisation ⚠️ builds user profiles. Urgency ⚠️ subscription pressure. Hidden cost ⚠️ data used for training. Transparency fragility ⚠️ value depends on proprietary model.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Cloud-based AI assistant by OpenAI. GPT-4o, o1, and other proprietary models accessible via web interface, mobile apps, and API. The most widely used AI chatbot — and the benchmark against which self-hosted alternatives are measured.
+Cloud-based AI assistant by OpenAI. GPT-4o, o1, and other proprietary models accessible via web interface, mobile apps, and API. The most widely used AI chatbot, and the benchmark against which self-hosted alternatives are measured.
 
 ## Why it's in the catalog
 
@@ -42,11 +42,11 @@ Cloud-hosted compute/inference. All processing happens on OpenAI's infrastructur
 
 ## Technical Autonomy
 
-- [ ] Works without internet — **no, cloud-only**
-- [ ] Stores data locally — **no, all data on OpenAI servers**
-- [x] Does not require external accounts — **requires OpenAI account**
-- [ ] Allows data export — **conversation export exists, model cannot be exported**
-- [ ] Provides offline updates — **no**
+- [ ] Works without internet: **no, cloud-only**
+- [ ] Stores data locally: **no, all data on OpenAI servers**
+- [x] Does not require external accounts: **requires OpenAI account**
+- [ ] Allows data export: **conversation export exists, model cannot be exported**
+- [ ] Provides offline updates: **no**
 
 ## Philosophical Assessment (whose.world criteria)
 

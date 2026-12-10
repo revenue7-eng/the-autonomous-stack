@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Open Camera
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Open-source camera app for Android. No internet access, no tracking. Full manual
 
 ## Architectural Role
 
-Client-side application layer — camera. No network component. Purely on-device image capture.
+Client-side application layer: camera. No network component. Purely on-device image capture.
 
 ## Technical Autonomy
 
@@ -86,5 +86,5 @@ Long-running project. Single developer but consistent updates. Feature-complete 
 - **Website:** https://opencamera.org.uk
 - **Documentation:** https://opencamera.org.uk/help.html
 - **Repository:** https://sourceforge.net/p/opencamera/code
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://sourceforge.net/p/opencamera/discussion

@@ -23,7 +23,7 @@ last_verified: "never"
 
 # n8n
 
-> **TAS Score: S3/3 — D4/5** — A3 / T1
+> **TAS Score: S3/3 · D4/5** · A3 / T1
 > D4 not D5: anonymous telemetry to n8n is enabled by default and must be switched off with `N8N_DIAGNOSTICS_ENABLED=false` (D1 Personalisation). The Sustainable Use License (source-available, not OSI-approved, since 2022) is reflected in T1, not in D. Self-hosting for personal/internal use is free.
 > **Critical criteria for this category:** Exit, External Dependencies.
 
@@ -37,11 +37,11 @@ Integration/automation layer: connects services, automates workflows, API orches
 
 ## Technical Autonomy
 
-- [x] Works without internet — workflows execute locally; external integrations require internet
-- [x] Stores data locally — SQLite or PostgreSQL, all on your server
+- [x] Works without internet: workflows execute locally; external integrations require internet
+- [x] Stores data locally: SQLite or PostgreSQL, all on your server
 - [x] Does not require external accounts
-- [x] Allows data export — workflows exportable as JSON; fully portable between n8n instances
-- [x] Provides offline updates — Docker image, updated manually
+- [x] Allows data export: workflows exportable as JSON; fully portable between n8n instances
+- [x] Provides offline updates. Docker image, updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 

@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Ntfy
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies, Pause.
 
 ## Brief Description
@@ -76,7 +76,7 @@ curl -d "Backup complete" http://your-server:2586/alerts
 
 ## Related Recipes
 
-- [Monitoring Stack](../recipes/monitoring-stack.md) — use ntfy as alert target for Uptime Kuma and Grafana
+- [Monitoring Stack](../recipes/monitoring-stack.md): use ntfy as alert target for Uptime Kuma and Grafana
 
 ## Alternatives
 

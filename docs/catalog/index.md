@@ -11,7 +11,7 @@ Each technology is evaluated on two axes:
 - **Autonomy Level** (A0–A3): operational independence from cloud and internet.
 - **Transparency Level** (T0–T2): architectural openness and auditability.
 
-Cards also include a **Philosophical Assessment** — Pause, Exit, Recoverability, Visibility — based on the [whose.world](https://whose.world) criteria.
+Cards also include a **Philosophical Assessment** (Pause, Exit, Recoverability, Visibility) based on the [whose.world](https://whose.world) criteria.
 
 The catalog includes both autonomous alternatives and the mainstream services they replace. The contrast makes the trade-offs visible.
 
@@ -77,13 +77,13 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | [MariaDB](mariadb.md) | **A3** | **T2** | Community-developed fork of MySQL created by MySQL's original author (Monty Widenius) after Oracle's acquisition. |
 | [MySQL](mysql.md) | **A3** | **T2** | The world's most widely deployed open-source relational database. |
 | [PostgreSQL](postgresql.md) | **A3** | **T2** | The world's most advanced open-source relational database. |
-| [SQLite](sqlite.md) | **A3** | **T1** | The most widely deployed database engine in the world — embedded in every smartphone, browser, and operating system. |
+| [SQLite](sqlite.md) | **A3** | **T1** | The most widely deployed database engine in the world: embedded in every smartphone, browser, and operating system. |
 
 ### Sync
 
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
-| [Syncthing](syncthing.md) | **A3** | **T2** | Peer-to-peer file synchronisation tool that keeps folders in sync across multiple devices — without a central server, wi... |
+| [Syncthing](syncthing.md) | **A3** | **T2** | Peer-to-peer file synchronisation tool that keeps folders in sync across multiple devices: without a central server, wit... |
 | [Google Drive](google-drive.md) | **A0** | **T0** | Cloud file storage and synchronisation service by Google. |
 
 ---
@@ -108,22 +108,22 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | [ComfyUI](comfyui.md) | **A3** | **T2** | Node-based web interface for Stable Diffusion and other image generation models. |
 | [DeepSeek-R1-Distill-Llama](deepseek-r1-distill-llama.md) | **A3** | **T1** | Dense reasoning models distilled from DeepSeek-R1 onto the **Llama-3 series** (Llama-3.1-8B, Llama-3.3-70B). |
 | [DeepSeek-R1-Distill-Qwen](deepseek-r1-distill-qwen.md) | **A3** | **T2** | Dense reasoning models distilled from DeepSeek-R1 onto the **Qwen-2.5 series** (1.5B, 7B, 14B, 32B). |
-| [DeepSeek-R1](deepseek-r1.md) | **A3** | **T2** | Full-size open-weight reasoning model from DeepSeek — 671B parameters (Mixture-of-Experts). |
-| [Gemma 4](gemma-4.md) | **A3** | **T2** | Google DeepMind's fourth-generation open-weight family, released April 2, 2026 — four sizes (2B, 4B, 26B MoE, 31B dense)... |
+| [DeepSeek-R1](deepseek-r1.md) | **A3** | **T2** | Full-size open-weight reasoning model from DeepSeek: 671B parameters (Mixture-of-Experts). |
+| [Gemma 4](gemma-4.md) | **A3** | **T2** | Google DeepMind's fourth-generation open-weight family, released April 2, 2026: four sizes (2B, 4B, 26B MoE, 31B dense),... |
 | [Gemma](gemma.md) | **A3** | **T1** | Google DeepMind's open-weight model family, built on the same research as Gemini. |
-| [gpt-oss](gpt-oss.md) | **A3** | **T2** | OpenAI's open-weight models — gpt-oss-120b and gpt-oss-20b, released August 2025 under Apache 2.0, the company's first o... |
+| [gpt-oss](gpt-oss.md) | **A3** | **T2** | OpenAI's open-weight models: gpt-oss-120b and gpt-oss-20b, released August 2025 under Apache 2.0, the company's first op... |
 | [GPT4All](gpt4all.md) | **A3** | **T2** | Desktop application for running local LLMs by Nomic AI. |
 | [Jan](jan.md) | **A3** | **T2** | Open-source desktop AI assistant. |
 | [llama.cpp](llama-cpp.md) | **A3** | **T2** | C/C++ inference engine for large language models. |
-| [Llama](llama.md) | **A3** | **T1** | Meta's open-weight model family — Llama 3.1 (8B/70B/405B), 3.2 (small on-device + multimodal), 3.3 (70B), and Llama 4 (S... |
+| [Llama](llama.md) | **A3** | **T1** | Meta's open-weight model family. |
 | [LM Studio](lm-studio.md) | **A3** | **T1** | Desktop application for running local LLMs. |
 | [LocalAI](localai.md) | **A3** | **T2** | Drop-in replacement for the OpenAI API. |
 | [MiroThinker](mirothinker.md) | **A3** | **T2** | Open-weight reasoning model from MiroMind (30B and 235B parameter variants). |
-| [Mistral Medium](mistral-medium.md) | **A3** | **T1** | Mistral's Modified-MIT tier — Mistral Medium 3.5 (128B dense, 256K context, multimodal, released April 2026) and Devstra... |
-| [Mistral](mistral.md) | **A3** | **T2** | Open-weight model family from Mistral AI (Paris) under the Apache-2.0 license — Mistral 7B, Mixtral 8x7B/8x22B, Mistral ... |
+| [Mistral Medium](mistral-medium.md) | **A3** | **T1** | Mistral's Modified-MIT tier. |
+| [Mistral](mistral.md) | **A3** | **T2** | Open-weight model family from Mistral AI (Paris) under the Apache-2.0 license. |
 | [Ollama](ollama.md) | **A3** | **T2** | Local large language model runtime. |
 | [Open WebUI](open-webui.md) | **A3** | **T1** | Self-hosted web interface for local LLMs. |
-| [Phi](phi.md) | **A3** | **T2** | Microsoft Research's small-but-capable open-weight family — Phi-4 (14B) and its variants (Phi-4-mini, Phi-4-multimodal, ... |
+| [Phi](phi.md) | **A3** | **T2** | Microsoft Research's small-but-capable open-weight family. |
 | [Piper](piper.md) | **A3** | **T2** | Fast local text-to-speech engine. |
 | [Qwen3.8-Max (open weights)](qwen3-8-max.md) | **A3** | **T1** | Alibaba's first Max-tier model with downloadable weights. |
 | [Qwen3](qwen3.md) | **A3** | **T2** | Open-weight model family from Alibaba's Qwen team. |
@@ -244,7 +244,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
 | [Matrix / Element](matrix.md) | **A3** | **T2** | Matrix is an open standard for decentralized, end-to-end encrypted communication. |
-| [SimpleX Chat](simplex-chat.md) | **A3** | **T2** | Decentralized messenger with no user identifiers — no phone number, no username, no account. |
+| [SimpleX Chat](simplex-chat.md) | **A3** | **T2** | Decentralized messenger with no user identifiers: no phone number, no username, no account. |
 | [Signal](signal.md) | **A2** | **T2** | End-to-end encrypted messenger with voice and video calls. |
 | [Telegram](telegram.md) | **A1** | **T0** | Cloud-based messaging platform. |
 | [Briar](briar.md) | **A0** | **T2** | Peer-to-peer encrypted messenger that works over Tor, Wi-Fi, or Bluetooth. |
@@ -332,7 +332,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
 | [Homepage](homepage.md) | **A3** | **T2** | Highly customizable, self-hosted application dashboard with Docker auto-discovery and over 100 service integrations. |
-| [Nextcloud](nextcloud.md) | **A3** | **T2** | Self-hosted cloud platform providing file sync, calendar, contacts, email, office documents, video calls, and more — all... |
+| [Nextcloud](nextcloud.md) | **A3** | **T2** | Self-hosted cloud platform providing file sync, calendar, contacts, email, office documents, video calls, and more: all ... |
 
 ### Documents
 

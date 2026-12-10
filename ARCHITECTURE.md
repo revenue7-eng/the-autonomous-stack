@@ -75,12 +75,12 @@ Scoring: each clean = +1. Total → D-level (0–5).
 ### TAS Score Format
 
 ```
-S_/3 — D_/5    e.g. S3/3 — D4/5
+S_/3 · D_/5    e.g. S3/3 · D4/5
 ```
 
 The score is always two-part. A single number loses critical information:  
-- S3/3 — D1/5: structurally autonomous, but aggressive telemetry + closing trajectory  
-- S1/3 — D5/5: cloud-dependent, but fully transparent and opening trajectory
+- S3/3 · D1/5: structurally autonomous, but aggressive telemetry + closing trajectory  
+- S1/3 · D5/5: cloud-dependent, but fully transparent and opening trajectory
 
 **Score gap explanation** (required in every card):  
 When S < 3 or D < 5, the card must include one sentence explaining the deduction.  
@@ -92,11 +92,11 @@ Independent of the A-level. Determined by source code availability:
 
 | Level | Meaning |
 |-------|---------|
-| T0 | Closed — no source code, no internal documentation |
-| T1 | Documented — architecture public, source closed |
-| T2 | Open-source — OSI-approved license, fully auditable |
+| T0 | Closed: no source code, no internal documentation |
+| T1 | Documented: architecture public, source closed |
+| T2 | Open-source: OSI-approved license, fully auditable |
 
-The full card label is always: **S_/3 — D_/5 · A_ / T_**
+The full card label is always: **S_/3 · D_/5 · A_ / T_**
 
 ---
 
@@ -137,9 +137,9 @@ trajectory_history:
 - Alternatives
 
 **Body sections (required when applicable):**
-- Trajectory — with 4 formal signals (see below)
-- Why it's in the catalog — for anti-example cards (A0/T0)
-- Autonomous Alternatives — for anti-example cards
+- Trajectory: with 4 formal signals (see below)
+- Why it's in the catalog: for anti-example cards (A0/T0)
+- Autonomous Alternatives: for anti-example cards
 
 **Body sections (optional):**
 - Related Recipes
@@ -164,13 +164,13 @@ Overall rating: **opening** (3–4 opening) / **stable** (mostly neutral) / **mi
 Categories follow a two-level hierarchy: `layer/subcategory`
 
 **Infrastructure layers:**
-- `network/` — vpn, dns, proxy
-- `identity/` — auth, sso
-- `storage/` — backup, sync
-- `compute/` — container, orchestration
-- `security/` — passwords, secrets
-- `observability/` — metrics, dashboards, monitoring
-- `applications/` — media, photos, documents, notes, vcs, cloud, automation
+- `network/`: vpn, dns, proxy
+- `identity/`: auth, sso
+- `storage/`: backup, sync
+- `compute/`: container, orchestration
+- `security/`: passwords, secrets
+- `observability/`: metrics, dashboards, monitoring
+- `applications/`: media, photos, documents, notes, vcs, cloud, automation
 
 ### Anti-Example Cards
 
@@ -179,7 +179,7 @@ The catalog deliberately includes closed-mode technologies (Notion, Google Drive
 Anti-example cards require:
 - `## Why it's in the catalog` section
 - `## Autonomous Alternatives` section
-- Honest assessment — partial credit where partial credit is due (e.g., Notion's export is partial, not absent)
+- Honest assessment: partial credit where partial credit is due (e.g., Notion's export is partial, not absent)
 
 ### Critical Criteria by Category
 
@@ -250,9 +250,9 @@ Dependencies between catalog components are tracked in frontmatter and used to:
 ### Dependency Types
 
 ```yaml
-depends_on: ["docker"]           # required at runtime — without this it doesn't work
+depends_on: ["docker"]           # required at runtime: without this it doesn't work
 optional_deps: ["prometheus"]     # integrates if present, works without
-depended_by: ["nextcloud"]        # inverse relationship — populated by other cards
+depended_by: ["nextcloud"]        # inverse relationship: populated by other cards
 ```
 
 ### Dependency Graph Generation
@@ -269,9 +269,9 @@ The `.github/scripts/generate_catalog.py` script is extended to:
 ### Who Can Assess A/T Levels
 
 Anyone. But ratings are:
-- Auditable — based on documented criteria, not opinion
-- Disputable — via GitHub Issue template "Dispute this A/T level assessment"
-- Versioned — changes tracked in git history with rationale in commit message
+- Auditable: based on documented criteria, not opinion
+- Disputable: via GitHub Issue template "Dispute this A/T level assessment"
+- Versioned: changes tracked in git history with rationale in commit message
 
 ### Dispute Process
 
@@ -295,10 +295,10 @@ New cards must have:
 ## Site Structure
 
 ```
-/                       Homepage — entry by use case
+/                       Homepage: entry by use case
 /how-to-choose          Infrastructure Audit (8 questions, full text)
 /audit.html             Interactive Audit (JavaScript implementation)
-/test                   [planned] Standalone /test artifact — shareable
+/test                   [planned] Standalone /test artifact: shareable
 /catalog/               Technology Catalog index
 /catalog/[slug]         Individual technology card
 /recipes/               Recipes index
@@ -310,8 +310,8 @@ New cards must have:
 ### Navigation Principles
 
 - Entry points are use-case based ("I need to evaluate" / "I need to choose" / "I need to build")
-- Recipes are first-level navigation — not buried under a parent
-- The /test page is designed to work without any other page context — shareable standalone
+- Recipes are first-level navigation, not buried under a parent
+- The /test page is designed to work without any other page context: shareable standalone
 - Philosophy is available but never mandatory for using the framework
 
 ---
@@ -341,7 +341,7 @@ The three structural questions should be usable without the catalog or the site.
 The catalog includes closed-mode technologies deliberately. Google Drive next to Syncthing. Notion next to Paperless-ngx. Without the contrast, the test has no proof of concept.
 
 **3. Scores must be auditable.**  
-Any rating must be traceable to specific signals. "S2/3 because Exit is partial — export format is proprietary." Not "S2/3 because it feels like A2." Opinions that can't be disputed can't be trusted.
+Any rating must be traceable to specific signals. "S2/3 because Exit is partial: export format is proprietary." Not "S2/3 because it feels like A2." Opinions that can't be disputed can't be trusted.
 
 **4. Recipes are architecture documents, not installation guides.**  
 The difference: installation guides tell you how to set up. Architecture documents tell you what breaks and why. Failure modes make recipes into architecture documents.

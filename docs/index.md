@@ -14,9 +14,9 @@ If it can't be stopped, exited, or recovered --- you're renting, not owning.
 
 TAS gives you three things: a way to **evaluate** any technology, a **catalog** of evaluated tools, and **recipes** to deploy them.
 
-**→ [Does your infrastructure pass the TAS test?](https://revenue7-eng.github.io/the-autonomous-stack/test.html)** — 30 seconds, no account needed.
+**→ [Does your infrastructure pass the TAS test?](https://revenue7-eng.github.io/the-autonomous-stack/test.html)**: 30 seconds, no account needed.
 
-**→ [Explore the Autonomy Map](autonomy-map.html)** — 151 technologies, 12 constellations.
+**→ [Explore the Autonomy Map](autonomy-map.html)**: 151 technologies, 12 constellations.
 
 ---
 
@@ -36,7 +36,7 @@ Follow the [Minimal Autonomous Server](recipes/minimal-server.md) recipe. A comp
 
 ### I want to start with my phone
 
-Go to [Mobile Apps](mobile.html). Replace one app at a time — messaging, photos, passwords — or go all the way and replace the OS. No server required.
+Go to [Mobile Apps](mobile.html). Replace one app at a time (messaging, photos, passwords) or go all the way and replace the OS. No server required.
 
 ### I want to understand the philosophy behind this
 

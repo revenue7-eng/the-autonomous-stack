@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Apache Guacamole
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause, External Dependencies.
 
 ## Brief Description
 
-Clientless remote desktop gateway. Access RDP, VNC, and SSH sessions through a web browser — no plugins, no client software. Apache Software Foundation project. Connect to any machine on your network from any device with a browser.
+Clientless remote desktop gateway. Access RDP, VNC, and SSH sessions through a web browser: no plugins, no client software. Apache Software Foundation project. Connect to any machine on your network from any device with a browser.
 
 ## Architectural Role
 

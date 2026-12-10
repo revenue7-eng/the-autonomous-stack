@@ -23,7 +23,7 @@ last_verified: "never"
 
 # FreshRSS
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -39,7 +39,7 @@ Information layer: replaces Google News, Twitter feeds, and algorithmic timeline
 - ✅ Works without internet (reads cached articles offline)
 - ✅ Stores all data locally (articles, subscriptions, read status)
 - ✅ Does not require external accounts
-- ✅ OPML export — portable subscription list
+- ✅ OPML export: portable subscription list
 - ⚠️ Needs internet to fetch new articles from RSS feeds
 
 ## Philosophical Assessment (whose.world criteria)

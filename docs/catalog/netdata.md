@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Netdata
 
-> **TAS Score: S3/3 — D2/5 · A3 / T2**
+> **TAS Score: S3/3 · D2/5 · A3 / T2**
 > _(D2 not D5: three concerns. D1 Personalisation: anonymous usage statistics are collected by default, and the dashboard loads PostHog, Google Tag Manager, Reo.dev and Sentry unless you opt out. D4 Transparency fragility: defaults favour the vendor, with telemetry on and the dashboard signing in through Netdata Cloud. D5 Trajectory: since v2.0 (2024) the local dashboard is limited to 5 nodes.)_
 > **Critical criteria for this category:** External Dependencies, Recoverability.
 
@@ -89,7 +89,7 @@ volumes:
 |-------------|----------|-------|
 | [Prometheus](prometheus.md) | A3 / T2 | Pull-based metrics, better for fleet monitoring |
 | [Zabbix](zabbix.md) | A3 / T2 | Enterprise-grade, heavier, more configurable |
-| [Uptime Kuma](uptime-kuma.md) | A3 / T2 | Simpler — uptime/availability only |
+| [Uptime Kuma](uptime-kuma.md) | A3 / T2 | Simpler: uptime/availability only |
 
 ---
 

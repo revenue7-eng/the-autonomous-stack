@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Slack
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> S0 not S3: cannot pause without losing workspace access (S1 Pause); exit loses message history, integrations, and channel structure (S2 Exit); no self-recovery — depends on Salesforce/Slack infrastructure (S3 Recovery). D1 not D5: builds usage profiles and analytics on team behaviour (D1 Personalisation); notification design creates urgency (D2 Urgency); free tier limits message history to 90 days — you pay with data loss (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility).
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> S0 not S3: cannot pause without losing workspace access (S1 Pause); exit loses message history, integrations, and channel structure (S2 Exit); no self-recovery: depends on Salesforce/Slack infrastructure (S3 Recovery). D1 not D5: builds usage profiles and analytics on team behaviour (D1 Personalisation); notification design creates urgency (D2 Urgency); free tier limits message history to 90 days: you pay with data loss (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -39,8 +39,8 @@ Communication layer: team messaging, integrations hub, notification system. Cent
 
 - [ ] Works without internet
 - [ ] Stores data locally
-- [ ] Does not require external accounts — requires Slack account
-- [x] Allows data export — workspace export available for admins (JSON format); free tier limited; DMs require Corporate Export (paid)
+- [ ] Does not require external accounts: requires Slack account
+- [x] Allows data export: workspace export available for admins (JSON format); free tier limited; DMs require Corporate Export (paid)
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)
@@ -48,7 +48,7 @@ Communication layer: team messaging, integrations hub, notification system. Cent
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ❌     | Pausing means losing access to all channels and history. No clean pause. |
-| Exit                  | ❌     | Export is JSON — not importable to alternatives. Integrations, bots, and workflows do not transfer. Channel structure and context lost. |
+| Exit                  | ❌     | Export is JSON, not importable to alternatives. Integrations, bots, and workflows do not transfer. Channel structure and context lost. |
 | Recoverability        | ❌     | No local backup. If Slack suspends workspace or changes terms, no self-recovery. |
 | Visibility            | ❌     | Closed source. No visibility into data processing or retention beyond stated policies. |
 | External Dependencies | ❌     | Fully dependent on Slack/Salesforce infrastructure. |
@@ -57,12 +57,12 @@ Communication layer: team messaging, integrations hub, notification system. Cent
 
 ## Why it's in the catalog
 
-Slack is the de facto standard for team communication — and a textbook example of convenience lock-in. The more integrations you build, the harder it becomes to leave. The 90-day message history limit on free tier means your team's knowledge disappears unless you pay. Export format (JSON) is not importable anywhere else.
+Slack is the de facto standard for team communication, and a textbook example of convenience lock-in. The more integrations you build, the harder it becomes to leave. The 90-day message history limit on free tier means your team's knowledge disappears unless you pay. Export format (JSON) is not importable anywhere else.
 
 ## Autonomous Alternatives
 
-- [Matrix/Element](matrix.html) (A3/T2) — federated, E2EE, selfhosted, open protocol
-- [Mattermost](https://mattermost.com) (A3/T2) — Slack-like UI, selfhosted, open source
+- [Matrix/Element](matrix.html) (A3/T2): federated, E2EE, selfhosted, open protocol
+- [Mattermost](https://mattermost.com) (A3/T2). Slack-like UI, selfhosted, open source
 
 ## Alternatives
 

@@ -23,13 +23,13 @@ nav_exclude: true
 
 # Open WebUI
 
-> **TAS Score: S3/3 — D4/5** — A3 / T1
+> **TAS Score: S3/3 · D4/5** · A3 / T1
 > _(T1 not T2: since v0.6.6 (April 2025) the Open WebUI License adds a branding clause to BSD-3-Clause, and the vendor states it is not OSI-approved. Code up to v0.6.5 remains BSD-3-Clause. D4 not D5: D5 Trajectory, the license became more restrictive within the last 3 years.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Self-hosted web interface for local LLMs. Connects to Ollama or any OpenAI-compatible API. Provides a ChatGPT-like experience — conversations, RAG, web search, multi-user support, file uploads — entirely on your own infrastructure.
+Self-hosted web interface for local LLMs. Connects to Ollama or any OpenAI-compatible API. Provides a ChatGPT-like experience (conversations, RAG, web search, multi-user support, file uploads) entirely on your own infrastructure.
 
 ## Architectural Role
 
@@ -40,7 +40,7 @@ Applications layer: the user-facing frontend for local AI inference. Pairs with 
 - [x] Works without internet (when connected to local Ollama)
 - [x] Stores all data locally (SQLite or PostgreSQL)
 - [x] Does not require external accounts
-- [x] Allows data export — conversations exportable as JSON
+- [x] Allows data export: conversations exportable as JSON
 - [x] Docker-based deployment, fully self-contained
 
 ## Philosophical Assessment (whose.world criteria)

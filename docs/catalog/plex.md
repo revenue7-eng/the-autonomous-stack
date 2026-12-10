@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Plex
 
-> **TAS Score: S1/3 -- D1/5** -- A1 / T0
-> S1 (not S3): Pause and Recoverability are partial — requires Plex auth servers to be reachable; Plex-specific metadata (playlists, watch history) is not fully recoverable (S1 Pause, S3 Recovery). D1 (not D5): four concerns. D1 Personalisation: telemetry cannot be fully disabled and viewing activity is tracked. D3 Hidden cost: the free tier is subsidised by ad-supported content. D4 Transparency fragility: defaults favour the vendor (watch-history visibility defaulted to Friends, exposed by the Week in Review emails in November 2023). D5 Trajectory: remote streaming moved from free to paid (April 2025).
+> **TAS Score: S1/3 · D1/5** · A1 / T0
+> S1 (not S3): Pause and Recoverability are partial: requires Plex auth servers to be reachable; Plex-specific metadata (playlists, watch history) is not fully recoverable (S1 Pause, S3 Recovery). D1 (not D5): four concerns. D1 Personalisation: telemetry cannot be fully disabled and viewing activity is tracked. D3 Hidden cost: the free tier is subsidised by ad-supported content. D4 Transparency fragility: defaults favour the vendor (watch-history visibility defaulted to Friends, exposed by the Week in Review emails in November 2023). D5 Trajectory: remote streaming moved from free to paid (April 2025).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 
@@ -38,11 +38,11 @@ Media server: serves movies, TV shows, music, and photos to clients. Runs on you
 
 ## Technical Autonomy
 
-- ⚠️ Works without internet — media playback works offline for some clients, but initial authentication and many features require internet
-- ✅ Stores data locally — media files and metadata are on your server
-- ❌ Does not require external accounts — requires Plex account for authentication
-- ✅ Allows data export — media files are yours; metadata can be partially exported
-- ❌ Provides offline updates — updates are pushed by Plex
+- ⚠️ Works without internet: media playback works offline for some clients, but initial authentication and many features require internet
+- ✅ Stores data locally: media files and metadata are on your server
+- ❌ Does not require external accounts: requires Plex account for authentication
+- ✅ Allows data export: media files are yours; metadata can be partially exported
+- ❌ Provides offline updates: updates are pushed by Plex
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -56,7 +56,7 @@ Media server: serves movies, TV shows, music, and photos to clients. Runs on you
 
 ## Why it's in the catalog
 
-Plex is the most popular media server — and a perfect example of A1: you host the data, but the control layer is someone else's. Your media is local. Your identity is not.
+Plex is the most popular media server, and a perfect example of A1: you host the data, but the control layer is someone else's. Your media is local. Your identity is not.
 
 **What you gain:** Polished UI. Excellent client apps. Automatic metadata. Remote access without VPN setup.
 
@@ -64,7 +64,7 @@ Plex is the most popular media server — and a perfect example of A1: you host 
 
 ## Autonomous alternatives
 
-* [Jellyfin](jellyfin.md) (A3/T2) — fully open‑source, no account required, no cloud dependencies
+* [Jellyfin](jellyfin.md) (A3/T2): fully open‑source, no account required, no cloud dependencies
 
 ## Trajectory
 

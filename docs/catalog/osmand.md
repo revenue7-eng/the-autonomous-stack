@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # OsmAnd
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies.
 
 ## Brief Description
 
-Offline maps and navigation based on OpenStreetMap. Detailed maps for hiking, cycling, skiing, nautical. Fully offline — download region maps and navigate without internet. Extremely feature-rich.
+Offline maps and navigation based on OpenStreetMap. Detailed maps for hiking, cycling, skiing, nautical. Fully offline: download region maps and navigate without internet. Extremely feature-rich.
 
 ## Architectural Role
 
-Client-side application layer — navigation and mapping. Uses OpenStreetMap data. Fully offline-capable.
+Client-side application layer: navigation and mapping. Uses OpenStreetMap data. Fully offline-capable.
 
 ## Technical Autonomy
 
@@ -86,5 +86,5 @@ Long-running project. Active development. F-Droid version has all features for f
 - **Website:** https://osmand.net
 - **Documentation:** https://osmand.net/docs
 - **Repository:** https://github.com/osmandapp/OsmAnd
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/osmandapp/OsmAnd/discussions

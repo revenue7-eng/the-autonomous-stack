@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Mailcow
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -36,11 +36,11 @@ Communication layer: complete self-hosted email infrastructure. Handles sending,
 
 ## Technical Autonomy
 
-- [x] Works without internet — receives and stores mail locally; sending requires internet (SMTP)
-- [x] Stores data locally — all emails, contacts, and calendars on your server
+- [x] Works without internet: receives and stores mail locally; sending requires internet (SMTP)
+- [x] Stores data locally: all emails, contacts, and calendars on your server
 - [x] Does not require external accounts
-- [x] Allows data export — standard mbox/Maildir formats; IMAP migration tools available
-- [x] Provides offline updates — Docker images can be pulled and applied manually
+- [x] Allows data export: standard mbox/Maildir formats; IMAP migration tools available
+- [x] Provides offline updates. Docker images can be pulled and applied manually
 
 ## Philosophical Assessment (whose.world criteria)
 

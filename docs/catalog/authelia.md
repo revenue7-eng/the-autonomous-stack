@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Authelia
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause, Recoverability.
 
 ## Brief Description
 
-Lightweight authentication and authorization server. Provides SSO (single sign-on), two-factor authentication, and access control for your self-hosted services via reverse proxy integration. Simpler and lighter than Authentik — single binary, no database required for basic setup.
+Lightweight authentication and authorization server. Provides SSO (single sign-on), two-factor authentication, and access control for your self-hosted services via reverse proxy integration. Simpler and lighter than Authentik: single binary, no database required for basic setup.
 
 ## Architectural Role
 
@@ -39,7 +39,7 @@ Identity layer: sits behind your reverse proxy (Caddy, Traefik, Nginx) and prote
 - ✅ Works without internet
 - ✅ Stores data locally (YAML config + SQLite or file-based)
 - ✅ Does not require external accounts
-- ✅ Configuration is YAML files — version-controllable, portable
+- ✅ Configuration is YAML files: version-controllable, portable
 - ✅ No database required for basic setup (file-based users)
 
 ## Philosophical Assessment (whose.world criteria)
@@ -70,7 +70,7 @@ services:
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — lighter alternative to Authentik
+- [Minimal Autonomous Server](../recipes/minimal-server.md): lighter alternative to Authentik
 
 ## Alternatives
 

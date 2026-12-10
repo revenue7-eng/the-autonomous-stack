@@ -23,17 +23,17 @@ last_verified: "2026-12-10"
 
 # 1Password
 
-> **TAS Score: S0/3 — D4/5 · A0 / T0**
-> _(S0: cannot pause, exit cleanly, or recover independently — all data on 1Password servers. D4 not D5: usage data sharing is on by default in Teams and Business accounts, collected since November 2024 (D1 Personalisation). The vault exports losslessly to the documented 1PUX format, so there is no format lock-in; the proprietary service is reflected in S0 and T0.)_
+> **TAS Score: S0/3 · D4/5 · A0 / T0**
+> _(S0: cannot pause, exit cleanly, or recover independently: all data on 1Password servers. D4 not D5: usage data sharing is on by default in Teams and Business accounts, collected since November 2024 (D1 Personalisation). The vault exports losslessly to the documented 1PUX format, so there is no format lock-in; the proprietary service is reflected in S0 and T0.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Why it's in the catalog
 
-1Password is one of the most widely used password managers. It is included as an anti-example — to make the trade-offs visible when choosing between a convenient cloud service and a self-hosted alternative.
+1Password is one of the most widely used password managers. It is included as an anti-example: to make the trade-offs visible when choosing between a convenient cloud service and a self-hosted alternative.
 
 ## Brief Description
 
-Cloud-based password manager with polished clients for all platforms. Strong UX, team sharing, Travel Mode. No self-hosting option — all vault data is stored on 1Password's servers.
+Cloud-based password manager with polished clients for all platforms. Strong UX, team sharing, Travel Mode. No self-hosting option: all vault data is stored on 1Password's servers.
 
 ## Architectural Role
 
@@ -44,7 +44,7 @@ Cannot be self-hosted. Operates entirely on 1Password's infrastructure. Clients 
 - [ ] Works without internet (read-only cache only)
 - [ ] Stores data locally
 - [ ] Does not require external accounts
-- [x] Allows data export (1PUX, CSV — limited)
+- [x] Allows data export (1PUX, CSV: limited)
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)

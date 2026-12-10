@@ -23,8 +23,8 @@ last_verified: "never"
 
 # MariaDB
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
-> _(D4 not D5: MariaDB Corporation went through financial difficulties in 2023 — acquired by K1 Investment Management. Governance trajectory to watch (D5 Trajectory).)_
+> **TAS Score: S3/3 · D4/5 · A3 / T2**
+> _(D4 not D5: MariaDB Corporation went through financial difficulties in 2023: acquired by K1 Investment Management. Governance trajectory to watch (D5 Trajectory).)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -33,7 +33,7 @@ Community-developed fork of MySQL created by MySQL's original author (Monty Wide
 
 ## Architectural Role
 
-Storage layer. MySQL-compatible relational database. Drop-in replacement for MySQL in most self-hosted applications — Nextcloud, WordPress, Gitea, and others support MariaDB natively.
+Storage layer. MySQL-compatible relational database. Drop-in replacement for MySQL in most self-hosted applications. Nextcloud, WordPress, Gitea, and others support MariaDB natively.
 
 ## Technical Autonomy
 

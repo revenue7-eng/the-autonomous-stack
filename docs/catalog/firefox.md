@@ -22,8 +22,8 @@ parent: Technology Catalog
 
 # Firefox
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: some telemetry enabled by default — opt-out available (D1 Personalisation)._
+> **TAS Score: S3/3 · D4/5** · A3 / T2
+> _D4 not D5: some telemetry enabled by default: opt-out available (D1 Personalisation)._
 > **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
@@ -32,7 +32,7 @@ Open-source web browser by Mozilla. Independent rendering engine (Gecko). Enhanc
 
 ## Architectural Role
 
-Client-side application layer — web browsing. Independent from Google's Blink/Chromium ecosystem.
+Client-side application layer: web browsing. Independent from Google's Blink/Chromium ecosystem.
 
 ## Technical Autonomy
 
@@ -77,7 +77,7 @@ Recommended hardening:
 ---
 ## Trajectory
 **Direction: stable**
-Mozilla Foundation is a nonprofit. Market share declining but development active. Google search deal provides funding — a structural tension.
+Mozilla Foundation is a nonprofit. Market share declining but development active. Google search deal provides funding: a structural tension.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
@@ -93,5 +93,5 @@ Mozilla Foundation is a nonprofit. Market share declining but development active
 - **Website:** https://www.mozilla.org/firefox
 - **Documentation:** https://support.mozilla.org
 - **Repository:** https://hg.mozilla.org/mozilla-central
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://connect.mozilla.org

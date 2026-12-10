@@ -22,17 +22,17 @@ parent: Technology Catalog
 
 # CalyxOS
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> _D4 not D5: microG provides partial Google compatibility — some telemetry possible (D1 Personalisation)._
+> **TAS Score: S3/3 · D4/5** · A3 / T2
+> _D4 not D5: microG provides partial Google compatibility: some telemetry possible (D1 Personalisation)._
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Privacy-focused Android OS with microG for basic Google service compatibility. Easier transition from stock Android than GrapheneOS — F-Droid and Aurora Store pre-installed. Supports Pixel and select Fairphone/Motorola devices.
+Privacy-focused Android OS with microG for basic Google service compatibility. Easier transition from stock Android than GrapheneOS: F-Droid and Aurora Store pre-installed. Supports Pixel and select Fairphone/Motorola devices.
 
 ## Architectural Role
 
-Base operating system layer — mobile. Includes microG for push notifications and location services without full Google Play Services.
+Base operating system layer: mobile. Includes microG for push notifications and location services without full Google Play Services.
 
 ## Technical Autonomy
 
@@ -93,5 +93,5 @@ Calyx Institute is a nonprofit. Steady development, expanding device support. mi
 - **Website:** https://calyxos.org
 - **Documentation:** https://calyxos.org/docs
 - **Repository:** https://gitlab.com/CalyxOS
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://calyxos.org/community

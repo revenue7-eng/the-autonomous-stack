@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Piped
 
-> **TAS Score: S2/3 — D5/5** — A2 / T2
-> S2 not S3: content depends on YouTube's servers — if YouTube blocks your instance or changes API, content becomes unavailable (S2 Exit, S3 Recovery). Your subscriptions and watch history are local, but the content is not.
+> **TAS Score: S2/3 · D5/5** · A2 / T2
+> S2 not S3: content depends on YouTube's servers: if YouTube blocks your instance or changes API, content becomes unavailable (S2 Exit, S3 Recovery). Your subscriptions and watch history are local, but the content is not.
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -41,14 +41,14 @@ Media/privacy layer: sits between you and YouTube. Strips tracking, removes ads,
 - ✅ Stores subscriptions and history locally
 - ✅ Does not require Google account
 - ✅ Export subscriptions as OPML
-- ⚠️ Depends on YouTube as content source — no content without YouTube
+- ⚠️ Depends on YouTube as content source: no content without YouTube
 
 ## Philosophical Assessment (whose.world criteria)
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Stop instance, subscriptions stay in database. |
-| Exit                  | ⚠️ | Subscriptions exportable. But content is YouTube's — no local copies. |
+| Exit                  | ⚠️ | Subscriptions exportable. But content is YouTube's: no local copies. |
 | Recoverability        | ⚠️ | Instance is rebuildable. But YouTube can block your IP. |
 | Visibility            | ✅ | AGPL-3.0, fully auditable. |
 | External Dependencies | ⚠️ | Entirely dependent on YouTube for content. Privacy layer, not autonomy layer. |

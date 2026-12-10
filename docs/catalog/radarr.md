@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Radarr
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -78,7 +78,7 @@ services:
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| Manual downloads | — | Full control but no automation. |
+| Manual downloads | - | Full control but no automation. |
 | Plex | A1 / T0 | Has its own watchlist but cloud-dependent. |
 
 ---

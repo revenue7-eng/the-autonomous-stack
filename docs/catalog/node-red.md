@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Node-RED
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -36,11 +36,11 @@ Integration/automation layer: flow-based programming for event-driven applicatio
 
 ## Technical Autonomy
 
-- [x] Works without internet — flows execute locally; external integrations require internet. Since 4.1 the editor asks once whether to enable update notifications, which send anonymous usage data
-- [x] Stores data locally — flows stored as JSON files on disk
+- [x] Works without internet: flows execute locally; external integrations require internet. Since 4.1 the editor asks once whether to enable update notifications, which send anonymous usage data
+- [x] Stores data locally: flows stored as JSON files on disk
 - [x] Does not require external accounts
-- [x] Allows data export — flows are JSON files, fully portable between any Node-RED instance
-- [x] Provides offline updates — npm package or Docker image, updated manually
+- [x] Allows data export: flows are JSON files, fully portable between any Node-RED instance
+- [x] Provides offline updates: npm package or Docker image, updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -71,7 +71,7 @@ services:
     restart: unless-stopped
 ```
 
-Runs on ~128 MB RAM. Works on Raspberry Pi. No database required — flows stored as flat JSON files.
+Runs on ~128 MB RAM. Works on Raspberry Pi. No database required: flows stored as flat JSON files.
 
 ## Related Recipes
 

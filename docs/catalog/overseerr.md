@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Overseerr
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Media request and discovery tool. Family members browse movies and TV shows through a polished interface, click "request", and Overseerr sends the request to Radarr/Sonarr automatically. No one needs to know how the *arr stack works — they just ask for what they want to watch.
+Media request and discovery tool. Family members browse movies and TV shows through a polished interface, click "request", and Overseerr sends the request to Radarr/Sonarr automatically. No one needs to know how the *arr stack works: they just ask for what they want to watch.
 
 ## Architectural Role
 
@@ -48,7 +48,7 @@ Applications/media layer: the family-friendly frontend for the media stack. Hide
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Stop container, requests queue. Media still playable. |
 | Exit                  | ✅ | Request history in SQLite. Remove Overseerr, use Radarr/Sonarr directly. |
-| Recoverability        | ✅ | SQLite backup. Non-critical — media stack works without it. |
+| Recoverability        | ✅ | SQLite backup. Non-critical: media stack works without it. |
 | Visibility            | ✅ | MIT license. |
 | External Dependencies | ⚠️ | TMDB API for metadata. Works without it but loses discovery features. |
 
@@ -70,7 +70,7 @@ services:
 
 ## Related Recipes
 
-- [Media Server](../recipes/media-server.md) — add Overseerr for family-friendly requests
+- [Media Server](../recipes/media-server.md): add Overseerr for family-friendly requests
 
 ## Alternatives
 
@@ -78,7 +78,7 @@ services:
 |-------------|----------|-------|
 | Jellyseerr | A3 / T2 | Fork of Overseerr with native Jellyfin support. Recommended for Jellyfin users. |
 | Petio | A3 / T2 | Simpler request tool. Less maintained. |
-| Manual requests | — | Tell someone to add it in Radarr. Works but doesn't scale for families. |
+| Manual requests | - | Tell someone to add it in Radarr. Works but doesn't scale for families. |
 
 ---
 

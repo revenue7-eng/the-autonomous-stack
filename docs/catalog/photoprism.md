@@ -23,16 +23,16 @@ last_verified: "never"
 
 # PhotoPrism
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-AI-powered self-hosted photo management. Automatic tagging, face recognition, geo-mapping, duplicate detection. Works with your existing folder structure — original files are never modified.
+AI-powered self-hosted photo management. Automatic tagging, face recognition, geo-mapping, duplicate detection. Works with your existing folder structure: original files are never modified.
 
 ## Architectural Role
 
-Applications layer. Photo management and browsing. Pairs naturally with Immich (which focuses on mobile backup) — PhotoPrism is stronger on library organisation and search.
+Applications layer. Photo management and browsing. Pairs naturally with Immich (which focuses on mobile backup). PhotoPrism is stronger on library organisation and search.
 
 ## Technical Autonomy
 

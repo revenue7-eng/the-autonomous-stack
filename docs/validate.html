@@ -81,7 +81,7 @@ nav_order: 16
 
 <div class="val-hero">
   <h1>Can You Break the Model?</h1>
-  <div class="val-hook">We built a scoring system for infrastructure autonomy — how much you actually control your data. Not quality. Not security. Not usability. Just one thing: can you stop it, leave with your data, and roll back? Every rating is based on testable, yes/no criteria — not opinions. We think two people following the same checklist will arrive at the same score. <strong>Prove us wrong.</strong></div>
+  <div class="val-hook">We built a scoring system for infrastructure autonomy: how much you actually control your data. Not quality. Not security. Not usability. Just one thing: can you stop it, leave with your data, and roll back? Every rating is based on testable, yes/no criteria, not opinions. We think two people following the same checklist will arrive at the same score. <strong>Prove us wrong.</strong></div>
   <div class="val-sub">4 pilot assessments · 10 structural tests · 5 diagnostic checks · all open source</div>
 </div>
 
@@ -89,40 +89,40 @@ nav_order: 16
   <div class="val-challenge-title">The reproducibility test</div>
   <div class="val-challenge-text">
     Pick any technology. Evaluate it using our <a href="catalog/assessment-criteria.html" style="color:#1a73e8;">Assessment Criteria v1.2</a>. Compare your result with ours.<br><br>
-    <strong>If your score matches</strong> — the model works.<br>
-    <strong>If it doesn't</strong> — tell us where the criteria are ambiguous. That's more valuable than agreement.
+    <strong>If your score matches</strong>: the model works.<br>
+    <strong>If it doesn't</strong>: tell us where the criteria are ambiguous. That's more valuable than agreement.
   </div>
 </div>
 
-<div class="val-section">We went first — 4 pilot assessments</div>
+<div class="val-section">We went first: 4 pilot assessments</div>
 
 <div style="margin-bottom:12px;">
   <div class="val-pilot" style="cursor:default;">
     <div class="val-pilot-name">Syncthing</div>
-    <div class="val-pilot-score">S3/3 — D5/5 — A3/T2</div>
+    <div class="val-pilot-score">S3/3 · D5/5 · A3/T2</div>
     <div class="val-pilot-type">P2P file sync · no server, no account, no cloud</div>
     <span class="val-pilot-diff val-diff-clean">clean case</span>
   </div>
   <details class="val-details">
     <summary>Show assessment details</summary>
     <div class="val-details-body">
-      <div class="val-details-section">S1: Pause — <strong>Yes</strong></div>
-      <div class="val-test">1a. Stop process? → <strong>Yes</strong> — <code>docker stop</code> works cleanly</div>
-      <div class="val-test">1b. Data on disk? → <strong>Yes</strong> — ordinary files on filesystem, unchanged when stopped</div>
-      <div class="val-test">1c. Restart continues? → <strong>Yes</strong> — resumes sync, no re-registration</div>
+      <div class="val-details-section">S1: Pause: <strong>Yes</strong></div>
+      <div class="val-test">1a. Stop process? → <strong>Yes</strong>: <code>docker stop</code> works cleanly</div>
+      <div class="val-test">1b. Data on disk? → <strong>Yes</strong>: ordinary files on filesystem, unchanged when stopped</div>
+      <div class="val-test">1c. Restart continues? → <strong>Yes</strong>: resumes sync, no re-registration</div>
 
-      <div class="val-details-section">S2: Exit — <strong>Yes</strong></div>
-      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong> — files ARE your data, no export needed</div>
-      <div class="val-test">2b. All data included? → <strong>Yes</strong> — all files always on disk</div>
-      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong> — original file formats preserved</div>
-      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong> — any tool reads the files</div>
+      <div class="val-details-section">S2: Exit: <strong>Yes</strong></div>
+      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong>: files ARE your data, no export needed</div>
+      <div class="val-test">2b. All data included? → <strong>Yes</strong>: all files always on disk</div>
+      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong>: original file formats preserved</div>
+      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong>: any tool reads the files</div>
 
-      <div class="val-details-section">S3: Recoverability — <strong>Yes</strong></div>
-      <div class="val-test">3a. Backup possible? → <strong>Yes</strong> — regular files, any backup tool works</div>
-      <div class="val-test">3b. Restore works? → <strong>Yes</strong> — copy files back, reinstall, add folder</div>
-      <div class="val-test">3c. Same state? → <strong>Yes</strong> — all data restored</div>
+      <div class="val-details-section">S3: Recoverability: <strong>Yes</strong></div>
+      <div class="val-test">3a. Backup possible? → <strong>Yes</strong>: regular files, any backup tool works</div>
+      <div class="val-test">3b. Restore works? → <strong>Yes</strong>: copy files back, reinstall, add folder</div>
+      <div class="val-test">3c. Same state? → <strong>Yes</strong>: all data restored</div>
 
-      <div class="val-details-section">Transparency — <strong>T2</strong></div>
+      <div class="val-details-section">Transparency: <strong>T2</strong></div>
       <div class="val-test">Source: github.com/syncthing/syncthing · License: MPL-2.0 (OSI-approved)</div>
 
       <div class="val-details-section">Counterarguments</div>
@@ -137,30 +137,30 @@ nav_order: 16
 <div style="margin-bottom:12px;">
   <div class="val-pilot" style="cursor:default;">
     <div class="val-pilot-name">KeePass</div>
-    <div class="val-pilot-score">S3/3 — D5/5 — A3/T2</div>
+    <div class="val-pilot-score">S3/3 · D5/5 · A3/T2</div>
     <div class="val-pilot-type">Local password vault · one encrypted file, zero cloud</div>
     <span class="val-pilot-diff val-diff-clean">clean case</span>
   </div>
   <details class="val-details">
     <summary>Show assessment details</summary>
     <div class="val-details-body">
-      <div class="val-details-section">S1: Pause — <strong>Yes</strong></div>
-      <div class="val-test">1a. Stop process? → <strong>Yes</strong> — close application</div>
-      <div class="val-test">1b. Data on disk? → <strong>Yes</strong> — <code>.kdbx</code> file on disk, encrypted</div>
-      <div class="val-test">1c. Restart continues? → <strong>Yes</strong> — open app, open file, all entries present</div>
+      <div class="val-details-section">S1: Pause: <strong>Yes</strong></div>
+      <div class="val-test">1a. Stop process? → <strong>Yes</strong>: close application</div>
+      <div class="val-test">1b. Data on disk? → <strong>Yes</strong>: <code>.kdbx</code> file on disk, encrypted</div>
+      <div class="val-test">1c. Restart continues? → <strong>Yes</strong>: open app, open file, all entries present</div>
 
-      <div class="val-details-section">S2: Exit — <strong>Yes</strong></div>
-      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong> — CSV, XML, or copy .kdbx file</div>
-      <div class="val-test">2b. All data included? → <strong>Yes</strong> — all entries, groups, attachments, history</div>
-      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong> — .kdbx is open format with published spec</div>
-      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong> — KeePassXC, KeePassDX, KeeWeb, Bitwarden all read .kdbx</div>
+      <div class="val-details-section">S2: Exit: <strong>Yes</strong></div>
+      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong>: CSV, XML, or copy .kdbx file</div>
+      <div class="val-test">2b. All data included? → <strong>Yes</strong>: all entries, groups, attachments, history</div>
+      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong>: .kdbx is open format with published spec</div>
+      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong>. KeePassXC, KeePassDX, KeeWeb, Bitwarden all read .kdbx</div>
 
-      <div class="val-details-section">S3: Recoverability — <strong>Yes</strong></div>
-      <div class="val-test">3a. Backup possible? → <strong>Yes</strong> — single file, any backup tool. Auto .kdbx.bak on save</div>
-      <div class="val-test">3b. Restore works? → <strong>Yes</strong> — copy file back, open in KeePass</div>
-      <div class="val-test">3c. Same state? → <strong>Yes</strong> — file is self-contained</div>
+      <div class="val-details-section">S3: Recoverability: <strong>Yes</strong></div>
+      <div class="val-test">3a. Backup possible? → <strong>Yes</strong>: single file, any backup tool. Auto .kdbx.bak on save</div>
+      <div class="val-test">3b. Restore works? → <strong>Yes</strong>: copy file back, open in KeePass</div>
+      <div class="val-test">3c. Same state? → <strong>Yes</strong>: file is self-contained</div>
 
-      <div class="val-details-section">Transparency — <strong>T2</strong></div>
+      <div class="val-details-section">Transparency: <strong>T2</strong></div>
       <div class="val-test">Source: sourceforge.net/projects/keepass · License: GPL-2.0 (OSI-approved)</div>
 
       <div class="val-details-section">Counterarguments</div>
@@ -175,33 +175,33 @@ nav_order: 16
 <div style="margin-bottom:12px;">
   <div class="val-pilot" style="cursor:default;">
     <div class="val-pilot-name">Nextcloud</div>
-    <div class="val-pilot-score">S3/3 — D4/5 — A3/T2</div>
+    <div class="val-pilot-score">S3/3 · D4/5 · A3/T2</div>
     <div class="val-pilot-type">Self-hosted cloud platform · push notification server is the catch</div>
     <span class="val-pilot-diff val-diff-moderate">moderate</span>
   </div>
   <details class="val-details">
     <summary>Show assessment details</summary>
     <div class="val-details-body">
-      <div class="val-details-section">S1: Pause — <strong>Yes</strong></div>
-      <div class="val-test">1a. Stop process? → <strong>Yes</strong> — <code>docker stop nextcloud</code></div>
-      <div class="val-test">1b. Data on disk? → <strong>Yes</strong> — files in volume, database in PostgreSQL volume</div>
-      <div class="val-test">1c. Restart continues? → <strong>Yes</strong> — all files, calendar, contacts intact</div>
+      <div class="val-details-section">S1: Pause: <strong>Yes</strong></div>
+      <div class="val-test">1a. Stop process? → <strong>Yes</strong>: <code>docker stop nextcloud</code></div>
+      <div class="val-test">1b. Data on disk? → <strong>Yes</strong>: files in volume, database in PostgreSQL volume</div>
+      <div class="val-test">1c. Restart continues? → <strong>Yes</strong>: all files, calendar, contacts intact</div>
 
-      <div class="val-details-section">S2: Exit — <strong>Yes</strong></div>
-      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong> — files: copy volume. Calendar: CalDAV (.ics). Contacts: CardDAV (.vcf). DB: pg_dump</div>
-      <div class="val-test">2b. All data included? → <strong>Yes</strong> — files, calendar, contacts, notes, bookmarks</div>
-      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong> — iCalendar, vCard, standard files</div>
-      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong> — any CalDAV/CardDAV client</div>
+      <div class="val-details-section">S2: Exit: <strong>Yes</strong></div>
+      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong>: files: copy volume. Calendar: CalDAV (.ics). Contacts: CardDAV (.vcf). DB: pg_dump</div>
+      <div class="val-test">2b. All data included? → <strong>Yes</strong>: files, calendar, contacts, notes, bookmarks</div>
+      <div class="val-test">2c. Non-proprietary format? → <strong>Yes</strong>: iCalendar, vCard, standard files</div>
+      <div class="val-test">2d. Another tool can consume? → <strong>Yes</strong>: any CalDAV/CardDAV client</div>
 
-      <div class="val-details-section">S3: Recoverability — <strong>Yes</strong></div>
-      <div class="val-test">3a. Backup possible? → <strong>Yes</strong> — file volume + database dump, documented</div>
-      <div class="val-test">3b. Restore works? → <strong>Yes</strong> — restore volume + import DB → working instance</div>
-      <div class="val-test">3c. Same state? → <strong>Yes</strong> — all data restored, sessions regenerated (expected)</div>
+      <div class="val-details-section">S3: Recoverability: <strong>Yes</strong></div>
+      <div class="val-test">3a. Backup possible? → <strong>Yes</strong>: file volume + database dump, documented</div>
+      <div class="val-test">3b. Restore works? → <strong>Yes</strong>: restore volume + import DB → working instance</div>
+      <div class="val-test">3c. Same state? → <strong>Yes</strong>: all data restored, sessions regenerated (expected)</div>
 
-      <div class="val-details-section">Transparency — <strong>T2</strong></div>
+      <div class="val-details-section">Transparency: <strong>T2</strong></div>
       <div class="val-test">Source: github.com/nextcloud/server · License: AGPL-3.0 (OSI-approved)</div>
 
-      <div class="val-details-section">Diagnostic: D4/5 — one concern</div>
+      <div class="val-details-section">Diagnostic: D4/5: one concern</div>
       <div class="val-test"><strong>D3 Hidden cost ⚠️:</strong> Push notification server (<code>push-notifications.nextcloud.com</code>) routes through Nextcloud GmbH by default. Self-hosting the push proxy is possible but underdocumented.</div>
 
       <div class="val-details-section">Counterarguments</div>
@@ -217,37 +217,37 @@ nav_order: 16
 <div style="margin-bottom:12px;">
   <div class="val-pilot" style="cursor:default;">
     <div class="val-pilot-name">Signal</div>
-    <div class="val-pilot-score">S2/3 — D4/5 — A2/T2</div>
+    <div class="val-pilot-score">S2/3 · D4/5 · A2/T2</div>
     <div class="val-pilot-type">E2E messaging · proprietary backup format caps Exit at Partial → A2</div>
     <span class="val-pilot-diff val-diff-hard">borderline</span>
   </div>
   <details class="val-details">
-    <summary>Show assessment details — this is the interesting one</summary>
+    <summary>Show assessment details: this is the interesting one</summary>
     <div class="val-details-body">
-      <div class="val-details-section">S1: Pause — <strong>Yes</strong></div>
-      <div class="val-test">1a. Stop process? → <strong>Yes</strong> — close app, force-stop in Android</div>
-      <div class="val-test">1b. Data on disk? → <strong>Yes</strong> — local encrypted SQLite database</div>
-      <div class="val-test">1c. Restart continues? → <strong>Yes</strong> — all messages, contacts, settings intact</div>
+      <div class="val-details-section">S1: Pause: <strong>Yes</strong></div>
+      <div class="val-test">1a. Stop process? → <strong>Yes</strong>: close app, force-stop in Android</div>
+      <div class="val-test">1b. Data on disk? → <strong>Yes</strong>: local encrypted SQLite database</div>
+      <div class="val-test">1c. Restart continues? → <strong>Yes</strong>: all messages, contacts, settings intact</div>
 
-      <div class="val-details-section">S2: Exit — <strong class="val-highlight-partial">Partial-E1</strong> (proprietary format)</div>
-      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong> — Settings → Chats → Chat backups</div>
-      <div class="val-test">2b. All data included? → <strong>Yes</strong> — messages, media, group info</div>
-      <div class="val-test val-test-fail">2c. Non-proprietary format? → <strong>No</strong> — encrypted proprietary format, only Signal can read it</div>
-      <div class="val-test val-test-fail">2d. Another tool can consume? → <strong>No</strong> — no third-party parser exists</div>
+      <div class="val-details-section">S2: Exit: <strong class="val-highlight-partial">Partial-E1</strong> (proprietary format)</div>
+      <div class="val-test">2a. Export mechanism? → <strong>Yes</strong>. Settings → Chats → Chat backups</div>
+      <div class="val-test">2b. All data included? → <strong>Yes</strong>: messages, media, group info</div>
+      <div class="val-test val-test-fail">2c. Non-proprietary format? → <strong>No</strong>: encrypted proprietary format, only Signal can read it</div>
+      <div class="val-test val-test-fail">2d. Another tool can consume? → <strong>No</strong>: no third-party parser exists</div>
 
-      <div class="val-details-section">S3: Recoverability — <strong>Yes</strong></div>
-      <div class="val-test">3a. Backup possible? → <strong>Yes</strong> — built-in encrypted backup to local storage</div>
-      <div class="val-test">3b. Restore works? → <strong>Yes</strong> — new device, install Signal, restore from backup</div>
-      <div class="val-test">3c. Same state? → <strong>Yes</strong> — messages and media restored</div>
+      <div class="val-details-section">S3: Recoverability: <strong>Yes</strong></div>
+      <div class="val-test">3a. Backup possible? → <strong>Yes</strong>: built-in encrypted backup to local storage</div>
+      <div class="val-test">3b. Restore works? → <strong>Yes</strong>: new device, install Signal, restore from backup</div>
+      <div class="val-test">3c. Same state? → <strong>Yes</strong>: messages and media restored</div>
 
       <div class="val-details-section">Aggregation (mechanical, no overrides)</div>
       <div class="val-test">S1=Yes, S2=Partial-E1, S3=Yes → table lookup → <strong>A2</strong></div>
       <div class="val-test" style="color:#888;">Under v1.0 we rated this A3 with a judgment note. v1.1 removed overrides: Partial-E1 = A2, no exceptions. The model corrected itself.</div>
 
-      <div class="val-details-section">Transparency — <strong>T2</strong></div>
+      <div class="val-details-section">Transparency: <strong>T2</strong></div>
       <div class="val-test">Source: github.com/signalapp (client + server) · License: AGPL-3.0</div>
 
-      <div class="val-details-section">Diagnostic: D4/5 — one concern</div>
+      <div class="val-details-section">Diagnostic: D4/5: one concern</div>
       <div class="val-test"><strong>D3 Hidden cost ⚠️:</strong> Requires phone number for registration. Links identity to telecom infrastructure.</div>
 
       <div class="val-details-section">Counterarguments</div>
@@ -261,7 +261,7 @@ nav_order: 16
 </div>
 
 <div class="val-quote">
-  Signal went from A3 to A2 when we tightened the criteria in v1.1. That's the model working as intended — no sacred cows.
+  Signal went from A3 to A2 when we tightened the criteria in v1.1. That's the model working as intended: no sacred cows.
 </div>
 
 <div class="val-section">How to participate</div>
@@ -269,15 +269,15 @@ nav_order: 16
 <div class="val-steps">
   <div class="val-step">
     <div class="val-step-num">1</div>
-    <div class="val-step-text">Read the <a href="catalog/assessment-criteria.html">Assessment Criteria v1.2</a> — 10 structural tests, 5 diagnostic checks, all yes/no.</div>
+    <div class="val-step-text">Read the <a href="catalog/assessment-criteria.html">Assessment Criteria v1.2</a>: 10 structural tests, 5 diagnostic checks, all yes/no.</div>
   </div>
   <div class="val-step">
     <div class="val-step-num">2</div>
-    <div class="val-step-text">Pick a technology — from our <a href="catalog/">catalog</a> or any tool you use daily.</div>
+    <div class="val-step-text">Pick a technology: from our <a href="catalog/">catalog</a> or any tool you use daily.</div>
   </div>
   <div class="val-step">
     <div class="val-step-num">3</div>
-    <div class="val-step-text">Fill in the <a href="assessment-template.html">assessment template</a> — one table per criterion, evidence for each.</div>
+    <div class="val-step-text">Fill in the <a href="assessment-template.html">assessment template</a>: one table per criterion, evidence for each.</div>
   </div>
   <div class="val-step">
     <div class="val-step-num">4</div>
@@ -290,21 +290,21 @@ nav_order: 16
 <div class="val-criteria">
   <div class="val-criterion">
     <div class="val-crit-icon">✅</div>
-    <div class="val-crit-text"><strong>A-level and T-level match</strong> — criteria are clear enough to be reproducible. The model works.</div>
+    <div class="val-crit-text"><strong>A-level and T-level match</strong>: criteria are clear enough to be reproducible. The model works.</div>
   </div>
   <div class="val-criterion">
     <div class="val-crit-icon">⚠️</div>
-    <div class="val-crit-text"><strong>D-score within ±1</strong> — acceptable. Diagnostic questions involve more judgment than structural ones.</div>
+    <div class="val-crit-text"><strong>D-score within ±1</strong>: acceptable. Diagnostic questions involve more judgment than structural ones.</div>
   </div>
   <div class="val-criterion">
     <div class="val-crit-icon">❌</div>
-    <div class="val-crit-text"><strong>A or T differ</strong> — the most valuable outcome. It means the criteria have an ambiguity we need to fix. Your assessment shows us exactly where.</div>
+    <div class="val-crit-text"><strong>A or T differ</strong>: the most valuable outcome. It means the criteria have an ambiguity we need to fix. Your assessment shows us exactly where.</div>
   </div>
 </div>
 
 <div class="val-cta">
   <div class="val-cta-title">Every disagreement makes the model better.</div>
-  <div class="val-cta-sub">We will credit every independent assessment in the catalog — whether it agrees with ours or not.<br>The first external validations carry particular weight.</div>
+  <div class="val-cta-sub">We will credit every independent assessment in the catalog: whether it agrees with ours or not.<br>The first external validations carry particular weight.</div>
   <a href="https://github.com/revenue7-eng/the-autonomous-stack/issues/new?labels=independent-assessment&title=Independent%20assessment%3A%20%5Btechnology%20name%5D">Submit your assessment →</a>
 </div>
 

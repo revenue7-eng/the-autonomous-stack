@@ -23,8 +23,8 @@ nav_exclude: true
 
 # Google Gemini
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> _(S0: Pause ❌ — Google controls the service. Exit ❌ — no model export. Recoverability ❌ — no rollback.)_
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> _(S0: Pause ❌. Google controls the service. Exit ❌: no model export. Recoverability ❌: no rollback.)_
 > _(D1: Personalisation ⚠️ deep user profiling. Urgency ⚠️ ecosystem lock-in pressure. Hidden cost ⚠️ data feeds Google's ecosystem. Transparency fragility ⚠️ proprietary.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -36,7 +36,7 @@ Cloud-based AI by Google. Gemini models accessible via API, web interface (gemin
 
 ## Why it's in the catalog
 
-Gemini is one of the most widely available AI services through Google integration. Including it shows the autonomy gap — especially notable because Google also publishes Gemma (open-weight, A3/T2). Same company, radically different autonomy.
+Gemini is one of the most widely available AI services through Google integration. Including it shows the autonomy gap: especially notable because Google also publishes Gemma (open-weight, A3/T2). Same company, radically different autonomy.
 
 ## Architectural Role
 
@@ -44,11 +44,11 @@ Cloud-hosted compute/inference. All processing on Google infrastructure. Deep in
 
 ## Technical Autonomy
 
-- [ ] Works without internet — **no**
-- [ ] Stores data locally — **no**
-- [x] Does not require external accounts — **requires Google account**
-- [ ] Allows data export — **limited conversation export**
-- [ ] Provides offline updates — **no**
+- [ ] Works without internet: **no**
+- [ ] Stores data locally: **no**
+- [x] Does not require external accounts: **requires Google account**
+- [ ] Allows data export: **limited conversation export**
+- [ ] Provides offline updates: **no**
 
 ## Philosophical Assessment (whose.world criteria)
 

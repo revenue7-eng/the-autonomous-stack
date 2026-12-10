@@ -23,7 +23,7 @@ last_verified: "never"
 
 # RustDesk
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause, External Dependencies.
 
 ## Brief Description
@@ -47,7 +47,7 @@ Remote access layer: peer-to-peer remote desktop with optional self-hosted relay
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Stop the server, direct connections still work on LAN. |
-| Exit                  | ✅ | Nothing to migrate — clients connect to any RustDesk server. |
+| Exit                  | ✅ | Nothing to migrate: clients connect to any RustDesk server. |
 | Recoverability        | ✅ | Server is stateless. Redeploy in minutes. |
 | Visibility            | ✅ | AGPL-3.0, fully auditable. Written in Rust. |
 | External Dependencies | ✅ | Fully self-hosted. No cloud dependency. |

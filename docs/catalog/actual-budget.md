@@ -23,16 +23,16 @@ last_verified: "never"
 
 # Actual Budget
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Local-first personal finance and budgeting app. Envelope budgeting methodology with bank sync support, reports, and rule-based transaction management. Data stored locally as SQLite — syncs across devices through a lightweight server. Originally commercial, now fully open source.
+Local-first personal finance and budgeting app. Envelope budgeting methodology with bank sync support, reports, and rule-based transaction management. Data stored locally as SQLite: syncs across devices through a lightweight server. Originally commercial, now fully open source.
 
 ## Architectural Role
 
-Applications layer: replaces YNAB, Mint, and other cloud-based budgeting services. Financial data stays on your hardware. The server is optional — only needed for multi-device sync.
+Applications layer: replaces YNAB, Mint, and other cloud-based budgeting services. Financial data stays on your hardware. The server is optional, only needed for multi-device sync.
 
 ## Technical Autonomy
 
@@ -68,7 +68,7 @@ services:
 
 ## Related Recipes
 
-- [Family Cloud](../recipes/family-cloud.md) — add Actual for family finance management
+- [Family Cloud](../recipes/family-cloud.md): add Actual for family finance management
 
 ## Alternatives
 

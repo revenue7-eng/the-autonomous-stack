@@ -23,23 +23,23 @@ nav_exclude: true
 
 # llama.cpp
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-C/C++ inference engine for large language models. The foundational project that made local LLM inference practical on consumer hardware — CPU, Apple Silicon, NVIDIA, AMD, and Intel GPUs. No cloud, no API keys, no external dependencies.
+C/C++ inference engine for large language models. The foundational project that made local LLM inference practical on consumer hardware: CPU, Apple Silicon, NVIDIA, AMD, and Intel GPUs. No cloud, no API keys, no external dependencies.
 
 ## Architectural Role
 
-Compute/inference layer: the lowest-level runtime for local LLM inference. Ollama, LM Studio, GPT4All, and most local AI tools are built on top of llama.cpp. Introduced the GGUF format — now the industry standard for local model distribution.
+Compute/inference layer: the lowest-level runtime for local LLM inference. Ollama, LM Studio, GPT4All, and most local AI tools are built on top of llama.cpp. Introduced the GGUF format: now the industry standard for local model distribution.
 
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts
-- [x] Allows data export — models are standard GGUF files
+- [x] Allows data export: models are standard GGUF files
 - [x] Compiles from source with no external dependencies
 
 ## Philosophical Assessment (whose.world criteria)
@@ -68,7 +68,7 @@ cd llama.cpp && cmake -B build && cmake --build build --config Release
 
 ## Related Recipes
 
-- [Developer Workstation](../recipes/developer-workstation.md) — local AI coding assistant
+- [Developer Workstation](../recipes/developer-workstation.md): local AI coding assistant
 
 ## Alternatives
 

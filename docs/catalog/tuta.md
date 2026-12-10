@@ -23,21 +23,21 @@ last_verified: "2026-12-10"
 
 # Tuta (Tutanota)
 
-> **TAS Score: S0/3 — D4/5 · A0 / T1**
-> _(S0: cloud-only, no self-hosting. T1 not T2: client is GPL-3.0 open source but server is closed — partial transparency. D4 not D5: no IMAP, POP3 or SMTP on any plan, so mail is used only through Tuta's own clients and protocol (D3 Hidden cost: lock-in via protocol). Tuta's stated reason is end-to-end encryption; the indicator counts the effect. Tuta states it uses no analytics tools.)_
+> **TAS Score: S0/3 · D4/5 · A0 / T1**
+> _(S0: cloud-only, no self-hosting. T1 not T2: client is GPL-3.0 open source but server is closed: partial transparency. D4 not D5: no IMAP, POP3 or SMTP on any plan, so mail is used only through Tuta's own clients and protocol (D3 Hidden cost: lock-in via protocol). Tuta's stated reason is end-to-end encryption; the indicator counts the effect. Tuta states it uses no analytics tools.)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
 
-Tuta is a privacy-focused encrypted email service. Like Proton Mail, it is included to distinguish privacy from autonomy — open-source clients do not make a cloud service self-hostable.
+Tuta is a privacy-focused encrypted email service. Like Proton Mail, it is included to distinguish privacy from autonomy: open-source clients do not make a cloud service self-hostable.
 
 ## Brief Description
 
-End-to-end encrypted email and calendar. Client apps are GPL-3.0 open source — you can audit what runs on your device. The server is closed source. No IMAP/SMTP support — proprietary protocol only. No self-hosting option.
+End-to-end encrypted email and calendar. Client apps are GPL-3.0 open source: you can audit what runs on your device. The server is closed source. No IMAP/SMTP support: proprietary protocol only. No self-hosting option.
 
 ## Architectural Role
 
-Cannot be self-hosted. All mail stored on Tuta's servers in Germany. The open-source client is a meaningful transparency signal — but the server controls delivery and storage.
+Cannot be self-hosted. All mail stored on Tuta's servers in Germany. The open-source client is a meaningful transparency signal, but the server controls delivery and storage.
 
 ## Technical Autonomy
 

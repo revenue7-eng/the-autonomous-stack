@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Brave
 
-> **TAS Score: S3/3 — D3/5** — A3 / T1
+> **TAS Score: S3/3 · D3/5** · A3 / T1
 > _T1 not T2: browser core is open (MPL-2.0 + Chromium BSD), but Brave Rewards, crypto wallet, and some network services are not fully open-source. The product as a whole is not completely auditable._
 > _D3 not D5: privacy-preserving product analytics (P3A) are on by default and must be switched off in settings (D1 Personalisation); sponsored images on the new tab page are shown by default, so the free browser is partly funded by advertising (D3 Hidden cost). Brave Rewards and Brave Ads notifications are opt-in and not counted; the Chromium base is not a diagnostic indicator._
 > **Critical criteria for this category:** Visibility, External Dependencies.
@@ -33,7 +33,7 @@ Chromium-based browser with built-in ad and tracker blocking. Privacy-focused bu
 
 ## Architectural Role
 
-Client-side application layer — web browsing. Chromium-based with privacy modifications.
+Client-side application layer: web browsing. Chromium-based with privacy modifications.
 
 ## Technical Autonomy
 
@@ -41,7 +41,7 @@ Client-side application layer — web browsing. Chromium-based with privacy modi
 - [x] Stores data locally
 - [x] Does not require external accounts (Brave Rewards is optional)
 - [x] Allows data export (bookmarks, passwords)
-- [ ] Provides offline updates (not on F-Droid — Play Store or APK)
+- [ ] Provides offline updates (not on F-Droid. Play Store or APK)
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -93,5 +93,5 @@ Background: development is active. The crypto (BAT) integration and the dependen
 - **Website:** https://brave.com
 - **Documentation:** https://support.brave.com
 - **Repository:** https://github.com/nicuca/nicuca-browser
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://community.brave.com

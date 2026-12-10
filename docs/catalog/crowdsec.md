@@ -23,8 +23,8 @@ last_verified: "never"
 
 # CrowdSec
 
-> **TAS Score: S2/3 — D5/5** — A2 / T2
-> S2 not S3: fully autonomous local detection is possible, but the core value proposition — the crowdsourced IP reputation blocklist — requires internet connectivity and sharing data with CrowdSec's central API (S3 Recovery).
+> **TAS Score: S2/3 · D5/5** · A2 / T2
+> S2 not S3: fully autonomous local detection is possible, but the core value proposition (the crowdsourced IP reputation blocklist) requires internet connectivity and sharing data with CrowdSec's central API (S3 Recovery).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 
@@ -34,7 +34,7 @@ Open-source intrusion detection and prevention system with crowdsourced threat i
 
 ## Architectural Role
 
-Security layer: sits alongside your services, reading their logs to detect attacks. Remediation components (bouncers) block threats at various levels — firewall, reverse proxy, or application. The optional cloud API provides a shared blocklist of known malicious IPs.
+Security layer: sits alongside your services, reading their logs to detect attacks. Remediation components (bouncers) block threats at various levels: firewall, reverse proxy, or application. The optional cloud API provides a shared blocklist of known malicious IPs.
 
 ## Technical Autonomy
 
@@ -49,7 +49,7 @@ Security layer: sits alongside your services, reading their logs to detect attac
 | Criterion             | Status  | Comments |
 | --------------------- | ------- | -------- |
 | Pause                 | Yes     | Service can be stopped. Existing firewall rules persist until manually cleared. |
-| Exit                  | Partial | Local detection rules are portable YAML. But the crowdsourced blocklist is proprietary — leaving CrowdSec means losing shared intelligence. |
+| Exit                  | Partial | Local detection rules are portable YAML. But the crowdsourced blocklist is proprietary: leaving CrowdSec means losing shared intelligence. |
 | Recoverability        | Yes     | Configuration and local decisions can be backed up. |
 | Visibility            | Yes     | Security Engine is MIT licensed, fully auditable. Scenarios on Hub are MIT. |
 | External Dependencies | Partial | Local detection is fully autonomous. Crowdsourced blocklist and Console require CrowdSec's cloud infrastructure. |
@@ -75,10 +75,10 @@ services:
 
 ## Alternatives
 
-* Fail2Ban — predecessor, Python-based, simpler but slower and less scalable
-* OSSEC / Wazuh — full HIDS with log analysis, more complex
-* Suricata — network-level IDS/IPS, different approach (packet inspection vs log analysis)
-* pfSense / OPNsense — firewall-based IDS via Suricata/Snort integration
+* Fail2Ban: predecessor, Python-based, simpler but slower and less scalable
+* OSSEC / Wazuh: full HIDS with log analysis, more complex
+* Suricata: network-level IDS/IPS, different approach (packet inspection vs log analysis)
+* pfSense / OPNsense: firewall-based IDS via Suricata/Snort integration
 
 ---
 
@@ -96,7 +96,7 @@ Background: the Security Engine is MIT, and local detection and blocking are ful
 |--------|--------|----------|
 | License | ➖ | MIT for Security Engine and Hub scenarios; unchanged. |
 | Feature gating | ➖ | Premium blocklists, advanced Console features, and priority support behind paid plans. |
-| Self-hosting | ➖ | Engine is fully self-hostable. But full value requires CAPI connection — by design. |
+| Self-hosting | ➖ | Engine is fully self-hostable. But full value requires CAPI connection: by design. |
 | Governance | ➖ | Corporate-controlled; open source contributions accepted but roadmap is commercial. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing

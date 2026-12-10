@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Prowlarr
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Indexer manager for the *arr stack. Centralizes indexer configuration — add your Usenet and torrent indexers once in Prowlarr, and it syncs to Radarr, Sonarr, and other *arr applications automatically. Replaces Jackett with native *arr integration.
+Indexer manager for the *arr stack. Centralizes indexer configuration: add your Usenet and torrent indexers once in Prowlarr, and it syncs to Radarr, Sonarr, and other *arr applications automatically. Replaces Jackett with native *arr integration.
 
 ## Architectural Role
 
@@ -76,7 +76,7 @@ services:
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| Jackett | A3 / T2 | Older indexer proxy. No native *arr sync — uses Torznab/Newznab API. |
+| Jackett | A3 / T2 | Older indexer proxy. No native *arr sync: uses Torznab/Newznab API. |
 
 ---
 

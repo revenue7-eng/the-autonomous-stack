@@ -23,8 +23,8 @@ nav_exclude: true
 
 # Midjourney
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> _(S0: Pause ❌ — subscription service. Exit ❌ — no model export, generated images have usage restrictions. Recoverability ❌ — no rollback.)_
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> _(S0: Pause ❌: subscription service. Exit ❌: no model export, generated images have usage restrictions. Recoverability ❌: no rollback.)_
 > _(D1: Personalisation ⚠️ builds style profiles. Urgency ⚠️ subscription pressure, limited free generations. Hidden cost ⚠️ content used for training. Transparency fragility ⚠️ proprietary model.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -42,11 +42,11 @@ Cloud-hosted compute/inference: image generation. All processing on Midjourney s
 
 ## Technical Autonomy
 
-- [ ] Works without internet — **no**
-- [ ] Stores data locally — **no, images on Midjourney servers**
-- [x] Does not require external accounts — **requires Midjourney account**
-- [ ] Allows data export — **can download generated images, cannot export model**
-- [ ] Provides offline updates — **no**
+- [ ] Works without internet: **no**
+- [ ] Stores data locally: **no, images on Midjourney servers**
+- [x] Does not require external accounts: **requires Midjourney account**
+- [ ] Allows data export: **can download generated images, cannot export model**
+- [ ] Provides offline updates: **no**
 
 ## Philosophical Assessment (whose.world criteria)
 

@@ -23,14 +23,14 @@ last_verified: "never"
 
 # Authentik
 
-> **TAS Score: S3/3 -- D4/5** -- A3 / T2
+> **TAS Score: S3/3 · D4/5** · A3 / T2
 > D4 (not D5): anonymous startup analytics are sent to Authentik Security by default and must be explicitly disabled (D1 Personalisation).
 > **Critical criteria for this category:** Pause, Recoverability.
 
 
 ## Brief Description
 
-Open-source identity provider focused on flexibility and security. Supports SSO, MFA, LDAP, OAuth2, OIDC, and more — all without external dependencies.
+Open-source identity provider focused on flexibility and security. Supports SSO, MFA, LDAP, OAuth2, OIDC, and more: all without external dependencies.
 
 ## Architectural Role
 
@@ -124,14 +124,14 @@ services:
 
 **Direction: stable**
 
-Authentik uses a dual-license model: MIT for the core, and a separate enterprise license for advanced features (RBAC, support SLAs). The split is clean — enterprise features are additive, not replacements for community functionality. The project is actively developed and self-hosting is a first-class use case.
+Authentik uses a dual-license model: MIT for the core, and a separate enterprise license for advanced features (RBAC, support SLAs). The split is clean: enterprise features are additive, not replacements for community functionality. The project is actively developed and self-hosting is a first-class use case.
 
 **Signal assessment:**
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | MIT for core; enterprise license for additive features only. |
-| Feature gating | ➖ | Enterprise tier adds features on top — does not remove community functionality. |
+| Feature gating | ➖ | Enterprise tier adds features on top: does not remove community functionality. |
 | Self-hosting | ➖ | Self-hosting is the primary deployment model; documentation is thorough. |
 | Governance | ➖ | Maintained by Authentik Security Inc.; community PRs accepted actively. |
 

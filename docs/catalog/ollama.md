@@ -23,24 +23,24 @@ last_verified: "never"
 
 # Ollama
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: model downloads require internet and come from Ollama's registry — no built-in way to verify model integrity or provenance beyond SHA checksums (D3 Hidden cost). Once downloaded, models run fully offline.
+> **TAS Score: S3/3 · D4/5** · A3 / T2
+> D4 not D5: model downloads require internet and come from Ollama's registry: no built-in way to verify model integrity or provenance beyond SHA checksums (D3 Hidden cost). Once downloaded, models run fully offline.
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Local large language model runtime. Run Llama, Mistral, Gemma, Phi, and dozens of other open-weight models on your own hardware. Provides an OpenAI-compatible API server. Ollama is not a model — it is the engine that downloads, manages, and serves models locally. No cloud, no API keys, no data leaves your machine.
+Local large language model runtime. Run Llama, Mistral, Gemma, Phi, and dozens of other open-weight models on your own hardware. Provides an OpenAI-compatible API server. Ollama is not a model: it is the engine that downloads, manages, and serves models locally. No cloud, no API keys, no data leaves your machine.
 
 ## Architectural Role
 
-Compute/inference layer: runtime for local LLM inference. Like Docker is to containers, Ollama is to language models — it manages downloads, versioning, and serving. Replaces cloud LLM API dependencies (ChatGPT, Claude API, Gemini) for tasks where data privacy matters or internet is unavailable. Provides a REST API compatible with the OpenAI format.
+Compute/inference layer: runtime for local LLM inference. Like Docker is to containers, Ollama is to language models: it manages downloads, versioning, and serving. Replaces cloud LLM API dependencies (ChatGPT, Claude API, Gemini) for tasks where data privacy matters or internet is unavailable. Provides a REST API compatible with the OpenAI format.
 
 ## Technical Autonomy
 
 - ✅ Works without internet (after model download)
 - ✅ Stores all data locally (models + conversations)
 - ✅ Does not require external accounts
-- ✅ Models are downloadable files — portable to any machine
+- ✅ Models are downloadable files: portable to any machine
 - ⚠️ Initial model download from ollama.com registry (one-time)
 
 ## The registry problem
@@ -54,9 +54,9 @@ The Ollama runtime is autonomous. Its default model registry is not. Same distin
 | ollama.com registry | A0 | T0 | Centralized default registry, proprietary. Provenance not verifiable beyond SHA checksums |
 | Models (GGUF) | A3 | T2 | Standard GGUF files. Portable to llama.cpp or any compatible runtime |
 
-When you run `ollama pull`, the runtime is A3 but the default model source is A0. Same as Docker: the dependency didn't disappear — it moved.
+When you run `ollama pull`, the runtime is A3 but the default model source is A0. Same as Docker: the dependency didn't disappear: it moved.
 
-**Mitigation:** Import from HuggingFace, build from a local GGUF with `ollama create`, or point Ollama at a self-hosted/mirror registry. Pull once, keep the file — this moves model distribution from A0 to A3.
+**Mitigation:** Import from HuggingFace, build from a local GGUF with `ollama create`, or point Ollama at a self-hosted/mirror registry. Pull once, keep the file: this moves model distribution from A0 to A3.
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -97,7 +97,7 @@ services:
 
 ## Related Recipes
 
-- [Developer Workstation](../recipes/developer-workstation.md) — local AI coding assistant
+- [Developer Workstation](../recipes/developer-workstation.md): local AI coding assistant
 
 ## Alternatives
 

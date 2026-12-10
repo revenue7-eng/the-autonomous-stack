@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # AntennaPod
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Open-source podcast player for Android. No tracking, no account, no ads. Subscri
 
 ## Architectural Role
 
-Client-side application layer — podcast playback. Uses standard RSS/Atom feeds. No proprietary backend.
+Client-side application layer: podcast playback. Uses standard RSS/Atom feeds. No proprietary backend.
 
 ## Technical Autonomy
 
@@ -86,5 +86,5 @@ Mature project. Active community. Regular releases. Well-established in the F-Dr
 - **Website:** https://antennapod.org
 - **Documentation:** https://antennapod.org/documentation
 - **Repository:** https://github.com/AntennaPod/AntennaPod
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://forum.antennapod.org

@@ -23,7 +23,7 @@ last_verified: "never"
 
 # OpenVPN
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -70,7 +70,7 @@ services:
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| [WireGuard](wireguard.md) | A3 / T2 | Faster, simpler, kernel-level — preferred for new deployments |
+| [WireGuard](wireguard.md) | A3 / T2 | Faster, simpler, kernel-level: preferred for new deployments |
 | [Tailscale](tailscale.md) | A2 / T1 | Easier setup, proprietary coordination server |
 | [Headscale](headscale.md) | A3 / T2 | Self-hosted Tailscale coordination server |
 
@@ -80,7 +80,7 @@ services:
 
 **Direction: stable**
 
-OpenVPN protocol and the open-source implementation have been stable since 2001 with no license changes. However, OpenVPN Inc. is increasingly focused on CloudConnexa, their SaaS VPN product. The community edition receives less attention than the commercial products. For new deployments, WireGuard is generally preferred — simpler, faster, and with stronger governance.
+OpenVPN protocol and the open-source implementation have been stable since 2001 with no license changes. However, OpenVPN Inc. is increasingly focused on CloudConnexa, their SaaS VPN product. The community edition receives less attention than the commercial products. For new deployments, WireGuard is generally preferred: simpler, faster, and with stronger governance.
 
 **Signal assessment:**
 

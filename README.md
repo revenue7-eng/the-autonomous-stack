@@ -1,16 +1,16 @@
 # The Autonomous Stack (TAS)
 
-**A simple, reproducible score for one specific question — how much you actually control your data and infrastructure.**
+**A simple, reproducible score for one specific question: how much you actually control your data and infrastructure.**
 
-Not security, not quality, not compliance — autonomy. A formal checklist, not an expert opinion.
+Not security, not quality, not compliance: autonomy. A formal checklist, not an expert opinion.
 
-Three yes/no questions — can you stop it? can you leave with your data? can you roll back? — determine your Autonomy Level (A0–A3). A separate check on source code openness determines Transparency (T0–T2). Five more questions reveal what the score doesn't show.
+Three yes/no questions: can you stop it? can you leave with your data? can you roll back?: determine your Autonomy Level (A0–A3). A separate check on source code openness determines Transparency (T0–T2). Five more questions reveal what the score doesn't show.
 
 ---
 
 ## The test
 
-Three structural questions — can you control it?
+Three structural questions: can you control it?
 
 | # | Question | What it tests |
 |---|----------|---------------|
@@ -18,7 +18,7 @@ Three structural questions — can you control it?
 | 2 | **Exit** | Can you leave and take all your data? |
 | 3 | **Recover** | If something breaks, can you go back? |
 
-If all three are "yes" — you're in control. If not — you know exactly where the dependency is.
+If all three are "yes": you're in control. If not: you know exactly where the dependency is.
 
 Five more diagnostic questions reveal what's pulling at you: personalisation, urgency, hidden costs, transparency fragility, and trajectory.
 
@@ -28,21 +28,21 @@ Five more diagnostic questions reveal what's pulling at you: personalisation, ur
 
 ## What's inside
 
-**[Recommended Stack](https://revenue7-eng.github.io/the-autonomous-stack/docs/recommended-stack.html)** — one recommendation per need. VPN, passwords, photos, email, monitoring — 27 best-in-class picks, all A3/T2.
+**[Recommended Stack](https://revenue7-eng.github.io/the-autonomous-stack/docs/recommended-stack.html)**: one recommendation per need. VPN, passwords, photos, email, monitoring: 27 best-in-class picks, all A3/T2.
 
-**[Technology Catalog](https://revenue7-eng.github.io/the-autonomous-stack/docs/catalog/)** — 151 technologies evaluated on two axes: Autonomy (A0–A3) and Transparency (T0–T2). Includes both autonomous alternatives and the mainstream services they replace.
+**[Technology Catalog](https://revenue7-eng.github.io/the-autonomous-stack/docs/catalog/)**: 151 technologies evaluated on two axes: Autonomy (A0–A3) and Transparency (T0–T2). Includes both autonomous alternatives and the mainstream services they replace.
 
-**[Recipes](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/)** — six deployment guides:
-- [Minimal Autonomous Server](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/minimal-server.html) — the foundation
-- [Family Cloud](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/family-cloud.html) — replace Google Photos + Drive + passwords
-- [Monitoring Stack](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/monitoring-stack.html) — Prometheus + Grafana + Loki + Uptime Kuma
-- [Communication Server](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/communication-server.html) — self-hosted email + Matrix messaging
+**[Recipes](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/)**: six deployment guides:
+- [Minimal Autonomous Server](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/minimal-server.html): the foundation
+- [Family Cloud](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/family-cloud.html): replace Google Photos + Drive + passwords
+- [Monitoring Stack](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/monitoring-stack.html). Prometheus + Grafana + Loki + Uptime Kuma
+- [Communication Server](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/communication-server.html): self-hosted email + Matrix messaging
 - [Privacy-First Homelab](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/privacy-first-homelab.html)
 - [Developer Workstation](https://revenue7-eng.github.io/the-autonomous-stack/docs/recipes/developer-workstation.html)
 
-**[Dependency Graph](https://revenue7-eng.github.io/the-autonomous-stack/docs/dependency-graph.html)** — interactive map of how 151 technologies depend on each other.
+**[Dependency Graph](https://revenue7-eng.github.io/the-autonomous-stack/docs/dependency-graph.html)**: interactive map of how 151 technologies depend on each other.
 
-**[Autonomy Map](https://revenue7-eng.github.io/the-autonomous-stack/docs/autonomy-map.html)** — star chart: every technology plotted by autonomy × transparency.
+**[Autonomy Map](https://revenue7-eng.github.io/the-autonomous-stack/docs/autonomy-map.html)**: star chart: every technology plotted by autonomy × transparency.
 
 ---
 
@@ -100,7 +100,7 @@ TAS evaluates itself: **A2/T2**. Code and content are fully open (MIT + CC BY-SA
 
 ## Contributing
 
-**[Card Builder](https://revenue7-eng.github.io/the-autonomous-stack/docs/card-builder.html)** — create a technology card in your browser. No GitHub account needed.
+**[Card Builder](https://revenue7-eng.github.io/the-autonomous-stack/docs/card-builder.html)**: create a technology card in your browser. No GitHub account needed.
 
 For code contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).
 

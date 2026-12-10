@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Aurora Store
 
-> **TAS Score: S3/3 — D3/5** — A3 / T2
+> **TAS Score: S3/3 · D3/5** · A3 / T2
 > _D3 not D5: depends on Google Play infrastructure for app delivery (D4 Transparency fragility). Anonymous accounts shared and may break (D3 Hidden cost)._
 > **Critical criteria for this category:** External Dependencies, Visibility.
 
@@ -32,7 +32,7 @@ Open-source client for Google Play Store. Download apps without a Google account
 
 ## Architectural Role
 
-Application distribution layer — mobile. Bridge between Google Play ecosystem and de-Googled devices.
+Application distribution layer: mobile. Bridge between Google Play ecosystem and de-Googled devices.
 
 ## Technical Autonomy
 
@@ -78,7 +78,7 @@ Active development. Anonymous login may break periodically due to Google's anti-
 |--------|--------|----------|
 | License | ➖ | GPL-3.0, unchanged. |
 | Feature gating | ➖ | All features free. |
-| Self-hosting | ➖ | Client app — nothing to host. |
+| Self-hosting | ➖ | Client app, nothing to host. |
 | Governance | ➖ | Small team. Community contributions. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
@@ -88,5 +88,5 @@ Active development. Anonymous login may break periodically due to Google's anti-
 - **Website:** https://auroraoss.com
 - **Documentation:** https://gitlab.com/AuroraOSS/AuroraStore/-/wikis/home
 - **Repository:** https://gitlab.com/AuroraOSS/AuroraStore
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://t.me/AuroraSupport

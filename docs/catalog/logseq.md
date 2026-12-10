@@ -23,17 +23,17 @@ last_verified: "never"
 
 # Logseq
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> **TAS Score: S3/3 · D4/5 · A3 / T2**
 > _(D4 not D5: community split over direction creates migration uncertainty (D3 Hidden cost). The closed sync backend of the DB version is recorded in the trajectory signals as neutral, so it does not count in D5.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Local-first outliner and knowledge graph. Bidirectional links, Markdown files, graph visualization. No server required — works entirely on local files. Strong community plugin ecosystem.
+Local-first outliner and knowledge graph. Bidirectional links, Markdown files, graph visualization. No server required: works entirely on local files. Strong community plugin ecosystem.
 
 ## Architectural Role
 
-Applications layer. Personal knowledge management with graph structure. Fully local — no Docker, no server. Files stored as plain Markdown/EDN — readable without Logseq itself.
+Applications layer. Personal knowledge management with graph structure. Fully local: no Docker, no server. Files stored as plain Markdown/EDN: readable without Logseq itself.
 
 ## Technical Autonomy
 
@@ -47,7 +47,7 @@ Applications layer. Personal knowledge management with graph structure. Fully lo
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
-| Pause                 | ✅     | Desktop app — no server, stop anytime |
+| Pause                 | ✅     | Desktop app: no server, stop anytime |
 | Exit                  | ✅     | Plain Markdown files on disk; readable without Logseq |
 | Recoverability        | ✅     | Files are the backup; standard filesystem backup applies |
 | Visibility            | ✅     | AGPL-3.0, fully auditable |
@@ -86,5 +86,5 @@ Background: in 2023 and 2024 Logseq announced a DB version that stores notes in 
 - **Website:** https://logseq.com
 - **Documentation:** https://docs.logseq.com
 - **Repository:** https://github.com/logseq/logseq
-- **Docker image:** — (desktop app only)
+- **Docker image:** none (desktop app only)
 - **Community:** https://discuss.logseq.com

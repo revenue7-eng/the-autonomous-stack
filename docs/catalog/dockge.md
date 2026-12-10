@@ -23,23 +23,23 @@ last_verified: "never"
 
 # Dockge
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
 
-Simple, reactive Docker Compose manager with a web UI. Create, edit, start, stop, and monitor docker-compose stacks from your browser. Built by the creator of Uptime Kuma. Unlike Portainer, Dockge works directly with your `docker-compose.yml` files — no abstraction layer, no lock-in.
+Simple, reactive Docker Compose manager with a web UI. Create, edit, start, stop, and monitor docker-compose stacks from your browser. Built by the creator of Uptime Kuma. Unlike Portainer, Dockge works directly with your `docker-compose.yml` files: no abstraction layer, no lock-in.
 
 ## Architectural Role
 
-Compute/management layer: web UI for managing Docker Compose stacks. Does not replace Docker — sits on top of it. Your compose files remain standard YAML on disk, editable by hand or by Dockge interchangeably.
+Compute/management layer: web UI for managing Docker Compose stacks. Does not replace Docker: sits on top of it. Your compose files remain standard YAML on disk, editable by hand or by Dockge interchangeably.
 
 ## Technical Autonomy
 
 - ✅ Works without internet
 - ✅ Stores data locally (compose files on disk)
 - ✅ Does not require external accounts
-- ✅ No lock-in — compose files are standard YAML, usable without Dockge
+- ✅ No lock-in: compose files are standard YAML, usable without Dockge
 - ✅ Remove Dockge, stacks continue running
 
 ## Philosophical Assessment (whose.world criteria)
@@ -72,7 +72,7 @@ services:
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — manage your stack with a UI
+- [Minimal Autonomous Server](../recipes/minimal-server.md): manage your stack with a UI
 
 ## Alternatives
 
@@ -81,7 +81,7 @@ services:
 | [Portainer](portainer.md) | A3 / T2 | More features, more complex. Has its own abstraction layer. |
 | Yacht | A3 / T2 | Lightweight container management. Less maintained. |
 | Lazy Docker | A3 / T2 | Terminal UI, not web. For CLI users. |
-| docker compose CLI | — | Direct command line. Full control, no UI. |
+| docker compose CLI | - | Direct command line. Full control, no UI. |
 
 ---
 

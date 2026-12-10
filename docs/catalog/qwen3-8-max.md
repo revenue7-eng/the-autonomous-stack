@@ -23,7 +23,7 @@ nav_exclude: true
 
 # Qwen3.8-Max (open weights)
 
-> **TAS Score: S3/3 — D5/5** — A3 / T1
+> **TAS Score: S3/3 · D5/5** · A3 / T1
 > _(T1 not T2: the Qwen3.8-Max License adds an attribution trigger and a separate-license trigger, neither of which is OSI-approved. Weights are downloadable and self-hostable, so autonomy stays A3; only license transparency drops.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 

@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Stalwart
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-All-in-one mail and collaboration server written in Rust. Supports JMAP, IMAP4, POP3, SMTP, CalDAV, CardDAV, and WebDAV. Single binary — no external databases required. Dual-licensed: AGPL-3.0 (community) and SELv1 (enterprise). 8,400+ GitHub stars. Funded by European NGI programs.
+All-in-one mail and collaboration server written in Rust. Supports JMAP, IMAP4, POP3, SMTP, CalDAV, CardDAV, and WebDAV. Single binary: no external databases required. Dual-licensed: AGPL-3.0 (community) and SELv1 (enterprise). 8,400+ GitHub stars. Funded by European NGI programs.
 
 ## Architectural Role
 
@@ -36,11 +36,11 @@ Communication layer: complete self-hosted email and collaboration infrastructure
 
 ## Technical Autonomy
 
-- [x] Works without internet — receives and stores mail locally; sending requires internet
-- [x] Stores data locally — SQLite or FoundationDB, all on your server
+- [x] Works without internet: receives and stores mail locally; sending requires internet
+- [x] Stores data locally: SQLite or FoundationDB, all on your server
 - [x] Does not require external accounts
-- [x] Allows data export — standard protocols (IMAP, CalDAV, CardDAV) for migration
-- [x] Provides offline updates — binary or Docker image, updated manually
+- [x] Allows data export: standard protocols (IMAP, CalDAV, CardDAV) for migration
+- [x] Provides offline updates: binary or Docker image, updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 

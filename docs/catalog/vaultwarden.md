@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Vaultwarden
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -89,7 +89,7 @@ Important: put behind a reverse proxy with HTTPS for production use.
 
 **Direction: stable**
 
-Vaultwarden is an unofficial MIT-licenced compatible implementation of the Bitwarden server API. It is community-maintained with no commercial entity. The risk is dependency on Bitwarden's API — if Bitwarden changes its protocol, Vaultwarden must adapt. Bitwarden itself (the official server) is AGPL-3.0 and can always be used as an alternative.
+Vaultwarden is an unofficial MIT-licenced compatible implementation of the Bitwarden server API. It is community-maintained with no commercial entity. The risk is dependency on Bitwarden's API: if Bitwarden changes its protocol, Vaultwarden must adapt. Bitwarden itself (the official server) is AGPL-3.0 and can always be used as an alternative.
 
 **Signal assessment:**
 

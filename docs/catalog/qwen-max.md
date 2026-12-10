@@ -23,8 +23,8 @@ nav_exclude: true
 
 # Qwen-Max
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> _(S0: Pause ❌ — Alibaba controls the service. Exit ❌ — no model export from the API; open weights exist only for Qwen3.8-Max, under a custom license and with fewer features. Recoverability ❌ — no rollback; the model changes without notice.)_
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> _(S0: Pause ❌. Alibaba controls the service. Exit ❌: no model export from the API; open weights exist only for Qwen3.8-Max, under a custom license and with fewer features. Recoverability ❌: no rollback; the model changes without notice.)_
 > _(D1: Personalisation ⚠️ account-bound API profiling. Urgency ⚠️ subscription/credit pressure. Hidden cost ⚠️ prompts processed on Alibaba servers. Transparency fragility ⚠️ proprietary, plus Chinese regulatory environment.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -39,7 +39,7 @@ Until August 2026 no Max-tier model had downloadable weights. Qwen3.8-Max change
 
 ## Why it's in the catalog
 
-Qwen-Max shows the autonomy gap inside a single vendor: Alibaba publishes Qwen3 as open weights (A3/T2), publishes the Qwen3.8-Max weights under a non-OSI license (A3/T1), and keeps the full flagship behind its API. Same company, radically different autonomy — the exact contrast the catalog exists to make visible. This card is for comparison, not recommendation.
+Qwen-Max shows the autonomy gap inside a single vendor: Alibaba publishes Qwen3 as open weights (A3/T2), publishes the Qwen3.8-Max weights under a non-OSI license (A3/T1), and keeps the full flagship behind its API. Same company, radically different autonomy: the exact contrast the catalog exists to make visible. This card is for comparison, not recommendation.
 
 ## Architectural Role
 
@@ -47,11 +47,11 @@ Cloud-hosted compute/inference. All processing on Alibaba Cloud infrastructure (
 
 ## Technical Autonomy
 
-- [ ] Works without internet — **no**
-- [ ] Stores data locally — **no**
-- [ ] Does not require external accounts — **requires Alibaba Cloud account**
-- [ ] Allows data export — **no model export; limited data export**
-- [ ] Provides offline updates — **no**
+- [ ] Works without internet: **no**
+- [ ] Stores data locally: **no**
+- [ ] Does not require external accounts: **requires Alibaba Cloud account**
+- [ ] Allows data export: **no model export; limited data export**
+- [ ] Provides offline updates: **no**
 
 ## Philosophical Assessment (whose.world criteria)
 

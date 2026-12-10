@@ -69,7 +69,7 @@ Together, they form a complete picture of technological sovereignty.
 
 ---
 
-## How to score — step by step
+## How to score: step by step
 
 ### Step 1: Determine A level (structural questions)
 
@@ -126,26 +126,26 @@ Count the ⚠️ concerns:
 
 ### Step 4: Write the TAS Score
 
-Format: **S_/3 — D_/5 · A_ / T_**
+Format: **S_/3 · D_/5 · A_ / T_**
 
-Example: `S3/3 — D4/5 · A3 / T2`
+Example: `S3/3 · D4/5 · A3 / T2`
 
 - **S** = structural score = number of ✅ among the 3 structural questions
 - **D** = diagnostic score = 5 minus number of ⚠️ concerns
 - **A** = autonomy level from Step 1
 - **T** = transparency level from Step 2
 
-If S=3 and D=5 — no explanation needed.
-If S<3 or D<5 — always explain which question caused the deduction.
+If S=3 and D=5: no explanation needed.
+If S<3 or D<5: always explain which question caused the deduction.
 
 ---
 
 ### Worked example: PhotoPrism
 
 **Structural:**
-- Pause ✅ — can be stopped cleanly
-- Exit ✅ — original files remain untouched
-- Recoverability ✅ — standard backup applies
+- Pause ✅: can be stopped cleanly
+- Exit ✅: original files remain untouched
+- Recoverability ✅: standard backup applies
 
 → S3/3 · **A3**
 
@@ -155,12 +155,12 @@ If S<3 or D<5 — always explain which question caused the deduction.
 → **T2**
 
 **Diagnostic:**
-- Personalisation ✅ — no behavioural profiling
-- Urgency ✅ — no artificial pressure
-- Hidden cost ✅ — no non-monetary costs
-- Transparency fragility ✅ — value survives full visibility
-- Trajectory ⚠️ — PhotoPrism+ is a paid closed tier; some features gated
+- Personalisation ✅: no behavioural profiling
+- Urgency ✅: no artificial pressure
+- Hidden cost ✅: no non-monetary costs
+- Transparency fragility ✅: value survives full visibility
+- Trajectory ⚠️. PhotoPrism+ is a paid closed tier; some features gated
 
 → D4/5 · **mixed**
 
-**Final: S3/3 — D4/5 · A3 / T2 · trajectory: mixed**
+**Final: S3/3 · D4/5 · A3 / T2 · trajectory: mixed**

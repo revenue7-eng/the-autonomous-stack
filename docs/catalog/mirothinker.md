@@ -23,14 +23,14 @@ nav_exclude: true
 
 # MiroThinker
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 **⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted app (dr.miromind.ai): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 
-Open-weight reasoning model from MiroMind (30B and 235B parameter variants). Designed for deep research and multi-step verification — proposes hypotheses, searches for evidence, identifies mismatches, revises conclusions. Runs locally via vLLM or SGLang. Hosted version available but requires account.
+Open-weight reasoning model from MiroMind (30B and 235B parameter variants). Designed for deep research and multi-step verification: proposes hypotheses, searches for evidence, identifies mismatches, revises conclusions. Runs locally via vLLM or SGLang. Hosted version available but requires account.
 
 ## Architectural Role
 
@@ -41,7 +41,7 @@ Compute/inference layer: reasoning model for complex research and analysis tasks
 - [x] Works without internet (after model download)
 - [x] Stores data locally (model weights are standard files)
 - [x] Does not require external accounts (self-hosted variant)
-- [x] Allows data export — standard HuggingFace model format
+- [x] Allows data export: standard HuggingFace model format
 - [ ] Hosted app requires account and sends data to MiroMind servers
 
 ## Philosophical Assessment (whose.world criteria)
@@ -76,7 +76,7 @@ ollama run mirothinker:30b
 
 ## Related Recipes
 
-- [Developer Workstation](../recipes/developer-workstation.md) — local AI coding and research
+- [Developer Workstation](../recipes/developer-workstation.md): local AI coding and research
 
 ## Alternatives
 

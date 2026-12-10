@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Podman
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
@@ -39,8 +39,8 @@ Compute/container layer: alternative to Docker as the container runtime. Same CL
 - ✅ Works without internet (after images are cached)
 - ✅ Stores data locally
 - ✅ Does not require external accounts (no Docker Hub login needed)
-- ✅ OCI-standard images — portable to Docker, containerd, CRI-O
-- ✅ No daemon — no single point of failure
+- ✅ OCI-standard images: portable to Docker, containerd, CRI-O
+- ✅ No daemon: no single point of failure
 - ✅ No commercial licensing concerns
 
 ## Philosophical Assessment (whose.world criteria)
@@ -75,14 +75,14 @@ alias docker=podman
 
 ## Related Recipes
 
-- Any TAS recipe — replace `docker` with `podman` and `docker compose` with `podman-compose`
+- Any TAS recipe: replace `docker` with `podman` and `docker compose` with `podman-compose`
 
 ## Alternatives
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
 | [Docker](docker.md) | A3 / T2 | Industry standard. Docker Hub dependency. Commercial licensing for Desktop. |
-| containerd | A3 / T2 | Lower-level runtime. No CLI — used by Kubernetes. |
+| containerd | A3 / T2 | Lower-level runtime. No CLI: used by Kubernetes. |
 | LXC/LXD | A3 / T2 | System containers. Different use case. |
 
 ---

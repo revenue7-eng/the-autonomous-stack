@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Sonarr
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -32,7 +32,7 @@ Automated TV series collection manager. Monitors for new episodes, searches inde
 
 ## Architectural Role
 
-Applications/media layer: the automated librarian for TV shows. Same architecture as Radarr but for series — monitors air dates, grabs episodes, renames, and sorts into season folders for your media server.
+Applications/media layer: the automated librarian for TV shows. Same architecture as Radarr but for series: monitors air dates, grabs episodes, renames, and sorts into season folders for your media server.
 
 ## Technical Autonomy
 

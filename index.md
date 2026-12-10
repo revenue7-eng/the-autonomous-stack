@@ -14,9 +14,9 @@ Three yes/no questions --- can you stop it? can you leave with your data? can yo
 
 TAS gives you three things: a way to **evaluate** any technology, a **catalog** of evaluated tools, and **recipes** to deploy them.
 
-**→ [Does your infrastructure pass the TAS test?](https://revenue7-eng.github.io/the-autonomous-stack/test.html)** — 30 seconds, no account needed.
+**→ [Does your infrastructure pass the TAS test?](https://revenue7-eng.github.io/the-autonomous-stack/test.html)**: 30 seconds, no account needed.
 
-**→ [Explore the Autonomy Map](https://revenue7-eng.github.io/the-autonomous-stack/docs/autonomy-map.html)** — 151 technologies, 12 constellations.
+**→ [Explore the Autonomy Map](https://revenue7-eng.github.io/the-autonomous-stack/docs/autonomy-map.html)**: 151 technologies, 12 constellations.
 
 ---
 
@@ -40,7 +40,7 @@ Start with the [Mobile Apps](docs/mobile.html) page. GrapheneOS, F-Droid, and 26
 
 ### I need private AI
 
-Start with the [AI Tools](docs/ai-tools.html) page. Local inference, open-weight models, and sovereign AI — 15+ tools evaluated across 6 categories.
+Start with the [AI Tools](docs/ai-tools.html) page. Local inference, open-weight models, and sovereign AI: 15+ tools evaluated across 6 categories.
 
 ### I want to understand the philosophy
 

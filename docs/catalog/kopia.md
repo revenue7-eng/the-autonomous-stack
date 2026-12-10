@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Kopia
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 
@@ -120,7 +120,7 @@ Set up a daily cron job to run snapshots:
 
 **Direction: stable**
 
-Kopia is Apache-2.0 licenced and was open-sourced from the start. It was acquired by Veeam in 2022, but Veeam has continued to develop it as open source and uses it as the engine for their commercial products. The acquisition is the main risk signal — watch for feature gating or licence changes.
+Kopia is Apache-2.0 licenced and was open-sourced from the start. It was acquired by Veeam in 2022, but Veeam has continued to develop it as open source and uses it as the engine for their commercial products. The acquisition is the main risk signal: watch for feature gating or licence changes.
 
 **Signal assessment:**
 

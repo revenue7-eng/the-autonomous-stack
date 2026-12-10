@@ -342,7 +342,7 @@ What breaks, how badly, and how to recover.
 | **Container Registry** | Service down or volume failure | `docker push/pull` fails; existing images on disk are intact | Restart registry container; images in `/opt/devstack/data/registry` survive restarts |
 | **Syncthing** | Conflict on dotfiles | Dotfiles duplicated with conflict copies | Pause sync, resolve via Syncthing UI, resume; no data loss |
 | **Prometheus** | Data volume full | Metrics collection stops; dashboards show gaps | Prune old data: `docker compose exec prometheus promtool tsdb list`; or reduce retention in prometheus.yml |
-| **Grafana** | Database corruption | Dashboards inaccessible | Dashboards are JSON — export regularly. Restore from Kopia backup or re-import dashboard JSON files |
+| **Grafana** | Database corruption | Dashboards inaccessible | Dashboards are JSON: export regularly. Restore from Kopia backup or re-import dashboard JSON files |
 | **WireGuard** | Key rotation failure after server rebuild | Remote dev access lost | Regenerate server keys, redistribute peer configs; keep an SSH fallback |
 | **Kopia** | Repository locked (crash during backup) | Subsequent backups fail | `sudo kopia repository unlock`; run `sudo kopia maintenance run` |
 

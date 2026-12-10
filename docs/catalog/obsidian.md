@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Obsidian
 
-> **TAS Score: S2/3 -- D3/5** -- A2 / T0
-> S2 (not S3): Recoverability is partial — no built-in backup, depends on external tools (S3 Recovery). D3 (not D5): closed-source application (D4 Transparency fragility); Obsidian Sync is a cloud service (D3 Hidden cost); no telemetry audit possible.
+> **TAS Score: S2/3 · D3/5** · A2 / T0
+> S2 (not S3): Recoverability is partial: no built-in backup, depends on external tools (S3 Recovery). D3 (not D5): closed-source application (D4 Transparency fragility); Obsidian Sync is a cloud service (D3 Hidden cost); no telemetry audit possible.
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -80,7 +80,7 @@ For sync without Obsidian Sync, use [Syncthing](syncthing.md) to sync the vault 
 
 **Direction: stable**
 
-Obsidian's core promise — local Markdown files, no lock-in — has held since launch. The company promotes Obsidian Sync and Publish as paid cloud services, but these are opt-in additions, not replacements for local functionality. The closed-source nature means the community has no recourse if priorities shift.
+Obsidian's core promise (local Markdown files, no lock-in) has held since launch. The company promotes Obsidian Sync and Publish as paid cloud services, but these are opt-in additions, not replacements for local functionality. The closed-source nature means the community has no recourse if priorities shift.
 
 **Signal assessment:**
 

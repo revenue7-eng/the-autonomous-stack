@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # HeliBoard
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
 
-Open-source keyboard for Android. No internet permission — your keystrokes never leave your device. Successor to OpenBoard with active development. Supports multilingual typing, themes, gesture typing (with library), and clipboard history.
+Open-source keyboard for Android. No internet permission: your keystrokes never leave your device. Successor to OpenBoard with active development. Supports multilingual typing, themes, gesture typing (with library), and clipboard history.
 
 ## Architectural Role
 
-Client-side input layer — keyboard. Zero network access. Your keyboard sees everything you type — this one keeps it local.
+Client-side input layer: keyboard. Zero network access. Your keyboard sees everything you type: this one keeps it local.
 
 ## Technical Autonomy
 
@@ -90,5 +90,5 @@ Background: HeliBoard is the actively maintained fork of OpenBoard, Apache-2.0, 
 - **Website:** https://github.com/Helium314/HeliBoard
 - **Documentation:** https://github.com/Helium314/HeliBoard/wiki
 - **Repository:** https://github.com/Helium314/HeliBoard
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/Helium314/HeliBoard/discussions

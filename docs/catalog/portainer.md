@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Portainer
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 
@@ -33,7 +33,7 @@ Web-based GUI for managing Docker, Kubernetes, and Swarm environments. Portainer
 
 ## Architectural Role
 
-Compute management layer: sits on top of Docker or Kubernetes to provide visual management of containers, images, volumes, and networks. Not required for operations — purely a management convenience.
+Compute management layer: sits on top of Docker or Kubernetes to provide visual management of containers, images, volumes, and networks. Not required for operations: purely a management convenience.
 
 ## Technical Autonomy
 
@@ -74,10 +74,10 @@ services:
 
 ## Alternatives
 
-* Yacht — lighter Docker GUI, less features
-* Dockge — minimal Docker Compose manager by the Uptime Kuma author
-* Lazydocker — terminal-based Docker management
-* Docker CLI — no GUI, maximum control
+* Yacht: lighter Docker GUI, less features
+* Dockge: minimal Docker Compose manager by the Uptime Kuma author
+* Lazydocker: terminal-based Docker management
+* Docker CLI: no GUI, maximum control
 
 ---
 

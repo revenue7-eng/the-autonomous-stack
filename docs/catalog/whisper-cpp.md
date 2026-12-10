@@ -23,12 +23,12 @@ nav_exclude: true
 
 # Whisper.cpp
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-C/C++ port of OpenAI's Whisper speech-to-text model. Transcribes audio locally on CPU — no cloud, no API keys, no data leaves your machine. Supports 99 languages. From the same author as llama.cpp (Georgi Gerganov).
+C/C++ port of OpenAI's Whisper speech-to-text model. Transcribes audio locally on CPU: no cloud, no API keys, no data leaves your machine. Supports 99 languages. From the same author as llama.cpp (Georgi Gerganov).
 
 ## Architectural Role
 
@@ -37,9 +37,9 @@ Compute/inference layer: local speech-to-text. Replaces cloud transcription serv
 ## Technical Autonomy
 
 - [x] Works completely offline (after model download)
-- [x] Stores data locally — audio never leaves the machine
+- [x] Stores data locally: audio never leaves the machine
 - [x] Does not require external accounts
-- [x] Allows data export — standard text/SRT/VTT output
+- [x] Allows data export: standard text/SRT/VTT output
 - [x] Compiles from source with no external dependencies
 
 ## Philosophical Assessment (whose.world criteria)
@@ -71,7 +71,7 @@ bash models/download-ggml-model.sh base.en
 
 ## Related Recipes
 
-- [Home Office](../recipes/home-office.md) — local transcription for meetings
+- [Home Office](../recipes/home-office.md): local transcription for meetings
 
 ## Alternatives
 

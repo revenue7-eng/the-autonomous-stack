@@ -23,7 +23,7 @@ last_verified: "2025-05"
 
 # KeePass
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: desktop app · single-user._
@@ -57,7 +57,7 @@ Local password vault. Replaces cloud-based password managers (1Password, LastPas
 | Is there a documented export mechanism? | ✅ Yes | Export to CSV, XML, HTML. Or just copy the `.kdbx` file. |
 | Does the export include ALL user data? | ✅ Yes | All entries, groups, custom fields, attachments, history. |
 | Is the export in a standard, reusable format? | ✅ Yes | `.kdbx` is an open format with published specification. CSV/XML are universal. |
-| Can another tool import the exported data? | ✅ Yes | KeePassXC, KeePassDX (Android), KeeWeb, Bitwarden — all read `.kdbx`. |
+| Can another tool import the exported data? | ✅ Yes | KeePassXC, KeePassDX (Android), KeeWeb, Bitwarden: all read `.kdbx`. |
 
 **S2 = Yes**
 
@@ -65,7 +65,7 @@ Local password vault. Replaces cloud-based password managers (1Password, LastPas
 
 | Test | Result | Evidence |
 |------|--------|----------|
-| Does the service support backups? | ✅ Yes | Database is a single file — any backup tool works. KeePass auto-creates `.kdbx.bak` on save. |
+| Does the service support backups? | ✅ Yes | Database is a single file: any backup tool works. KeePass auto-creates `.kdbx.bak` on save. |
 | Can you restore from backup to a working state? | ✅ Yes | Copy `.kdbx` back → open in KeePass. Done. |
 | Does a restore give you back the SAME state? | ✅ Yes | File is self-contained. All data, all history, all attachments. |
 
@@ -104,15 +104,15 @@ Local password vault. Replaces cloud-based password managers (1Password, LastPas
 
 | Claim | Challenge | Resolution |
 |-------|-----------|------------|
-| **A3: fully autonomous** | No built-in sync — needs external tool to share across devices | By design. KeePass is a vault, not a sync service. Sync is delegated to Syncthing, USB, or any file transfer method. This is a feature, not a limitation. |
-| **D5: no concerns** | Single maintainer (Dominik Reichl) since 2003 — bus factor risk | The KDBX format is open and implemented by 10+ independent projects (KeePassXC, KeePassDX, KeeWeb). If KeePass development stops, the ecosystem survives. Noted in Trajectory. |
+| **A3: fully autonomous** | No built-in sync: needs external tool to share across devices | By design. KeePass is a vault, not a sync service. Sync is delegated to Syncthing, USB, or any file transfer method. This is a feature, not a limitation. |
+| **D5: no concerns** | Single maintainer (Dominik Reichl) since 2003: bus factor risk | The KDBX format is open and implemented by 10+ independent projects (KeePassXC, KeePassDX, KeeWeb). If KeePass development stops, the ecosystem survives. Noted in Trajectory. |
 | **D5: no concerns** | Windows-only (KeePass 2.x uses .NET/Mono) | KeePassXC is a cross-platform fork with same A3/T2 rating. Ecosystem diversity compensates. |
 
 ---
 
 ## Configuration (Minimal)
 
-Desktop application — no Docker required.
+Desktop application: no Docker required.
 
 ```
 Download: https://keepass.info/download.html

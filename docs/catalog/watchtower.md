@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Watchtower
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: by default pulls updated images from Docker Hub — inherits the Docker Hub dependency (D3 Hidden cost). Automatic updates without testing can break services (S3 Recovery, at risk).
+> **TAS Score: S3/3 · D4/5** · A3 / T2
+> D4 not D5: by default pulls updated images from Docker Hub: inherits the Docker Hub dependency (D3 Hidden cost). Automatic updates without testing can break services (S3 Recovery, at risk).
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
@@ -41,7 +41,7 @@ Compute/maintenance layer: automates the tedious task of keeping Docker containe
 - ✅ Stores no persistent data (stateless)
 - ✅ Does not require external accounts
 - ✅ Nothing to export (stateless)
-- ⚠️ Pulls from Docker Hub by default — same centralized dependency as Docker itself
+- ⚠️ Pulls from Docker Hub by default: same centralized dependency as Docker itself
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -79,15 +79,15 @@ Monitor only (notify without auto-updating):
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — add Watchtower for automated maintenance
+- [Minimal Autonomous Server](../recipes/minimal-server.md): add Watchtower for automated maintenance
 
 ## Alternatives
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| Diun | A3 / T2 | Notification-only — tells you updates are available, doesn't auto-update. Safer. |
+| Diun | A3 / T2 | Notification-only: tells you updates are available, doesn't auto-update. Safer. |
 | Ouroboros | A3 / T2 | Similar to Watchtower but less maintained. |
-| Manual updates | — | `docker compose pull && docker compose up -d`. Full control. |
+| Manual updates | - | `docker compose pull && docker compose up -d`. Full control. |
 
 ---
 

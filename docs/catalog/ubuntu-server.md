@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Ubuntu Server
 
-> **TAS Score: S3/3 — D2/5** — A3 / T2
+> **TAS Score: S3/3 · D2/5** · A3 / T2
 > D2 not D5: Ubuntu Pro nag messages on login and `apt upgrade`, and Snap packages that refresh with no user control over timing (D2 Urgency); `ubuntu-advantage-tools` installed by default collects system data, and Snap reports to Canonical's Snap Store (D1 Personalisation); Snap packages come only from Canonical's proprietary store backend (D3 Hidden cost: lock-in via a proprietary service). Ubuntu is free but increasingly pushes paid services.
 > **Critical criteria for this category:** Exit, External Dependencies.
 
@@ -49,7 +49,7 @@ Compute/OS layer: alternative to Debian as server base. Most cloud VPS providers
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Standard Linux behavior. |
-| Exit                  | ✅ | Standard Linux — migrate to Debian or any other distribution. |
+| Exit                  | ✅ | Standard Linux: migrate to Debian or any other distribution. |
 | Recoverability        | ✅ | Standard backup tools. LTS has 5-year support. |
 | Visibility            | ✅ | Open source. Snap client is open, Snap Store is proprietary. |
 | External Dependencies | ⚠️ | Snap auto-updates from Canonical's store. Ubuntu Pro telemetry. Can be disabled but requires effort. |

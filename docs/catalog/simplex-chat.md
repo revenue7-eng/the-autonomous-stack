@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # SimpleX Chat
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Decentralized messenger with no user identifiers — no phone number, no username, no account. Uses double-ratchet encryption with pairwise connections. Self-hostable relay servers. The most private messaging option available.
+Decentralized messenger with no user identifiers: no phone number, no username, no account. Uses double-ratchet encryption with pairwise connections. Self-hostable relay servers. The most private messaging option available.
 
 ## Architectural Role
 
-Client-side application layer — messaging. Relay servers (SMP) are stateless and self-hostable. No central directory or identity system.
+Client-side application layer: messaging. Relay servers (SMP) are stateless and self-hostable. No central directory or identity system.
 
 ## Technical Autonomy
 

@@ -6,7 +6,7 @@ nav_order: 9
 
 # GrapheneOS Mobile Stack
 
-Build a fully autonomous phone — no Google account, no tracking, no cloud dependency. This recipe starts with the operating system and works up through apps for every daily task.
+Build a fully autonomous phone: no Google account, no tracking, no cloud dependency. This recipe starts with the operating system and works up through apps for every daily task.
 
 All components are **A3/T2** (fully autonomous, open source) unless noted.
 
@@ -62,15 +62,15 @@ You will end up with a daily-driver phone that respects Pause, Exit, and Recover
 
 ### 1. Install GrapheneOS
 
-GrapheneOS has a web installer — no command line needed.
+GrapheneOS has a web installer: no command line needed.
 
 1. On your computer, open [https://grapheneos.org/install/web](https://grapheneos.org/install/web)
 2. Enable OEM unlocking on your Pixel: Settings → About phone → tap Build number 7 times → Developer options → OEM unlocking
 3. Connect Pixel to computer via USB
-4. Follow the web installer — it will unlock bootloader, flash GrapheneOS, and relock bootloader
+4. Follow the web installer: it will unlock bootloader, flash GrapheneOS, and relock bootloader
 5. Reboot into GrapheneOS
 
-**Important:** Relocking the bootloader enables verified boot — do not skip this step.
+**Important:** Relocking the bootloader enables verified boot: do not skip this step.
 
 After first boot:
 - Skip Wi-Fi during initial setup (you can add it after)
@@ -105,7 +105,7 @@ Your keyboard sees everything you type. Replace it first.
 3. Enable HeliBoard, disable Vanadium keyboard
 4. Open HeliBoard → download dictionaries for your languages
 
-HeliBoard has no internet permission — keystrokes never leave your device.
+HeliBoard has no internet permission: keystrokes never leave your device.
 
 ### 4. Install Browser
 
@@ -125,7 +125,7 @@ Or keep Vanadium (GrapheneOS built-in, Chromium-based) as a secondary browser fo
 
 **SimpleX Chat** (for maximum privacy):
 1. Install from F-Droid
-2. No registration needed — create a profile name and start
+2. No registration needed: create a profile name and start
 3. Share connection links with contacts instead of phone numbers
 
 ### 6. Set Up Email
@@ -140,7 +140,7 @@ If using a privacy email provider ([Tuta](../catalog/tuta.md), [Proton Mail](../
 
 **Option A: Ente Photos** (easiest, works without self-hosting):
 1. Install from F-Droid or Aurora Store
-2. Create account — photos are E2E encrypted, Ente cannot see them
+2. Create account: photos are E2E encrypted, Ente cannot see them
 3. Enable auto-backup from camera folder
 
 **Option B: Immich** (requires self-hosted server):
@@ -167,7 +167,7 @@ If using a privacy email provider ([Tuta](../catalog/tuta.md), [Proton Mail](../
 
 1. Install **OsmAnd** from F-Droid (free, all features)
 2. Download maps for your country/region
-3. Test offline navigation — disconnect Wi-Fi and navigate somewhere
+3. Test offline navigation: disconnect Wi-Fi and navigate somewhere
 
 Your location data never leaves the device.
 
@@ -187,27 +187,27 @@ Your location data never leaves the device.
 
 If you have a [Minimal Autonomous Server](minimal-server.md) or similar:
 
-**Syncthing** — sync files, Aegis backups, documents:
+**Syncthing**: sync files, Aegis backups, documents:
 1. Install from F-Droid
 2. Add your server as a device (scan QR code)
 3. Share folders: camera backups, documents, 2FA backups
 
-**Nextcloud** — calendar, contacts, files:
+**Nextcloud**: calendar, contacts, files:
 1. Install from F-Droid
 2. Connect to your Nextcloud instance
 3. Enable contact and calendar sync via DAVx⁵ (install from F-Droid)
 
-**WireGuard** — secure access to home network:
+**WireGuard**: secure access to home network:
 1. Install from F-Droid
 2. Import your VPN config (scan QR from your server)
 3. Enable always-on VPN: Settings → Network → VPN → WireGuard → Always-on
 
 ### 12. Sandboxed Google Play (If Needed)
 
-Some apps (banking, transport) require Google Play Services. GrapheneOS lets you install them sandboxed — no special privileges.
+Some apps (banking, transport) require Google Play Services. GrapheneOS lets you install them sandboxed: no special privileges.
 
 1. Settings → Apps → Install Google Play Services (built into GrapheneOS)
-2. Google Play runs in a sandboxed profile — it cannot access other apps' data
+2. Google Play runs in a sandboxed profile: it cannot access other apps' data
 3. Create a separate user profile for apps that need Google: Settings → System → Multiple users
 
 This keeps Google confined. Your primary profile stays clean.
@@ -234,7 +234,7 @@ This keeps Google confined. Your primary profile stays clean.
 
 After setup, verify the three structural criteria:
 
-- **Pause:** Turn on airplane mode. Messaging (cached), maps (offline), photos (local), passwords (local vault), 2FA (offline) — all work. Only Signal/email need internet to send/receive.
+- **Pause:** Turn on airplane mode. Messaging (cached), maps (offline), photos (local), passwords (local vault), 2FA (offline): all work. Only Signal/email need internet to send/receive.
 - **Exit:** All data is on-device or in standard formats. Export contacts (VCF), photos (JPEG/PNG), passwords (Bitwarden export), 2FA (Aegis JSON), subscriptions (OPML). Flash stock Android and you're back to factory.
 - **Recoverability:** Factory reset GrapheneOS, reinstall apps from F-Droid, restore Aegis vault from Syncthing backup, restore Bitwarden from server. Under one hour.
 

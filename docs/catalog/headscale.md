@@ -23,16 +23,16 @@ last_verified: "never"
 
 # Headscale
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Self-hosted implementation of the Tailscale coordination server. Use Tailscale clients (which are open source) with a server you control. Eliminates the only proprietary component of the Tailscale stack — the control plane.
+Self-hosted implementation of the Tailscale coordination server. Use Tailscale clients (which are open source) with a server you control. Eliminates the only proprietary component of the Tailscale stack: the control plane.
 
 ## Architectural Role
 
-Network layer. Replaces Tailscale's cloud coordination server with a self-hosted alternative. Clients connect to your Headscale instance instead of Tailscale's servers — full WireGuard mesh, zero cloud dependency.
+Network layer. Replaces Tailscale's cloud coordination server with a self-hosted alternative. Clients connect to your Headscale instance instead of Tailscale's servers: full WireGuard mesh, zero cloud dependency.
 
 ## Technical Autonomy
 
@@ -96,7 +96,7 @@ derp:
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
 | [Tailscale](tailscale.md) | A2 / T1 | Easier setup, proprietary coordination server |
-| [WireGuard](wireguard.md) | A3 / T2 | Lower level, no mesh — manual peer management |
+| [WireGuard](wireguard.md) | A3 / T2 | Lower level, no mesh: manual peer management |
 
 ---
 

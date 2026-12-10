@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # F-Droid
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies, Visibility.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Catalogue of free and open-source Android applications. All apps are built from 
 
 ## Architectural Role
 
-Application distribution layer — mobile. Replaces Google Play Store. Can host custom repositories.
+Application distribution layer: mobile. Replaces Google Play Store. Can host custom repositories.
 
 ## Technical Autonomy
 
@@ -55,7 +55,7 @@ Application distribution layer — mobile. Replaces Google Play Store. Can host 
 
 ## Configuration (Minimal)
 
-Install from https://f-droid.org — download APK directly. No server needed.
+Install from https://f-droid.org: download APK directly. No server needed.
 
 For self-hosted F-Droid repository:
 ```bash
@@ -95,5 +95,5 @@ Long-running project. Reproducible builds initiative. Growing catalog. Client ap
 - **Website:** https://f-droid.org
 - **Documentation:** https://f-droid.org/docs
 - **Repository:** https://gitlab.com/fdroid
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://forum.f-droid.org

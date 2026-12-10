@@ -23,7 +23,7 @@ nav_exclude: true
 
 # Jan
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -37,10 +37,10 @@ Applications layer: desktop client for local inference. Open-source alternative 
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
-- [x] Stores data locally — conversations and models on disk
+- [x] Stores data locally: conversations and models on disk
 - [x] Does not require external accounts
-- [x] Allows data export — standard model and chat formats
-- [x] AGPL-3.0 — fully auditable
+- [x] Allows data export: standard model and chat formats
+- [x] AGPL-3.0: fully auditable
 
 ## Philosophical Assessment (whose.world criteria)
 

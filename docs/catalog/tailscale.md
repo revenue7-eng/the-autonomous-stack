@@ -23,14 +23,14 @@ last_verified: "never"
 
 # Tailscale
 
-> **TAS Score: S2/3 -- D4/5** -- A2 / T1
-> S2 (not S3): Exit and Recoverability are partial — network topology depends on Tailscale's coordination server; new connections fail if server is unreachable (S2 Exit, S3 Recovery). D4 (not D5): clients send logs, including connection open and close events, to log.tailscale.com by default; opting out takes `--no-logs-no-support` on every device (D1 Personalisation). The proprietary coordination server is reflected in S2 and T1, not in D.
+> **TAS Score: S2/3 · D4/5** · A2 / T1
+> S2 (not S3): Exit and Recoverability are partial: network topology depends on Tailscale's coordination server; new connections fail if server is unreachable (S2 Exit, S3 Recovery). D4 (not D5): clients send logs, including connection open and close events, to log.tailscale.com by default; opting out takes `--no-logs-no-support` on every device (D1 Personalisation). The proprietary coordination server is reflected in S2 and T1, not in D.
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 
 ## Brief Description
 
-Mesh VPN built on WireGuard. Zero‑config networking between devices. Uses a central coordination server for key exchange, NAT traversal, and access control — hosted by Tailscale.
+Mesh VPN built on WireGuard. Zero‑config networking between devices. Uses a central coordination server for key exchange, NAT traversal, and access control: hosted by Tailscale.
 
 ## Architectural Role
 
@@ -38,11 +38,11 @@ Network layer: provides encrypted mesh connectivity between devices. Simplifies 
 
 ## Technical Autonomy
 
-- ⚠️ Works without internet — existing connections persist, but new device connections and key rotation require the coordination server
-- ✅ Stores data locally — traffic flows directly between devices (peer‑to‑peer)
-- ❌ Does not require external accounts — requires Tailscale account (via SSO providers)
-- ⚠️ Allows data export — network configuration is partially exportable; ACL policies are stored on Tailscale's servers
-- ✅ Provides offline updates — client can be updated manually
+- ⚠️ Works without internet: existing connections persist, but new device connections and key rotation require the coordination server
+- ✅ Stores data locally: traffic flows directly between devices (peer‑to‑peer)
+- ❌ Does not require external accounts: requires Tailscale account (via SSO providers)
+- ⚠️ Allows data export: network configuration is partially exportable; ACL policies are stored on Tailscale's servers
+- ✅ Provides offline updates: client can be updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -56,18 +56,18 @@ Network layer: provides encrypted mesh connectivity between devices. Simplifies 
 
 ## Why it's in the catalog
 
-Tailscale is the best example of A2: it works mostly offline, data flows peer‑to‑peer, the client is open source — but the control plane is proprietary. You don't own your network topology. This is a deliberate trade‑off: massive convenience in exchange for a dependency on a single vendor's coordination server.
+Tailscale is the best example of A2: it works mostly offline, data flows peer‑to‑peer, the client is open source, but the control plane is proprietary. You don't own your network topology. This is a deliberate trade‑off: massive convenience in exchange for a dependency on a single vendor's coordination server.
 
 **What you gain:** Zero‑config VPN. NAT traversal that just works. MagicDNS. ACL policies. SSO integration. Minutes to set up vs. hours for raw WireGuard.
 
 **What you give up:** Independence from Tailscale's coordination server. Full control over your network topology. The ability to operate if Tailscale is unreachable.
 
-**The Headscale option:** [Headscale](https://github.com/jurassicpark/headscale) is an open‑source implementation of the Tailscale coordination server. Running it yourself moves Tailscale from A2/T1 to approximately A3/T2 — but you lose Tailscale's managed infrastructure and some features.
+**The Headscale option:** [Headscale](https://github.com/jurassicpark/headscale) is an open‑source implementation of the Tailscale coordination server. Running it yourself moves Tailscale from A2/T1 to approximately A3/T2, but you lose Tailscale's managed infrastructure and some features.
 
 ## Autonomous alternatives
 
-* [WireGuard](wireguard.md) (A3/T2) — raw VPN, no coordination server, full control
-* WireGuard + Headscale — Tailscale‑compatible mesh with self‑hosted control plane
+* [WireGuard](wireguard.md) (A3/T2): raw VPN, no coordination server, full control
+* WireGuard + Headscale. Tailscale‑compatible mesh with self‑hosted control plane
 
 ## Trajectory
 

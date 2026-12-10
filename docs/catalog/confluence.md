@@ -23,13 +23,13 @@ last_verified: "never"
 
 # Confluence
 
-> **TAS Score: S1/3 — D1/5** — A0 / T0
-> S1 not S3: pause is partial — subscription continues (S1 Pause); exit is lossy — proprietary format, macros and app content lost on export (S2 Exit); recoverability depends on Atlassian infrastructure or valid license for Data Center (S3 Recovery). D1 not D5: Confluence Cloud always collects usage data, with no opt-out (D1 Personalisation); data on Atlassian servers subject to US CLOUD Act (D3 Hidden cost); value depends on ecosystem lock-in — marketplace apps create exit barriers (D4 Transparency fragility); server edition discontinued 2024, cloud-forcing strategy is closing trajectory (D5 Trajectory).
+> **TAS Score: S1/3 · D1/5** · A0 / T0
+> S1 not S3: pause is partial (subscription continues (S1 Pause); exit is lossy) proprietary format, macros and app content lost on export (S2 Exit); recoverability depends on Atlassian infrastructure or valid license for Data Center (S3 Recovery). D1 not D5: Confluence Cloud always collects usage data, with no opt-out (D1 Personalisation); data on Atlassian servers subject to US CLOUD Act (D3 Hidden cost); value depends on ecosystem lock-in: marketplace apps create exit barriers (D4 Transparency fragility); server edition discontinued 2024, cloud-forcing strategy is closing trajectory (D5 Trajectory).
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Proprietary wiki and collaboration platform by Atlassian. Cloud-first since February 2024 — server edition discontinued. Data Center edition available for large enterprises at significantly higher cost. Tightly integrated with Jira.
+Proprietary wiki and collaboration platform by Atlassian. Cloud-first since February 2024: server edition discontinued. Data Center edition available for large enterprises at significantly higher cost. Tightly integrated with Jira.
 
 ## Architectural Role
 
@@ -37,11 +37,11 @@ Knowledge management layer: team documentation, project wikis, internal knowledg
 
 ## Technical Autonomy
 
-- [ ] Works without internet — cloud requires constant internet; Data Center requires license validation
-- [ ] Stores data locally — cloud stores on Atlassian servers (US/Ireland); Data Center stores locally but needs license
-- [ ] Does not require external accounts — requires Atlassian account
-- [x] Allows data export — XML or PDF export available, but proprietary format; macros and marketplace app content often lost
-- [ ] Provides offline updates — cloud managed by Atlassian; Data Center updates require license
+- [ ] Works without internet: cloud requires constant internet; Data Center requires license validation
+- [ ] Stores data locally: cloud stores on Atlassian servers (US/Ireland); Data Center stores locally but needs license
+- [ ] Does not require external accounts: requires Atlassian account
+- [x] Allows data export: XML or PDF export available, but proprietary format; macros and marketplace app content often lost
+- [ ] Provides offline updates: cloud managed by Atlassian; Data Center updates require license
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -57,12 +57,12 @@ Knowledge management layer: team documentation, project wikis, internal knowledg
 
 ## Why it's in the catalog
 
-Confluence is the enterprise standard — and a clear example of why trajectory matters. It started as a self-hosted server product. Atlassian discontinued server licenses in 2024, forcing customers to cloud (losing data sovereignty) or expensive Data Center ($27,000+/year for 500 users). This is exactly the pattern TAS detects: a product moving from openness toward closure.
+Confluence is the enterprise standard, and a clear example of why trajectory matters. It started as a self-hosted server product. Atlassian discontinued server licenses in 2024, forcing customers to cloud (losing data sovereignty) or expensive Data Center ($27,000+/year for 500 users). This is exactly the pattern TAS detects: a product moving from openness toward closure.
 
 ## Autonomous Alternatives
 
-- [BookStack](bookstack.html) (A3/T2) — MIT-licensed, simple, self-hosted wiki
-- [Docmost](docmost.html) (A3/T2) — modern Notion/Confluence alternative with real-time collaboration
+- [BookStack](bookstack.html) (A3/T2): MIT-licensed, simple, self-hosted wiki
+- [Docmost](docmost.html) (A3/T2): modern Notion/Confluence alternative with real-time collaboration
 
 ## Alternatives
 

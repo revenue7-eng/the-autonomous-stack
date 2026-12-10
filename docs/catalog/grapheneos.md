@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # GrapheneOS
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Hardened Android-based mobile OS focused on privacy and security. No Google services by default — optional sandboxed Google Play available for app compatibility. Verified boot, hardened memory allocator, network and sensor permissions per-app.
+Hardened Android-based mobile OS focused on privacy and security. No Google services by default: optional sandboxed Google Play available for app compatibility. Verified boot, hardened memory allocator, network and sensor permissions per-app.
 
 ## Architectural Role
 
-Base operating system layer — mobile. Foundation for the entire mobile autonomous stack.
+Base operating system layer: mobile. Foundation for the entire mobile autonomous stack.
 
 ## Technical Autonomy
 
@@ -87,7 +87,7 @@ Background: development is active, Pixel support expands with each release, and 
 |--------|--------|----------|
 | License | ➖ | MIT and various open-source licenses. |
 | Feature gating | ➖ | All features free. |
-| Self-hosting | ➖ | Nothing to host — it's an OS. |
+| Self-hosting | ➖ | Nothing to host: it's an OS. |
 | Governance | ➖ | GrapheneOS Foundation. Community-driven. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
@@ -97,5 +97,5 @@ Background: development is active, Pixel support expands with each release, and 
 - **Website:** https://grapheneos.org
 - **Documentation:** https://grapheneos.org/usage
 - **Repository:** https://github.com/GrapheneOS
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://discuss.grapheneos.org

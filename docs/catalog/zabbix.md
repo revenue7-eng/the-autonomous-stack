@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Zabbix
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** External Dependencies, Recoverability.
 
 ## Brief Description
@@ -32,7 +32,7 @@ Enterprise-grade open-source monitoring platform. Monitors servers, networks, ap
 
 ## Architectural Role
 
-Observability layer. Full-stack monitoring — infrastructure, network, applications. Heavier than Prometheus/Grafana stack but more self-contained. Good fit for environments that need a single monitoring platform with built-in alerting.
+Observability layer. Full-stack monitoring: infrastructure, network, applications. Heavier than Prometheus/Grafana stack but more self-contained. Good fit for environments that need a single monitoring platform with built-in alerting.
 
 ## Technical Autonomy
 
@@ -98,7 +98,7 @@ volumes:
 |-------------|----------|-------|
 | [Prometheus](prometheus.md) | A3 / T2 | Metrics-focused, lighter, better ecosystem |
 | [Netdata](netdata.md) | A3 / T2 | Easier setup, real-time focus |
-| [Grafana](grafana.md) | A3 / T2 | Dashboards only — needs separate metrics source |
+| [Grafana](grafana.md) | A3 / T2 | Dashboards only: needs separate metrics source |
 
 ---
 
@@ -106,7 +106,7 @@ volumes:
 
 **Direction: stable**
 
-Zabbix has been AGPL-3.0 since launch with no license changes. Zabbix LLC monetises through enterprise support contracts and certified training — not by gating features. The open-source version and the enterprise version are identical in functionality. Development is active and consistent.
+Zabbix has been AGPL-3.0 since launch with no license changes. Zabbix LLC monetises through enterprise support contracts and certified training, not by gating features. The open-source version and the enterprise version are identical in functionality. Development is active and consistent.
 
 **Signal assessment:**
 

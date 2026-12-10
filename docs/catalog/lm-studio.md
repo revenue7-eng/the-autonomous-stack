@@ -23,8 +23,8 @@ nav_exclude: true
 
 # LM Studio
 
-> **TAS Score: S3/3 — D4/5** — A3 / T1
-> _(D4 not D5: closed-source application — transparency fragility, value partly depends on proprietary code (D4 Transparency fragility).)_
+> **TAS Score: S3/3 · D4/5** · A3 / T1
+> _(D4 not D5: closed-source application: transparency fragility, value partly depends on proprietary code (D4 Transparency fragility).)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -38,10 +38,10 @@ Applications layer: user-facing desktop client for local inference. Bundles llam
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
-- [x] Stores data locally — models and conversations on disk
+- [x] Stores data locally: models and conversations on disk
 - [x] Does not require external accounts
-- [x] Allows data export — models are standard GGUF files
-- [ ] Closed source — cannot inspect or modify the application
+- [x] Allows data export: models are standard GGUF files
+- [ ] Closed source: cannot inspect or modify the application
 
 ## Philosophical Assessment (whose.world criteria)
 

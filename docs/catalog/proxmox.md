@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Proxmox VE
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
-> D4 not D5: subscription nag popup on every login for users without a paid subscription (D2 Urgency). Functionally identical with or without subscription — the popup is the only difference.
+> **TAS Score: S3/3 · D4/5** · A3 / T2
+> D4 not D5: subscription nag popup on every login for users without a paid subscription (D2 Urgency). Functionally identical with or without subscription: the popup is the only difference.
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
@@ -33,14 +33,14 @@ Open-source server virtualization platform. Run multiple virtual machines and Li
 
 ## Architectural Role
 
-Compute/virtualization layer: sits between hardware and everything else. Instead of installing Debian + Docker directly on hardware, install Proxmox → create VMs → run Docker inside VMs. Isolation, snapshots, live migration, backup — all at the hypervisor level. One physical server becomes multiple independent servers.
+Compute/virtualization layer: sits between hardware and everything else. Instead of installing Debian + Docker directly on hardware, install Proxmox → create VMs → run Docker inside VMs. Isolation, snapshots, live migration, backup: all at the hypervisor level. One physical server becomes multiple independent servers.
 
 ## Technical Autonomy
 
 - ✅ Works without internet (fully offline after installation)
 - ✅ Stores data locally (VMs, containers, backups all on local storage)
 - ✅ Does not require external accounts
-- ✅ VM images are standard QCOW2/raw — portable to any KVM hypervisor
+- ✅ VM images are standard QCOW2/raw: portable to any KVM hypervisor
 - ✅ Built-in backup and snapshot system
 - ⚠️ Subscription nag popup on login (cosmetic, not functional)
 
@@ -75,7 +75,7 @@ Web UI → Create VM → select ISO → allocate RAM/CPU/disk → Start
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — run inside a Proxmox VM for isolation and snapshots
+- [Minimal Autonomous Server](../recipes/minimal-server.md): run inside a Proxmox VM for isolation and snapshots
 
 ## Alternatives
 

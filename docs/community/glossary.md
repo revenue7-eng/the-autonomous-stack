@@ -24,14 +24,14 @@ A scale (A0–A3) measuring operational independence from cloud and internet.
 ## C
 
 **Closed‑mode architecture**
-A system that removes pauses, makes exit costly, and depends on the user not seeing how it works. If someone inside it gains full visibility, the system is threatened — because its value depends on ignorance. Contrast with *open‑mode architecture*.
+A system that removes pauses, makes exit costly, and depends on the user not seeing how it works. If someone inside it gains full visibility, the system is threatened, because its value depends on ignorance. Contrast with *open‑mode architecture*.
 
 ---
 
 ## E
 
 **Exit**
-The ability to leave a system with all your data, identity, and history — without disproportionate cost. One of the three structural criteria. If leaving is punished or impractical, exit does not exist regardless of whether a "delete account" button is present.
+The ability to leave a system with all your data, identity, and history: without disproportionate cost. One of the three structural criteria. If leaving is punished or impractical, exit does not exist regardless of whether a "delete account" button is present.
 
 ---
 
@@ -52,34 +52,34 @@ The core evaluation tool of TAS. Eight questions applied to any technology or st
 ## O
 
 **Open‑mode architecture**
-A system that contains pauses, allows exit, and is recoverable. If someone inside it sees the full architecture, the system is not threatened — because its value does not depend on ignorance. Contrast with *closed‑mode architecture*.
+A system that contains pauses, allows exit, and is recoverable. If someone inside it sees the full architecture, the system is not threatened, because its value does not depend on ignorance. Contrast with *closed‑mode architecture*.
 
 ---
 
 ## P
 
 **Pause**
-The ability to stop a system at any moment — a structural place where movement halts and the user can inspect, reflect, and decide whether to continue. One of the three structural criteria. Not the same as "turning it off" — pause implies the ability to resume without loss.
+The ability to stop a system at any moment: a structural place where movement halts and the user can inspect, reflect, and decide whether to continue. One of the three structural criteria. Not the same as "turning it off": pause implies the ability to resume without loss.
 
 **Personalisation** *(diagnostic)*
-When a service collects behavioural data to shape the user's experience — making a designed flow look like the user's own choice. One of the five diagnostic questions. Not inherently harmful, but becomes a problem when it can't be inspected or disabled.
+When a service collects behavioural data to shape the user's experience: making a designed flow look like the user's own choice. One of the five diagnostic questions. Not inherently harmful, but becomes a problem when it can't be inspected or disabled.
 
 ---
 
 ## R
 
 **Recoverability**
-The ability to roll back to a previous state. If something breaks, if an update fails, if a mistake is made — can you undo it? One of the three structural criteria. Without recoverability, every action is a one‑way door.
+The ability to roll back to a previous state. If something breaks, if an update fails, if a mistake is made: can you undo it? One of the three structural criteria. Without recoverability, every action is a one‑way door.
 
 ---
 
 ## T
 
 **Trajectory**
-The direction a project is heading — toward openness (better export, community governance, permissive licensing) or toward closure (license restrictions, cloud dependencies, corporate control). One of the five diagnostic questions. Today's A/T rating is a snapshot; trajectory tells you where you'll be in two years.
+The direction a project is heading: toward openness (better export, community governance, permissive licensing) or toward closure (license restrictions, cloud dependencies, corporate control). One of the five diagnostic questions. Today's A/T rating is a snapshot; trajectory tells you where you'll be in two years.
 
 **Transparency fragility**
-A diagnostic test: if the user could see everything about how a service works — every algorithm, every data flow, every business decision — would they still use it? A service that survives full transparency is built on genuine value. A service that breaks under transparency is built on ignorance. One of the five diagnostic questions.
+A diagnostic test: if the user could see everything about how a service works (every algorithm, every data flow, every business decision) would they still use it? A service that survives full transparency is built on genuine value. A service that breaks under transparency is built on ignorance. One of the five diagnostic questions.
 
 **Transparency Level**
 A scale (T0–T2) measuring architectural openness.
@@ -92,7 +92,7 @@ A scale (T0–T2) measuring architectural openness.
 ## U
 
 **Urgency** *(diagnostic)*
-When a service creates artificial time pressure — forced updates, expiring trials, deprecation deadlines — that disables the user's ability to evaluate. One of the five diagnostic questions. Legitimate urgency (security patches) exists; manufactured urgency serves the vendor.
+When a service creates artificial time pressure (forced updates, expiring trials, deprecation deadlines) that disables the user's ability to evaluate. One of the five diagnostic questions. Legitimate urgency (security patches) exists; manufactured urgency serves the vendor.
 
 ---
 

@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Docmost
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -36,11 +36,11 @@ Knowledge management layer: team documentation, wikis, knowledge bases. Real-tim
 
 ## Technical Autonomy
 
-- [x] Works without internet — fully functional on local network
-- [x] Stores data locally — PostgreSQL database, all content on your server
+- [x] Works without internet: fully functional on local network
+- [x] Stores data locally. PostgreSQL database, all content on your server
 - [x] Does not require external accounts
-- [x] Allows data export — pages exportable as Markdown and HTML
-- [x] Provides offline updates — Docker image, updated manually
+- [x] Allows data export: pages exportable as Markdown and HTML
+- [x] Provides offline updates. Docker image, updated manually
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -50,7 +50,7 @@ Knowledge management layer: team documentation, wikis, knowledge bases. Real-tim
 | Exit                  | ✅     | Export as Markdown. PostgreSQL database directly accessible. Standard formats. |
 | Recoverability        | ✅     | PostgreSQL backup + file storage. Docker-based deployment. Straightforward restore. |
 | Visibility            | ✅     | Fully open source (AGPL-3.0). Source available on GitHub. |
-| External Dependencies | ✅     | Requires PostgreSQL and Redis — both open source. No external service calls. |
+| External Dependencies | ✅     | Requires PostgreSQL and Redis: both open source. No external service calls. |
 
 **Rating key:** ✅ fully meets · ⚠️ partially meets or requires configuration · ❌ does not meet
 
@@ -112,7 +112,7 @@ Background: Docmost is a young AGPL-3.0 project with active development and no e
 | License | ➖ | AGPL-3.0. Open source. |
 | Feature gating | ➖ | All features free currently. No paid tier announced. |
 | Self-hosting | ➖ | Self-hosting is the primary deployment model. |
-| Governance | ➖ | Small team. Open source but early — governance not yet formalized. |
+| Governance | ➖ | Small team. Open source but early: governance not yet formalized. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

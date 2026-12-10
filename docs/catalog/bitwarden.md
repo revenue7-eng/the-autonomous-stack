@@ -23,16 +23,16 @@ last_verified: "never"
 
 # Bitwarden
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Open-source password manager with end-to-end encryption. Available on all platforms. Self-hosted server gives full control over vault data. The official alternative to Vaultwarden — heavier but officially supported.
+Open-source password manager with end-to-end encryption. Available on all platforms. Self-hosted server gives full control over vault data. The official alternative to Vaultwarden: heavier but officially supported.
 
 ## Architectural Role
 
-Security layer. Stores, syncs, and autofills credentials across devices. Self-hosted server handles sync — clients are open source and work with both official and Vaultwarden servers.
+Security layer. Stores, syncs, and autofills credentials across devices. Self-hosted server handles sync: clients are open source and work with both official and Vaultwarden servers.
 
 ## Technical Autonomy
 
@@ -82,7 +82,7 @@ services:
 
 **Direction: stable**
 
-Bitwarden has been AGPL-3.0 since launch. The company monetises through Teams and Enterprise plans (SSO, SCIM, advanced policies) — not by removing community features. Self-hosting is actively supported and documented. The main risk is the growing gap between free and enterprise tiers.
+Bitwarden has been AGPL-3.0 since launch. The company monetises through Teams and Enterprise plans (SSO, SCIM, advanced policies), not by removing community features. Self-hosting is actively supported and documented. The main risk is the growing gap between free and enterprise tiers.
 
 **Signal assessment:**
 

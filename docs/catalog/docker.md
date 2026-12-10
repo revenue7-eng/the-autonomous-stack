@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Docker
 
-> **TAS Score: S3/3 — D3/5** — A3 / T2
-> D3 not D5: Docker Engine is A3/T2 but almost every `docker compose up` depends on Docker Hub (A0/T0) for pulling images — a centralized registry controlled by Docker Inc. that can enforce rate limits, restrict regions, or change terms at any time (D2 Urgency, D3 Hidden cost). Docker Desktop requires a paid subscription for organizations with 250+ employees (D3 Hidden cost). Engagement pressure through Docker Hub's login requirements and pull rate limits nudges users toward paid accounts (D2 Urgency).
+> **TAS Score: S3/3 · D3/5** · A3 / T2
+> D3 not D5: Docker Engine is A3/T2 but almost every `docker compose up` depends on Docker Hub (A0/T0) for pulling images: a centralized registry controlled by Docker Inc. that can enforce rate limits, restrict regions, or change terms at any time (D2 Urgency, D3 Hidden cost). Docker Desktop requires a paid subscription for organizations with 250+ employees (D3 Hidden cost). Engagement pressure through Docker Hub's login requirements and pull rate limits nudges users toward paid accounts (D2 Urgency).
 > **Critical criteria for this category:** Recoverability, Exit.
 
 **Why this matters:** Docker is the most depended-upon technology in the TAS catalog. 43 out of 73 technologies require it. A failure or policy change in Docker's ecosystem affects everything built on top of it. Understanding this dependency honestly is critical.
@@ -32,11 +32,11 @@ last_verified: "never"
 
 ## Brief Description
 
-Platform for developing, shipping, and running applications in lightweight containers. Docker Engine (the runtime) is open source and works fully offline after images are downloaded. But the ecosystem around it — Docker Hub, Docker Desktop, Docker Scout — is increasingly commercial.
+Platform for developing, shipping, and running applications in lightweight containers. Docker Engine (the runtime) is open source and works fully offline after images are downloaded. But the ecosystem around it (Docker Hub, Docker Desktop, Docker Scout) is increasingly commercial.
 
 ## Architectural Role
 
-Compute layer: the foundation that nearly everything else runs on. Docker is to the autonomous stack what an operating system is to applications — invisible when working, catastrophic when broken. Its position as a single point of failure for 43+ technologies makes it the most critical dependency in any self-hosted infrastructure.
+Compute layer: the foundation that nearly everything else runs on. Docker is to the autonomous stack what an operating system is to applications: invisible when working, catastrophic when broken. Its position as a single point of failure for 43+ technologies makes it the most critical dependency in any self-hosted infrastructure.
 
 ## Technical Autonomy
 
@@ -44,7 +44,7 @@ Compute layer: the foundation that nearly everything else runs on. Docker is to 
 - ✅ Stores data locally (images, volumes, configuration)
 - ✅ Does not require external accounts (for Engine)
 - ✅ Allows data export (images via `docker save`, volumes via tar)
-- ⚠️ Image pulls depend on Docker Hub by default — a centralized, rate-limited registry
+- ⚠️ Image pulls depend on Docker Hub by default: a centralized, rate-limited registry
 - ⚠️ Docker Desktop requires login and commercial license for large orgs
 
 ## The Docker Hub problem
@@ -59,7 +59,7 @@ Docker Engine is autonomous. Docker Hub is not. This distinction matters:
 | Docker Desktop | A1 | T0 | Proprietary GUI, requires login, commercial license for large orgs |
 | Docker Scout | A0 | T0 | Cloud-only vulnerability scanning |
 
-When you run `docker compose up`, the runtime is A3 but the image source is A0. This is the dependency that didn't disappear — it moved.
+When you run `docker compose up`, the runtime is A3 but the image source is A0. This is the dependency that didn't disappear: it moved.
 
 **Mitigation:** Use a self-hosted registry (Harbor, Gitea Container Registry, or `registry:2`) to mirror images locally. Pull once, serve from your own infrastructure. This moves image distribution from A0 to A3.
 
@@ -69,7 +69,7 @@ When you run `docker compose up`, the runtime is A3 but the image source is A0. 
 |-----------|--------|----------|
 | Pause | ✅ | Containers can be stopped, started, or paused at any time. All data persists in volumes. |
 | Exit | ✅ | No lock-in to Docker specifically. Images are OCI-standard, compatible with Podman, containerd, CRI-O. |
-| Recoverability | ✅ | Volumes can be backed up. Containers are ephemeral by design — recreate from images anytime. |
+| Recoverability | ✅ | Volumes can be backed up. Containers are ephemeral by design: recreate from images anytime. |
 | Visibility | ✅ | Engine is open source (Moby project). Fully transparent. |
 | External Dependencies | ⚠️ | Docker Hub is the default and implicit dependency for almost every Docker workflow. Rate limits (100 pulls/6h anonymous, 200 authenticated) enforce this dependency. |
 
@@ -107,9 +107,9 @@ docker push localhost:5000/nginx:latest
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — uses Docker to run all services
-- [Family Cloud](../recipes/family-cloud.md) — all services containerized
-- [Monitoring Stack](../recipes/monitoring-stack.md) — monitoring for Docker containers
+- [Minimal Autonomous Server](../recipes/minimal-server.md): uses Docker to run all services
+- [Family Cloud](../recipes/family-cloud.md): all services containerized
+- [Monitoring Stack](../recipes/monitoring-stack.md): monitoring for Docker containers
 
 ## Alternatives
 

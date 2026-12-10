@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Mull
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Firefox fork with telemetry removed and privacy hardened. Applies arkenfox user.
 
 ## Architectural Role
 
-Client-side application layer — web browsing. Hardened Firefox without Mozilla telemetry.
+Client-side application layer: web browsing. Hardened Firefox without Mozilla telemetry.
 
 ## Technical Autonomy
 
@@ -86,4 +86,4 @@ Maintained by DivestOS project. Follows Firefox ESR releases. Small team but con
 
 - **Website:** https://divestos.org/pages/our_apps#mull
 - **Repository:** https://codeberg.org/nicucalcea/nicuca
-- **Docker image:** —
+- **Docker image:** none

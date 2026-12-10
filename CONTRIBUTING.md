@@ -1,6 +1,6 @@
 # Contributing to TAS
 
-Thank you for your interest. TAS is a community-driven project. All contributions are welcome — from fixing typos to adding technology cards, recipes, or translations.
+Thank you for your interest. TAS is a community-driven project. All contributions are welcome: from fixing typos to adding technology cards, recipes, or translations.
 
 ---
 
@@ -18,15 +18,15 @@ Thank you for your interest. TAS is a community-driven project. All contribution
 ### Step-by-step
 
 1. Copy `docs/catalog/template-card.md` to `docs/catalog/your-technology.md`.
-2. Fill in the frontmatter — all fields are required. Pay special attention to:
-   - `depends_on` — list runtime dependencies using catalog slugs (e.g. `["docker", "postgresql"]`)
-   - `optional_deps` — list optional integrations
+2. Fill in the frontmatter: all fields are required. Pay special attention to:
+   - `depends_on`: list runtime dependencies using catalog slugs (e.g. `["docker", "postgresql"]`)
+   - `optional_deps`: list optional integrations
    - `critical_criteria`: copy the set for your category from `CRITICAL_BY_CATEGORY` in `.github/scripts/generate_all.py`, and repeat it in the card's "Critical criteria for this category" line. Every category has one set, chosen from the structural criteria only. A new category needs a new entry there.
    - `parent: Technology Catalog` and `nav_exclude: true`: the card is listed on the Technology Catalog page and in the catalog index, not in the sidebar. The template has `parent` commented out; uncomment it.
    - `last_verified`: the date you checked the card's facts against its sources, as `"YYYY-MM-DD"`. Use `"never"` only if you copied facts without checking them. Update it whenever you re-check a card, even if nothing changed.
 3. Assign an **Autonomy Level** (A0–A3) based on the three structural questions: Pause, Exit, Recoverability.
 4. Assign a **Transparency Level** (T0–T2) based on source code availability.
-5. Fill in the **TAS Score** (`S_/3 — D_/5`). If S < 3 or D < 5, add one sentence explaining the deduction directly under the score line.
+5. Fill in the **TAS Score** (`S_/3 · D_/5`). If S < 3 or D < 5, add one sentence explaining the deduction directly under the score line.
 6. Complete the **Philosophical Assessment** table honestly. If a criterion is ambiguous, explain in the Comments column.
 7. Complete the **Trajectory** section with all four signal rows (License, Feature gating, Self-hosting, Governance). This is required, not optional.
 8. Add your card to `docs/catalog/index.md` in the correct category table.
@@ -51,7 +51,7 @@ Each signal records a **change in the last 3 years**, not the current state. Ove
 
 Before submitting, verify:
 
-- [ ] Frontmatter complete — all fields filled, `depends_on` populated
+- [ ] Frontmatter complete: all fields filled, `depends_on` populated
 - [ ] TAS Score filled with gap explanation if S < 3 or D < 5
 - [ ] Trajectory section present with all 4 signal rows completed
 - [ ] At least one configuration example (docker-compose snippet or equivalent)
@@ -76,7 +76,7 @@ If you believe a technology's Autonomy or Transparency level is incorrect, open 
 
 1. Technology name and current rating
 2. Proposed rating
-3. Evidence — specific signals from the 8 questions that support your assessment
+3. Evidence: specific signals from the 8 questions that support your assessment
 4. Sources (changelogs, license history, documentation)
 
 Cards with active disputes are labeled `rating-disputed` until resolved. If the dispute is accepted, submit a PR updating the card and adding an entry to `trajectory_history` in the frontmatter.
@@ -88,11 +88,11 @@ Cards with active disputes are labeled `rating-disputed` until resolved. If the 
 1. Create a new file in `docs/recipes/` (e.g., `homelab-nas.md`).
 2. Follow this structure:
    - **Title** and brief description
-   - **Goal** — what problem it solves
-   - **Components** — list of technologies used (link to their catalog cards)
+   - **Goal**: what problem it solves
+   - **Components**: list of technologies used (link to their catalog cards)
    - **Step-by-step instructions**
-   - **Failure Modes** — required section (see below)
-   - **Verification** — how to test Pause, Exit, and Recoverability at the stack level
+   - **Failure Modes**: required section (see below)
+   - **Verification**: how to test Pause, Exit, and Recoverability at the stack level
 3. Place code in `code/your-recipe/` and reference it from the recipe.
 
 ### Failure Modes section (required)
@@ -104,7 +104,7 @@ Every recipe must document what happens when critical components fail:
 
 | Component | Failure scenario | Impact | Recovery procedure |
 |-----------|-----------------|--------|--------------------|
-| Vaultwarden | Database corruption | All passwords inaccessible | Restore from Kopia backup — see Recoverability section |
+| Vaultwarden | Database corruption | All passwords inaccessible | Restore from Kopia backup: see Recoverability section |
 | Traefik | Config syntax error | All services unreachable via domain | Access directly via IP:PORT while fixing config |
 | WireGuard | Key mismatch after update | Remote access lost | Requires local/physical access to regenerate peer config |
 ```
@@ -135,7 +135,7 @@ When adding code:
 - Include a `.env.example` with comments explaining each variable.
 - Scripts must be executable and use `set -euo pipefail`.
 - Test that `docker compose up -d` works from a clean clone.
-- Include a `pause-stack.sh` — Pause is a structural criterion, it must be testable.
+- Include a `pause-stack.sh`. Pause is a structural criterion, it must be testable.
 
 ---
 
@@ -144,16 +144,16 @@ When adding code:
 When evaluating a technology, apply the eight questions from the [Infrastructure Audit](docs/how-to-choose.md):
 
 **Structural (determine A-level):**
-1. **Pause** — can you stop it without permanent damage?
-2. **Exit** — can you leave with all your data?
-3. **Recoverability** — can you restore to a known state?
+1. **Pause**: can you stop it without permanent damage?
+2. **Exit**: can you leave with all your data?
+3. **Recoverability**: can you restore to a known state?
 
 **Diagnostic (inform TAS Score D-level and Trajectory):**
-4. **Personalisation** — does it build a behavioural model of you?
-5. **Urgency** — does it manufacture time pressure?
-6. **Hidden cost** — what do you pay besides money?
-7. **Transparency fragility** — does its value depend on your ignorance?
-8. **Trajectory** — is the project moving toward openness or closure?
+4. **Personalisation**: does it build a behavioural model of you?
+5. **Urgency**: does it manufacture time pressure?
+6. **Hidden cost**: what do you pay besides money?
+7. **Transparency fragility**: does its value depend on your ignorance?
+8. **Trajectory**: is the project moving toward openness or closure?
 
 ---
 
@@ -161,7 +161,7 @@ When evaluating a technology, apply the eight questions from the [Infrastructure
 
 - Clear, direct language. No marketing hype. No hedging.
 - When making claims about a technology's behaviour (telemetry, data collection, licensing), cite a source.
-- British or American English — be consistent within a document.
+- British or American English: be consistent within a document.
 - Honesty over promotion. A partial ⚠️ is more useful than a false ✅.
 
 ---

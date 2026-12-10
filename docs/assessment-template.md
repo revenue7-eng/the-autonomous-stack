@@ -82,7 +82,7 @@ Use this template to evaluate any technology against [TAS Assessment Criteria v1
 
 ## Final Score
 
-**S_/3 — D_/5 — A_ / T_**
+**S_/3 · D_/5 · A_ / T_**
 
 ---
 

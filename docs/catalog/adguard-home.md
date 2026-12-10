@@ -23,7 +23,7 @@ last_verified: "never"
 
 # AdGuard Home
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause, External Dependencies.
 
 
@@ -96,7 +96,7 @@ AdGuard Home has been GPL-3.0 since launch. The project is actively maintained, 
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ➖ | GPL-3.0 since launch — no changes. |
+| License | ➖ | GPL-3.0 since launch: no changes. |
 | Feature gating | ➖ | No features moved to paid tier; commercial products are separate. |
 | Self-hosting | ➖ | Installation and documentation consistently improving. |
 | Governance | ➖ | Maintained by AdGuard Ltd.; active community contributions on GitHub. |

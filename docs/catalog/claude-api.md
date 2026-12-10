@@ -23,8 +23,8 @@ nav_exclude: true
 
 # Claude API
 
-> **TAS Score: S0/3 — D2/5** — A0 / T0
-> _(S0: Pause ❌ — service controlled by Anthropic. Exit ❌ — no model export. Recoverability ❌ — no rollback.)_
+> **TAS Score: S0/3 · D2/5** · A0 / T0
+> _(S0: Pause ❌: service controlled by Anthropic. Exit ❌: no model export. Recoverability ❌: no rollback.)_
 > _(D2: Personalisation ⚠️ conversation data processed. Hidden cost ⚠️ data retention policies. Transparency fragility ⚠️ proprietary model.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -42,11 +42,11 @@ Cloud-hosted compute/inference. All processing on Anthropic/cloud infrastructure
 
 ## Technical Autonomy
 
-- [ ] Works without internet — **no, cloud-only**
-- [ ] Stores data locally — **no, data on Anthropic servers**
-- [x] Does not require external accounts — **requires Anthropic account**
-- [ ] Allows data export — **conversation export exists, model cannot be exported**
-- [ ] Provides offline updates — **no**
+- [ ] Works without internet: **no, cloud-only**
+- [ ] Stores data locally: **no, data on Anthropic servers**
+- [x] Does not require external accounts: **requires Anthropic account**
+- [ ] Allows data export: **conversation export exists, model cannot be exported**
+- [ ] Provides offline updates: **no**
 
 ## Philosophical Assessment (whose.world criteria)
 

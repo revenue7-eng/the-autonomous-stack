@@ -23,7 +23,7 @@ last_verified: "never"
 
 # K3s
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 

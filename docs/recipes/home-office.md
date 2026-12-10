@@ -6,7 +6,7 @@ nav_order: 8
 
 # Home Office
 
-Replace Google Workspace, ChatGPT, and Google Search with a self-hosted office stack. Files, notes, AI assistant, private search, and news — all on your hardware, all yours.
+Replace Google Workspace, ChatGPT, and Google Search with a self-hosted office stack. Files, notes, AI assistant, private search, and news: all on your hardware, all yours.
 
 ---
 
@@ -20,7 +20,7 @@ Create a home office that:
 - Aggregates news and articles without algorithms (replacing Google News)
 - Saves articles for later reading without ads (replacing Pocket)
 - Manages passwords securely (replacing LastPass)
-- All runs locally — your work stays on your machine
+- All runs locally: your work stays on your machine
 
 ---
 
@@ -320,7 +320,7 @@ In your browser: Settings → Search Engine → Add custom → `https://search.o
 | **Wallabag** | Disk full | Can't save new articles | Clean old articles or expand storage. |
 | **Vaultwarden** | Database corruption | Passwords inaccessible online | Bitwarden apps have offline cache. Restore from backup. |
 
-**Blast radius:** PostgreSQL is the highest-impact component — takes down Nextcloud and Joplin if it fails. Ollama, SearXNG, FreshRSS, and Wallabag are independent — each failure is isolated.
+**Blast radius:** PostgreSQL is the highest-impact component: takes down Nextcloud and Joplin if it fails. Ollama, SearXNG, FreshRSS, and Wallabag are independent: each failure is isolated.
 
 ---
 
@@ -342,10 +342,10 @@ In your browser: Settings → Search Engine → Add custom → `https://search.o
 
 | Item | One-time | Monthly |
 |------|----------|---------|
-| Mini PC (16 GB RAM recommended) | $200–400 | — |
-| 1 TB SSD | $60–100 | — |
-| Domain (optional) | — | $1/month |
-| Electricity | — | ~$5/month |
+| Mini PC (16 GB RAM recommended) | $200–400 | - |
+| 1 TB SSD | $60–100 | - |
+| Domain (optional) | - | $1/month |
+| Electricity | - | ~$5/month |
 | **Total** | **$260–500** | **~$6/month** |
 
 Compare: Google Workspace ($7/mo) + ChatGPT Plus ($20/mo) + Pocket Premium ($5/mo) + 1Password ($3/mo) = **$35/month = $420/year**. Hardware pays for itself in under a year.

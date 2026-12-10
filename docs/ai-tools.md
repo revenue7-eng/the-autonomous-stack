@@ -5,7 +5,7 @@ nav_order: 5
 
 # AI Tools
 
-AI is where autonomy gets lost fastest — and where the difference between control and dependence is one architectural decision. Every tool below can run without sending your data to someone else's server.
+AI is where autonomy gets lost fastest, and where the difference between control and dependence is one architectural decision. Every tool below can run without sending your data to someone else's server.
 
 Most AI tools exist in two modes: hosted (convenient, dependent) and self-hosted (requires effort, sovereign). TAS scores both. A lower score simply means giving up more control in exchange for convenience.
 
@@ -31,7 +31,7 @@ Training and maintaining models is expensive. Hosted APIs are one way companies 
 </div>
 <div style="border:2px solid #196c2e;border-radius:12px;padding:20px;">
 <div style="font-size:20px;margin-bottom:8px;"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#196c2e;margin-right:8px;vertical-align:middle;"></span>Full Sovereign AI</div>
-<div style="font-size:14px;color:#666;">Air-gapped inference. No internet. Models on local storage, custom fine-tuning, own hardware. Maximum autonomy — requires GPU investment.</div>
+<div style="font-size:14px;color:#666;">Air-gapped inference. No internet. Models on local storage, custom fine-tuning, own hardware. Maximum autonomy: requires GPU investment.</div>
 </div>
 </div>
 
@@ -39,12 +39,12 @@ Training and maintaining models is expensive. Hosted APIs are one way companies 
 
 ## The Two-Mode Problem
 
-Almost every AI product exists in two configurations — and the TAS score changes dramatically between them:
+Almost every AI product exists in two configurations, and the TAS score changes dramatically between them:
 
 | Tool | Self-hosted | Hosted |
 |------|------------|--------|
 | MiroThinker | A3/T2 (open weights, run locally) | A0/T1 (hosted app, account required) |
-| ChatGPT | — | A0/T0 (cloud-only, proprietary) |
+| ChatGPT | - | A0/T0 (cloud-only, proprietary) |
 | Whisper | A3/T2 (run locally) | A0/T0 (OpenAI API) |
 | Stable Diffusion | A3/T2 (ComfyUI local) | A0/T0 (cloud services) |
 
@@ -148,7 +148,7 @@ Local speech-to-text and text-to-speech.
 <div style="font-size:16px;font-weight:600;">Whisper.cpp</div>
 <div style="font-size:12px;color:#888;margin:4px 0;">→ Local alternative to: Google Speech-to-Text, Otter.ai</div>
 <div style="font-size:13px;color:#2ea043;font-weight:600;">A3/T2</div>
-<div style="font-size:13px;color:#666;margin-top:6px;">OpenAI's Whisper model, ported to C++. Runs on CPU. Transcribe audio locally — no data leaves your machine.</div>
+<div style="font-size:13px;color:#666;margin-top:6px;">OpenAI's Whisper model, ported to C++. Runs on CPU. Transcribe audio locally: no data leaves your machine.</div>
 </a>
 <a href="catalog/piper.html" style="display:block;border:1px solid #d0d7de;border-radius:10px;padding:16px;text-decoration:none;color:inherit;">
 <div style="font-size:16px;font-weight:600;">Piper</div>
@@ -169,7 +169,7 @@ Local image generation and editing.
 <div style="font-size:16px;font-weight:600;">ComfyUI</div>
 <div style="font-size:12px;color:#888;margin:4px 0;">→ Local alternative to: Midjourney, DALL-E</div>
 <div style="font-size:13px;color:#2ea043;font-weight:600;">A3/T2</div>
-<div style="font-size:13px;color:#666;margin-top:6px;">Node-based UI for Stable Diffusion and other image models. Full local workflow — generate, edit, upscale. No cloud.</div>
+<div style="font-size:13px;color:#666;margin-top:6px;">Node-based UI for Stable Diffusion and other image models. Full local workflow: generate, edit, upscale. No cloud.</div>
 </a>
 <a href="catalog/automatic1111.html" style="display:block;border:1px solid #d0d7de;border-radius:10px;padding:16px;text-decoration:none;color:inherit;">
 <div style="font-size:16px;font-weight:600;">AUTOMATIC1111</div>

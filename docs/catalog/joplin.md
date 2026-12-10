@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Joplin
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -32,7 +32,7 @@ Open-source note-taking app with end-to-end encryption. Supports Markdown, noteb
 
 ## Architectural Role
 
-Applications layer. Personal knowledge management and note-taking. Can run fully local without any server — sync is optional. Self-hosted Joplin Server adds multi-user sharing.
+Applications layer. Personal knowledge management and note-taking. Can run fully local without any server: sync is optional. Self-hosted Joplin Server adds multi-user sharing.
 
 ## Technical Autonomy
 
@@ -46,7 +46,7 @@ Applications layer. Personal knowledge management and note-taking. Can run fully
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
-| Pause                 | ✅     | Local app — no server required for basic use |
+| Pause                 | ✅     | Local app: no server required for basic use |
 | Exit                  | ✅     | Full export to JEX, Markdown, or raw files |
 | Recoverability        | ✅     | Notes stored as files; standard backup applies |
 | Visibility            | ✅     | AGPL-3.0, fully auditable |
@@ -96,7 +96,7 @@ volumes:
 
 **Direction: stable**
 
-Joplin has been AGPL-3.0 since launch. Joplin Cloud launched as an optional paid sync service — it does not affect self-hosted functionality. The app works completely without any server. Core development has been consistent for 7+ years. Main risk: single primary maintainer.
+Joplin has been AGPL-3.0 since launch. Joplin Cloud launched as an optional paid sync service: it does not affect self-hosted functionality. The app works completely without any server. Core development has been consistent for 7+ years. Main risk: single primary maintainer.
 
 **Signal assessment:**
 

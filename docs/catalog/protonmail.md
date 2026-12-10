@@ -23,28 +23,28 @@ last_verified: "2026-12-10"
 
 # Proton Mail
 
-> **TAS Score: S0/3 — D3/5 · A0 / T1**
-> _(S0: cannot pause, exit cleanly, or recover independently — all mail on Proton servers. D3 not D5: Proton Mail, Calendar, Drive and Bridge share usage statistics by default (D1 Personalisation); IMAP/SMTP access through Bridge needs a paid plan, so free accounts are tied to Proton's own clients (D3 Hidden cost: lock-in via protocol). The closed server is reflected in T1.)_
+> **TAS Score: S0/3 · D3/5 · A0 / T1**
+> _(S0: cannot pause, exit cleanly, or recover independently: all mail on Proton servers. D3 not D5: Proton Mail, Calendar, Drive and Bridge share usage statistics by default (D1 Personalisation); IMAP/SMTP access through Bridge needs a paid plan, so free accounts are tied to Proton's own clients (D3 Hidden cost: lock-in via protocol). The closed server is reflected in T1.)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
 
-Proton Mail is widely used as a "privacy-respecting" alternative to Gmail. It is included to make the trade-offs visible — privacy from Google does not mean autonomy. You are still a tenant on someone else's infrastructure.
+Proton Mail is widely used as a "privacy-respecting" alternative to Gmail. It is included to make the trade-offs visible: privacy from Google does not mean autonomy. You are still a tenant on someone else's infrastructure.
 
 ## Brief Description
 
-Encrypted email service with zero-knowledge architecture. End-to-end encrypted between Proton users. Proton Bridge allows standard email clients (IMAP/SMTP) — but only on paid plans. No self-hosting option.
+Encrypted email service with zero-knowledge architecture. End-to-end encrypted between Proton users. Proton Bridge allows standard email clients (IMAP/SMTP), but only on paid plans. No self-hosting option.
 
 ## Architectural Role
 
-Cannot be self-hosted. All mail stored on Proton's servers in Switzerland. Encryption happens client-side — Proton cannot read your mail, but they control delivery, storage, and access.
+Cannot be self-hosted. All mail stored on Proton's servers in Switzerland. Encryption happens client-side. Proton cannot read your mail, but they control delivery, storage, and access.
 
 ## Technical Autonomy
 
 - [ ] Works without internet
 - [ ] Stores data locally
 - [ ] Does not require external accounts
-- [x] Allows data export (via Proton Mail export tool — MBOX/EML)
+- [x] Allows data export (via Proton Mail export tool: MBOX/EML)
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)

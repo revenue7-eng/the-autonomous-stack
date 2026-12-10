@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Gitea Actions
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Built-in CI/CD for Gitea and Forgejo. GitHub Actions-compatible syntax — pipelines defined in `.gitea/workflows/` YAML files. Act runner executes jobs in Docker containers. No separate CI server needed — CI/CD is part of your Git host.
+Built-in CI/CD for Gitea and Forgejo. GitHub Actions-compatible syntax: pipelines defined in `.gitea/workflows/` YAML files. Act runner executes jobs in Docker containers. No separate CI server needed: CI/CD is part of your Git host.
 
 ## Architectural Role
 
@@ -46,8 +46,8 @@ Applications layer. CI/CD integrated directly into Forgejo/Gitea. The act runner
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
-| Pause                 | ✅     | Part of Forgejo/Gitea — clean stop |
-| Exit                  | ✅     | Workflow YAML is GitHub Actions compatible — portable |
+| Pause                 | ✅     | Part of Forgejo/Gitea: clean stop |
+| Exit                  | ✅     | Workflow YAML is GitHub Actions compatible: portable |
 | Recoverability        | ✅     | Stateless runners; configs in repo |
 | Visibility            | ✅     | MIT license, fully auditable |
 | External Dependencies | ✅     | Runs fully self-contained |
@@ -55,7 +55,7 @@ Applications layer. CI/CD integrated directly into Forgejo/Gitea. The act runner
 ## Configuration (Minimal)
 
 ```yaml
-# Act runner — runs alongside Forgejo/Gitea
+# Act runner: runs alongside Forgejo/Gitea
 services:
   act-runner:
     image: gitea/act_runner:latest

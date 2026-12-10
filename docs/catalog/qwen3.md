@@ -23,7 +23,7 @@ nav_exclude: true
 
 # Qwen3
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [Qwen3 (Apache open)](qwen3.md) · [Qwen3.8-Max weights (Qwen3.8-Max License)](qwen3-8-max.md) · [Qwen-Max (API only)](qwen-max.md)
@@ -37,18 +37,18 @@ Open-weight model family from Alibaba's Qwen team. The original Qwen3 release co
 
 Scope note: from Qwen3.8 on, the line is split by license. Qwen3.8-27B is Apache-2.0 and belongs here. The Qwen3.8-2.4T-A95B flagship weights use the custom Qwen3.8-Max License and are scored on their own card. Switches between a "thinking" mode for reasoning and a "non-thinking" mode for general chat; strong at reasoning, coding, and multilingual tasks (100+ languages).
 
-Small sizes run on consumer hardware; the 235B MoE needs a multi-GPU host. Training data is not published — as with nearly every open-weight model — but the **license on the weights** is fully OSI-approved. The transparency limit here is the training corpus, not usage rights.
+Small sizes run on consumer hardware; the 235B MoE needs a multi-GPU host. Training data is not published (as with nearly every open-weight model) but the **license on the weights** is fully OSI-approved. The transparency limit here is the training corpus, not usage rights.
 
 ## Architectural Role
 
-Compute/inference layer: general-purpose open-weight LLM run on your own hardware. Local alternative to cloud chat and reasoning APIs across the full size range — a 0.6B model on a laptop up to a 235B MoE on a GPU server.
+Compute/inference layer: general-purpose open-weight LLM run on your own hardware. Local alternative to cloud chat and reasoning APIs across the full size range: a 0.6B model on a laptop up to a 235B MoE on a GPU server.
 
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts (self-hosted)
-- [x] Allows data export — Apache-2.0, standard HuggingFace format
+- [x] Allows data export. Apache-2.0, standard HuggingFace format
 - [ ] Hosted DashScope API requires an account and sends data to Alibaba servers
 
 ## Philosophical Assessment (whose.world criteria)
@@ -56,7 +56,7 @@ Compute/inference layer: general-purpose open-weight LLM run on your own hardwar
 | Criterion | Status | Comments |
 | --- | --- | --- |
 | Pause | ✅ | Stop inference. Model weights stay on disk. |
-| Exit | ✅ | Standard model format. Apache-2.0 — no restrictions on use or redistribution. |
+| Exit | ✅ | Standard model format. Apache-2.0: no restrictions on use or redistribution. |
 | Recoverability | ✅ | Re-download from HuggingFace / ModelScope or restore from backup. |
 | Visibility | ✅ | Apache-2.0 across all open sizes. Open weights. Training data not published. |
 | External Dependencies | ⚠️ | Self-hosted: none. Hosted API: Alibaba infrastructure (China-based). |
@@ -64,17 +64,17 @@ Compute/inference layer: general-purpose open-weight LLM run on your own hardwar
 ## Configuration (Minimal)
 
 ```bash
-# Consumer hardware — dense model via Ollama
+# Consumer hardware: dense model via Ollama
 ollama run qwen3
 
-# Server — 235B MoE via vLLM
+# Server: 235B MoE via vLLM
 vllm serve Qwen/Qwen3-235B-A22B --tensor-parallel-size 8
 
 # Or via SGLang
 python -m sglang.launch_server --model Qwen/Qwen3-32B
 ```
 
-_The full range is Apache-2.0, so the same license applies whether you run the 0.6B model or the 235B MoE — only the hardware requirement changes._
+_The full range is Apache-2.0, so the same license applies whether you run the 0.6B model or the 235B MoE, only the hardware requirement changes._
 
 ## Alternatives
 

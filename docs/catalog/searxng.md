@@ -23,7 +23,7 @@ last_verified: "never"
 
 # SearXNG
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies, Pause.
 
 ## Brief Description
@@ -47,7 +47,7 @@ Search layer: replaces Google/Bing as your default search engine. Runs on your s
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Stop container, no data loss. Stateless. |
-| Exit                  | ✅ | Nothing to migrate — configuration is one YAML file. |
+| Exit                  | ✅ | Nothing to migrate: configuration is one YAML file. |
 | Recoverability        | ✅ | Redeploy from config in seconds. |
 | Visibility            | ✅ | AGPL-3.0, fully auditable. |
 | External Dependencies | ⚠️ | Requires internet to query upstream search engines. The search itself is proxied, not local. |
@@ -76,7 +76,7 @@ services:
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| [Google Analytics](google-analytics.md) | A0 / T0 | Google Search itself — tracks everything, profiles users. |
+| [Google Analytics](google-analytics.md) | A0 / T0 | Google Search itself: tracks everything, profiles users. |
 | Whoogle | A3 / T2 | Google results without tracking. Single-engine, less versatile. |
 | Presearch | A1 / T1 | Decentralized search with token incentives. Blockchain dependency. |
 

@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Restic
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
@@ -76,7 +76,7 @@ Automated with cron:
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — alternative to Kopia for backups
+- [Minimal Autonomous Server](../recipes/minimal-server.md): alternative to Kopia for backups
 
 ## Alternatives
 

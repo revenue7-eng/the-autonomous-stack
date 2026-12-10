@@ -23,14 +23,14 @@ last_verified: "2025-05"
 
 # Syncthing
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 >
 > _Assessment criteria: [v1.1](assessment-criteria.md). Context: self-hosted · single-user · Docker._
 
 ## Brief Description
 
-Peer-to-peer file synchronisation tool that keeps folders in sync across multiple devices — without a central server, without cloud accounts, without trusting a third party.
+Peer-to-peer file synchronisation tool that keeps folders in sync across multiple devices: without a central server, without cloud accounts, without trusting a third party.
 
 ## Architectural Role
 
@@ -54,7 +54,7 @@ Storage layer: provides continuous, encrypted file sync between devices over the
 
 | Test | Result | Evidence |
 |------|--------|----------|
-| Is there a documented export mechanism? | ✅ Yes | No export needed. Files ARE your data — they live on your filesystem as regular files. |
+| Is there a documented export mechanism? | ✅ Yes | No export needed. Files ARE your data: they live on your filesystem as regular files. |
 | Does the export include ALL user data? | ✅ Yes | All data is always on disk. Syncthing adds only a `.stfolder` marker and `.stversions` for versioning. |
 | Is the export in a standard, reusable format? | ✅ Yes | Files are in their original format. Stop Syncthing → files remain exactly as they are. |
 | Can another tool import the exported data? | ✅ Yes | Any tool can read the files. No import step needed. |
@@ -65,7 +65,7 @@ Storage layer: provides continuous, encrypted file sync between devices over the
 
 | Test | Result | Evidence |
 |------|--------|----------|
-| Does the service support backups? | ✅ Yes | Files are regular files — any backup tool works. Built-in file versioning (`.stversions`). |
+| Does the service support backups? | ✅ Yes | Files are regular files: any backup tool works. Built-in file versioning (`.stversions`). |
 | Can you restore from backup to a working state? | ✅ Yes | Copy files back. Reinstall Syncthing. Add folder. Done. |
 | Does a restore give you back the SAME state? | ✅ Yes | All data restored. Device IDs regenerated (expected), but no data loss. |
 

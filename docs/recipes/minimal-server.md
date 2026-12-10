@@ -8,7 +8,7 @@ nav_order: 1
 
 Build a fully autonomous server that operates offline, gives you full control over your data, and respects the three ethical principles: **Pause**, **Exit**, and **Recoverability**.
 
-This recipe combines technologies from the TAS catalog — all evaluated at **Autonomy Level A3** (fully autonomous) and **Transparency Level T2** (open source), except where noted.
+This recipe combines technologies from the TAS catalog: all evaluated at **Autonomy Level A3** (fully autonomous) and **Transparency Level T2** (open source), except where noted.
 
 ---
 
@@ -88,16 +88,16 @@ cp -r /path/to/tas/code/minimal-server/* /opt/autonomous-stack/
 cp .env.example .env
 
 # Edit .env with real secrets:
-# AUTHENTIK_SECRET_KEY — generate with: openssl rand -hex 32
-# AUTHENTIK_DB_PASSWORD — generate with: openssl rand -hex 16
+# AUTHENTIK_SECRET_KEY: generate with: openssl rand -hex 32
+# AUTHENTIK_DB_PASSWORD: generate with: openssl rand -hex 16
 nano .env
 
 # Start everything
 docker compose up -d
 ```
 
-→ [`docker-compose.yml`](../../code/minimal-server/docker-compose.yml) — all services  
-→ [`.env.example`](../../code/minimal-server/.env.example) — environment template
+→ [`docker-compose.yml`](../../code/minimal-server/docker-compose.yml): all services  
+→ [`.env.example`](../../code/minimal-server/.env.example): environment template
 
 ### 5. Configure WireGuard (VPN)
 
@@ -170,10 +170,10 @@ sudo crontab -e
 Pause and resume scripts are included in [`code/minimal-server/scripts/`](../../code/minimal-server/scripts/).
 
 ```bash
-# Pause — stops all containers, data stays on disk
+# Pause: stops all containers, data stays on disk
 ./scripts/pause-stack.sh
 
-# Resume — starts all containers
+# Resume: starts all containers
 ./scripts/resume-stack.sh
 ```
 
@@ -189,13 +189,13 @@ What breaks, how badly, and how to recover.
 | Component | Failure scenario | Impact | Recovery |
 |-----------|-----------------|--------|----------|
 | **Docker** | Daemon crash or failed start | All containerised services down | `sudo systemctl restart docker`, then `docker compose up -d` |
-| **WireGuard** | Key mismatch after OS update | Remote access lost | Requires local/physical access — regenerate peer config, restart with `systemctl restart wg-quick@wg0` |
+| **WireGuard** | Key mismatch after OS update | Remote access lost | Requires local/physical access: regenerate peer config, restart with `systemctl restart wg-quick@wg0` |
 | **AdGuard Home** | Service down or misconfigured DNS | DNS resolution fails for all network devices | Set device DNS to `1.1.1.1` temporarily; fix AdGuard config and restart container |
-| **Authentik** | PostgreSQL database corruption | SSO login fails — all SSO-protected services inaccessible | Restore Authentik DB from Kopia backup; or access services directly via IP:PORT |
+| **Authentik** | PostgreSQL database corruption | SSO login fails: all SSO-protected services inaccessible | Restore Authentik DB from Kopia backup; or access services directly via IP:PORT |
 | **Syncthing** | Conflict storm on large folder | Files duplicated with conflict copies | Pause sync, resolve conflicts in Syncthing UI, resume |
 | **Kopia** | Backup repository corruption | Snapshots unreadable | Run `kopia repository validate-cache`; restore from last valid snapshot |
-| **Uptime Kuma** | Service down | No monitoring alerts | Non-critical — restart container; all other services unaffected |
-| **Jellyfin** | Database corruption | Library metadata lost; playback still works | Delete Jellyfin DB, rescan library — metadata regenerates automatically |
+| **Uptime Kuma** | Service down | No monitoring alerts | Non-critical: restart container; all other services unaffected |
+| **Jellyfin** | Database corruption | Library metadata lost; playback still works | Delete Jellyfin DB, rescan library: metadata regenerates automatically |
 | **Forgejo** | Data volume failure | Git repositories inaccessible | Restore `/opt/autonomous-stack/data/forgejo` from Kopia backup |
 
 **Blast radius note:** AdGuard Home and Authentik have the highest impact. AdGuard failure breaks DNS for the whole network. Authentik failure locks SSO-protected services. Verify these two first after any system restart.

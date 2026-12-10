@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Wallabag
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -32,7 +32,7 @@ Self-hosted read-it-later service. Save articles from the web, strip ads and clu
 
 ## Architectural Role
 
-Applications layer: personal article archive. Save articles you want to read later, annotate, tag, and search. Content is extracted and stored permanently — articles survive even if the original website goes down.
+Applications layer: personal article archive. Save articles you want to read later, annotate, tag, and search. Content is extracted and stored permanently: articles survive even if the original website goes down.
 
 ## Technical Autonomy
 

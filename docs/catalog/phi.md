@@ -23,12 +23,12 @@ nav_exclude: true
 
 # Phi
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Microsoft Research's small-but-capable open-weight family — Phi-4 (14B) and its variants (Phi-4-mini, Phi-4-multimodal, Phi-4-reasoning). The Phi-4 weights are published on HuggingFace under the **MIT license**: no usage restrictions, with commercial use, fine-tuning, and redistribution all permitted without royalty. Trained heavily on synthetic data, Phi-4 punches well above its size on math and reasoning and runs comfortably on consumer hardware via Ollama, llama.cpp, and vLLM. MIT is fully OSI-approved → a clean T2; the training data itself is not released.
+Microsoft Research's small-but-capable open-weight family. Phi-4 (14B) and its variants (Phi-4-mini, Phi-4-multimodal, Phi-4-reasoning). The Phi-4 weights are published on HuggingFace under the **MIT license**: no usage restrictions, with commercial use, fine-tuning, and redistribution all permitted without royalty. Trained heavily on synthetic data, Phi-4 punches well above its size on math and reasoning and runs comfortably on consumer hardware via Ollama, llama.cpp, and vLLM. MIT is fully OSI-approved → a clean T2; the training data itself is not released.
 
 Small opening arc worth noting: Phi-4 first shipped on Azure under a Microsoft Research License (Dec 2024), then the weights were released MIT on HuggingFace (Jan 2025).
 
@@ -41,7 +41,7 @@ Compute/inference layer: efficient small models for local reasoning and coding o
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts (self-hosted)
-- [x] Allows data export — MIT, standard HuggingFace format
+- [x] Allows data export: MIT, standard HuggingFace format
 - [ ] Hosted Azure AI Foundry option requires an account and per-token billing
 
 ## Philosophical Assessment (whose.world criteria)
@@ -49,7 +49,7 @@ Compute/inference layer: efficient small models for local reasoning and coding o
 | Criterion | Status | Comments |
 | --- | --- | --- |
 | Pause | ✅ | Stop inference. Model weights stay on disk. |
-| Exit | ✅ | Standard model format. MIT — no restrictions on use or redistribution. |
+| Exit | ✅ | Standard model format. MIT: no restrictions on use or redistribution. |
 | Recoverability | ✅ | Re-download from HuggingFace or restore from backup. |
 | Visibility | ✅ | MIT-licensed open weights. Training data not published (synthetic-heavy). |
 | External Dependencies | ⚠️ | Self-hosted: none. Hosted option: Azure. |
@@ -69,7 +69,7 @@ vllm serve microsoft/phi-4
 | Alternative | Autonomy | Notes |
 | --- | --- | --- |
 | [Qwen3](qwen3.md) | A3 / T2 | Apache open weights, broader size range. |
-| [Gemma 4](gemma-4.md) | A3 / T2 | Apache — comparable small / edge sizes. |
+| [Gemma 4](gemma-4.md) | A3 / T2 | Apache: comparable small / edge sizes. |
 | [Mistral](mistral.md) | A3 / T2 | Apache open-weight family. |
 
 ---
@@ -86,7 +86,7 @@ Background: later Phi-4 variants (mini, multimodal, reasoning) are MIT as well.
 
 | Signal | Status | Evidence |
 | --- | --- | --- |
-| License | ➖ | MIT — OSI-approved, no usage restrictions. |
+| License | ➖ | MIT: OSI-approved, no usage restrictions. |
 | Feature gating | ➖ | Full weights released; variants (mini, multimodal, reasoning) also open. |
 | Self-hosting | ➖ | Standard formats. Ollama, vLLM, llama.cpp, TGI. |
 | Governance | ➖ | Microsoft-controlled project, but MIT removes license risk. |

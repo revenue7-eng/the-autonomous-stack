@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Signal
 
-> **TAS Score: S2/3 — D4/5** — A2 / T2
+> **TAS Score: S2/3 · D4/5** · A2 / T2
 > _S2 not S3: Exit = Partial-E1 (proprietary backup format). D4 not D5: phone number required (D3 Hidden cost: identity cost)._
 > **Critical criteria for this category:** Exit, External Dependencies.
 >
@@ -30,11 +30,11 @@ parent: Technology Catalog
 
 ## Brief Description
 
-End-to-end encrypted messenger with voice and video calls. No ads, no trackers, no data collection. The Signal Protocol is the gold standard for messaging encryption — adopted by WhatsApp, Google Messages, and others.
+End-to-end encrypted messenger with voice and video calls. No ads, no trackers, no data collection. The Signal Protocol is the gold standard for messaging encryption: adopted by WhatsApp, Google Messages, and others.
 
 ## Architectural Role
 
-Client-side application layer — messaging. Server component is open-source but centralized (run by Signal Foundation). All encryption happens on-device.
+Client-side application layer: messaging. Server component is open-source but centralized (run by Signal Foundation). All encryption happens on-device.
 
 ---
 
@@ -43,7 +43,7 @@ Client-side application layer — messaging. Server component is open-source but
 ### Context
 
 ```
-deployment: mobile app (not self-hosted — no server component for end users)
+deployment: mobile app (not self-hosted: no server component for end users)
 scale: single-user
 platform: Android (APK from signal.org)
 ```
@@ -113,7 +113,7 @@ platform: Android (APK from signal.org)
 | Claim | Challenge | Resolution |
 |-------|-----------|------------|
 | **A2** | "But you CAN migrate to a new device with all your data" | Yes, but only to another Signal instance. Partial-E1 is clear: proprietary format. Under v1.1, this caps at A2. |
-| **A2** | Most messaging apps are A0 — isn't A2 unfair? | A2 is not a penalty. It accurately describes: you can pause and recover, but you cannot exit to a non-Signal tool with your data. |
+| **A2** | Most messaging apps are A0: isn't A2 unfair? | A2 is not a penalty. It accurately describes: you can pause and recover, but you cannot exit to a non-Signal tool with your data. |
 | **T2** | Server federation not supported | T2 measures code visibility. Code is public and auditable. Operational centralization is separate from transparency. |
 | **T2** | Can't self-host the server practically | Same as above. T-level is about code access, not operational independence. |
 | **D4** | Phone number is "just registration" | It's a real identity cost. You cannot use Signal without revealing a phone number to telecom infrastructure. D3 concern is correct. |
@@ -127,13 +127,13 @@ Signal reaches A3 if either:
 - Backup format is publicly documented and at least one third-party tool can parse it → S2 becomes Yes
 - Signal adopts an open export format (e.g., JSON message archive) → S2 becomes Yes
 
-This is not a criticism. It is a measurement. A2/T2 is a strong rating — it means you control everything except portability of message history.
+This is not a criticism. It is a measurement. A2/T2 is a strong rating: it means you control everything except portability of message history.
 
 ---
 
 ## Configuration (Minimal)
 
-No server deployment — Signal is a client application. Install from:
+No server deployment. Signal is a client application. Install from:
 - **Android**: signal.org/android (APK direct download)
 - **iOS**: App Store
 - **Desktop**: signal.org/download
@@ -176,5 +176,5 @@ Signal Foundation is a nonprofit. The protocol is widely adopted and audited. No
 - **Website:** https://signal.org
 - **Documentation:** https://support.signal.org
 - **Repository:** https://github.com/signalapp
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://community.signalusers.org

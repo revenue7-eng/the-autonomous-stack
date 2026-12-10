@@ -8,7 +8,7 @@ nav_order: 4
 
 Replace Google Photos, Google Drive, iCloud, and LastPass with a self-hosted family cloud that you own. All data stays on your hardware. No subscriptions, no storage limits, no one scanning your photos.
 
-This recipe combines technologies from the TAS catalog — all evaluated at **Autonomy Level A3** and **Transparency Level T2** (open source).
+This recipe combines technologies from the TAS catalog: all evaluated at **Autonomy Level A3** and **Transparency Level T2** (open source).
 
 ---
 
@@ -434,7 +434,7 @@ sudo crontab -e
 **Photos (Immich):**
 - Install the Immich app on every family phone (iOS and Android)
 - Point it at `https://photos.family.local`
-- Enable auto-backup — all photos sync automatically
+- Enable auto-backup: all photos sync automatically
 
 **Files (Nextcloud):**
 - Install the Nextcloud app on phones and desktops
@@ -460,15 +460,15 @@ What breaks, how badly, and how to recover.
 |-----------|-----------------|--------|----------|
 | **Caddy** | Config error or crash | All services unreachable via domain | Access services directly via IP:PORT. Fix Caddyfile, `docker compose restart caddy` |
 | **PostgreSQL** | Database corruption | Immich and Nextcloud lose metadata (photos/files still on disk) | Restore from Kopia backup: `docker exec kopia kopia snapshot restore <id> /source/postgres` |
-| **Redis** | Service down | Nextcloud slow, Immich queues paused | Non-critical — `docker compose restart redis`. Data regenerates. |
+| **Redis** | Service down | Nextcloud slow, Immich queues paused | Non-critical: `docker compose restart redis`. Data regenerates. |
 | **Immich** | Server crash | Photo upload paused, web UI down | Photos stay on phones. `docker compose restart immich-server`. Uploads resume automatically. |
 | **Nextcloud** | PHP error or update failure | Files inaccessible via web | Files still on disk at `data/nextcloud/`. Fix via `docker exec nextcloud occ maintenance:repair` |
-| **Vaultwarden** | Database corruption | Passwords inaccessible | Bitwarden apps have offline cache — passwords still accessible on devices. Restore Vaultwarden data from Kopia. |
-| **Syncthing** | Conflict on shared folder | Duplicate files with `.sync-conflict` suffix | Resolve in Syncthing UI. No data loss — both versions kept. |
+| **Vaultwarden** | Database corruption | Passwords inaccessible | Bitwarden apps have offline cache: passwords still accessible on devices. Restore Vaultwarden data from Kopia. |
+| **Syncthing** | Conflict on shared folder | Duplicate files with `.sync-conflict` suffix | Resolve in Syncthing UI. No data loss: both versions kept. |
 | **Kopia** | Backup disk full | New backups fail | Clean old snapshots: `kopia snapshot delete`. Add more storage. |
 | **WireGuard** | Key mismatch after phone reset | Remote access lost for that device | Generate new peer key, update server config, restart WireGuard. |
 
-**Blast radius:** PostgreSQL is the highest-impact single point of failure — it takes down both Immich and Nextcloud metadata. Ensure Kopia backups run daily and test restore periodically.
+**Blast radius:** PostgreSQL is the highest-impact single point of failure: it takes down both Immich and Nextcloud metadata. Ensure Kopia backups run daily and test restore periodically.
 
 **Quick recovery:**
 
@@ -505,8 +505,8 @@ docker compose up -d
 ## Maintenance
 
 **Weekly:**
-- Check Kopia backup status — verify latest snapshot exists
-- Check Immich — ensure photo upload queue is empty
+- Check Kopia backup status: verify latest snapshot exists
+- Check Immich: ensure photo upload queue is empty
 
 **Monthly:**
 - Update containers: `docker compose pull && docker compose up -d`
@@ -524,11 +524,11 @@ docker compose up -d
 
 | Item | One-time | Monthly |
 |------|----------|---------|
-| Mini PC (e.g. Intel NUC, Beelink) | $150–300 | — |
-| 2 TB SSD (main storage) | $100–150 | — |
-| External HDD for backups | $50–80 | — |
-| Domain name (optional) | — | $1/month |
-| Electricity | — | ~$5/month |
+| Mini PC (e.g. Intel NUC, Beelink) | $150–300 | - |
+| 2 TB SSD (main storage) | $100–150 | - |
+| External HDD for backups | $50–80 | - |
+| Domain name (optional) | - | $1/month |
+| Electricity | - | ~$5/month |
 | **Total** | **$300–530** | **~$6/month** |
 
 Compare: Google One 2TB ($10/month) + iCloud 2TB ($10/month) + LastPass Family ($4/month) = **$24/month = $288/year**. The hardware pays for itself in 1–2 years.

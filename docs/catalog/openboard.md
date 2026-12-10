@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # OpenBoard
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Visibility, External Dependencies.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Open-source Android keyboard based on AOSP keyboard. No internet permission, no 
 
 ## Architectural Role
 
-Client-side input layer — keyboard. No network access.
+Client-side input layer: keyboard. No network access.
 
 ## Technical Autonomy
 
@@ -89,4 +89,4 @@ Background: development has largely stopped, and HeliBoard has taken over as the
 
 - **Website:** https://github.com/openboard-team/openboard
 - **Repository:** https://github.com/openboard-team/openboard
-- **Docker image:** —
+- **Docker image:** none

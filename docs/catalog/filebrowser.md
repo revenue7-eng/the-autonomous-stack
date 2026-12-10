@@ -23,7 +23,7 @@ last_verified: "never"
 
 # File Browser
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -37,9 +37,9 @@ Applications/utility layer: web file manager for your server. Gives non-technica
 ## Technical Autonomy
 
 - ✅ Works without internet
-- ✅ Files are plain files on disk — no database, no abstraction
+- ✅ Files are plain files on disk: no database, no abstraction
 - ✅ Does not require external accounts
-- ✅ Nothing to export — files are already on your filesystem
+- ✅ Nothing to export: files are already on your filesystem
 - ✅ Single binary, no dependencies
 
 ## Philosophical Assessment (whose.world criteria)
@@ -69,7 +69,7 @@ services:
 
 ## Related Recipes
 
-- [Family Cloud](../recipes/family-cloud.md) — add File Browser for direct file access
+- [Family Cloud](../recipes/family-cloud.md): add File Browser for direct file access
 
 ## Alternatives
 

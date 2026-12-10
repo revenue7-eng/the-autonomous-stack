@@ -22,17 +22,17 @@ parent: Technology Catalog
 
 # Standard Notes
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
+> **TAS Score: S3/3 · D4/5** · A3 / T2
 > _(D4 not D5: acquired by Proton in 2024, a governance change inside the 3-year window (D5 Trajectory).)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-End-to-end encrypted notes app. Cross-platform (Android, iOS, desktop, web). Self-hostable sync server. Plain text notes with optional rich editors. Longevity-focused — designed to last 100 years.
+End-to-end encrypted notes app. Cross-platform (Android, iOS, desktop, web). Self-hostable sync server. Plain text notes with optional rich editors. Longevity-focused: designed to last 100 years.
 
 ## Architectural Role
 
-Application layer — notes and documents. E2E encrypted sync between devices.
+Application layer: notes and documents. E2E encrypted sync between devices.
 
 ## Technical Autonomy
 

@@ -23,12 +23,12 @@ last_verified: "never"
 
 # Mealie
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Self-hosted recipe manager and meal planner. Import recipes from any URL with automatic ingredient parsing, plan weekly meals, generate shopping lists, and manage a family cookbook — all without ads or subscriptions.
+Self-hosted recipe manager and meal planner. Import recipes from any URL with automatic ingredient parsing, plan weekly meals, generate shopping lists, and manage a family cookbook: all without ads or subscriptions.
 
 ## Architectural Role
 
@@ -71,14 +71,14 @@ services:
 
 ## Related Recipes
 
-- [Family Cloud](../recipes/family-cloud.md) — add Mealie for family meal planning
+- [Family Cloud](../recipes/family-cloud.md): add Mealie for family meal planning
 
 ## Alternatives
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
 | Tandoor Recipes | A3 / T2 | More complex, more features. Django-based. PostgreSQL required. |
-| Grocy | A3 / T2 | Broader scope — grocery management, not just recipes. |
+| Grocy | A3 / T2 | Broader scope: grocery management, not just recipes. |
 | Paprika | A1 / T0 | Paid app, cloud sync, proprietary. Good UI but no self-hosting. |
 
 ---

@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Aegis Authenticator
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Recoverability, Exit.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Open-source 2FA authenticator for Android. Encrypted vault with biometric unlock
 
 ## Architectural Role
 
-Client-side security layer — two-factor authentication. Purely local, no cloud component.
+Client-side security layer: two-factor authentication. Purely local, no cloud component.
 
 ## Technical Autonomy
 
@@ -86,5 +86,5 @@ Mature, well-maintained. Android only (no iOS). Active development with regular 
 - **Website:** https://getaegis.app
 - **Documentation:** https://github.com/beemdevelopment/Aegis/wiki
 - **Repository:** https://github.com/beemdevelopment/Aegis
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/beemdevelopment/Aegis/discussions

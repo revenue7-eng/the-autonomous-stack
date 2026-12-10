@@ -23,7 +23,7 @@ last_verified: "never"
 
 # BookStack
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -32,25 +32,25 @@ Open-source, self-hosted wiki platform built with PHP and Laravel. Organizes con
 
 ## Architectural Role
 
-Knowledge management layer: internal documentation, team wikis, knowledge bases. Standalone — no ecosystem dependencies.
+Knowledge management layer: internal documentation, team wikis, knowledge bases. Standalone: no ecosystem dependencies.
 
 ## Technical Autonomy
 
-- [x] Works without internet — fully functional on local network
-- [x] Stores data locally — MySQL/MariaDB, all content on your server
+- [x] Works without internet: fully functional on local network
+- [x] Stores data locally. MySQL/MariaDB, all content on your server
 - [x] Does not require external accounts
-- [x] Allows data export — pages exportable as HTML, PDF, plain text, Markdown; bulk export via API and CLI
-- [x] Provides offline updates — Git-based updates or Docker image
+- [x] Allows data export: pages exportable as HTML, PDF, plain text, Markdown; bulk export via API and CLI
+- [x] Provides offline updates. Git-based updates or Docker image
 
 ## Philosophical Assessment (whose.world criteria)
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Stop the server. Data persists in MySQL. Resume without loss. |
-| Exit                  | ✅     | Export in four formats per page. Bulk export available. Standard MySQL database — directly accessible. |
+| Exit                  | ✅     | Export in four formats per page. Bulk export available. Standard MySQL database: directly accessible. |
 | Recoverability        | ✅     | MySQL backup + file storage. Standard restore process. Docker simplifies recovery. |
 | Visibility            | ✅     | Fully open source (MIT). Single codebase, no enterprise split. All features available to all users. |
-| External Dependencies | ✅     | Requires PHP and MySQL — both open source and self-hosted. No external service calls. |
+| External Dependencies | ✅     | Requires PHP and MySQL: both open source and self-hosted. No external service calls. |
 
 **Rating key:** ✅ fully meets · ⚠️ partially meets or requires configuration · ❌ does not meet
 
@@ -112,7 +112,7 @@ Background: BookStack has been maintained since 2015 by a single developer (Dan 
 | License | ➖ | MIT. No changes in 10 years. |
 | Feature gating | ➖ | All features free. No paid tier. |
 | Self-hosting | ➖ | Self-hosting is the only deployment model. |
-| Governance | ➖ | Single maintainer with transparent development. Independent — no corporate backing. |
+| Governance | ➖ | Single maintainer with transparent development. Independent: no corporate backing. |
 
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 

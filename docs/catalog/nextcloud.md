@@ -23,7 +23,7 @@ last_verified: "2025-05"
 
 # Nextcloud
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
+> **TAS Score: S3/3 · D4/5** · A3 / T2
 > _D4 not D5: push notification server is centralized by default (D3 Hidden cost: centralized infrastructure)._
 > **Critical criteria for this category:** Exit, Recoverability.
 >
@@ -31,7 +31,7 @@ last_verified: "2025-05"
 
 ## Brief Description
 
-Self-hosted cloud platform providing file sync, calendar, contacts, email, office documents, video calls, and more — all under your control. The most comprehensive open-source alternative to Google Workspace and Microsoft 365.
+Self-hosted cloud platform providing file sync, calendar, contacts, email, office documents, video calls, and more: all under your control. The most comprehensive open-source alternative to Google Workspace and Microsoft 365.
 
 ## Architectural Role
 
@@ -45,7 +45,7 @@ Applications layer: central hub for personal and team productivity. Replaces mul
 
 | Test | Result | Evidence |
 |------|--------|----------|
-| Can you stop the process without a special shutdown procedure? | ✅ Yes | `docker stop nextcloud` — clean shutdown. |
+| Can you stop the process without a special shutdown procedure? | ✅ Yes | `docker stop nextcloud`: clean shutdown. |
 | After stopping, is all data still on disk in a readable state? | ✅ Yes | Files in volume. Database in PostgreSQL/MariaDB volume. All on disk. |
 | Can you restart and continue where you left off? | ✅ Yes | `docker start` → all files, calendar, contacts intact. |
 
@@ -56,7 +56,7 @@ Applications layer: central hub for personal and team productivity. Replaces mul
 | Test | Result | Evidence |
 |------|--------|----------|
 | Is there a documented export mechanism? | ✅ Yes | Files: copy from volume. Calendar: CalDAV export (`.ics`). Contacts: CardDAV export (`.vcf`). Database: `pg_dump`. |
-| Does the export include ALL user data? | ✅ Yes | Files, calendar events, contacts, notes, bookmarks — all exportable. App-specific data via database dump. |
+| Does the export include ALL user data? | ✅ Yes | Files, calendar events, contacts, notes, bookmarks: all exportable. App-specific data via database dump. |
 | Is the export in a standard, reusable format? | ✅ Yes | Files are ordinary files. Calendar uses iCalendar (`.ics`). Contacts use vCard (`.vcf`). All open standards. |
 | Can another tool import the exported data? | ✅ Yes | Any CalDAV/CardDAV client reads the exports. Files are files. |
 
@@ -105,8 +105,8 @@ Applications layer: central hub for personal and team productivity. Replaces mul
 
 | Claim | Challenge | Resolution |
 |-------|-----------|------------|
-| **A3: fully autonomous** | Depends on Docker and PostgreSQL — multi-layer dependency | Docker and PostgreSQL are both A3/T2. The dependency is on open-source infrastructure, not on a vendor. Noted in `depends_on`. |
-| **A3: fully autonomous** | Push notifications route through Nextcloud GmbH server by default | Self-hosting the push proxy is possible. Without push, all features work — only mobile notifications are delayed. Captured as D3 concern. |
+| **A3: fully autonomous** | Depends on Docker and PostgreSQL: multi-layer dependency | Docker and PostgreSQL are both A3/T2. The dependency is on open-source infrastructure, not on a vendor. Noted in `depends_on`. |
+| **A3: fully autonomous** | Push notifications route through Nextcloud GmbH server by default | Self-hosting the push proxy is possible. Without push, all features work, only mobile notifications are delayed. Captured as D3 concern. |
 | **D4: not D5** | Enterprise apps are closed source | Enterprise apps are separate products. The core Nextcloud server and all community apps are AGPL-3.0. No core feature has moved to enterprise-only. |
 | **T2: open source** | Some Nextcloud apps developed by Nextcloud GmbH have contributor license agreements | CLA exists for Nextcloud GmbH-developed apps. Community apps do not require CLA. The CLA allows dual-licensing but the AGPL code remains AGPL. |
 

@@ -23,17 +23,17 @@ last_verified: "never"
 
 # Jenkins
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> **TAS Score: S3/3 · D4/5 · A3 / T2**
 > _(D4 not D5: Jenkins sends anonymous usage statistics to the Jenkins project by default; administrators have to opt out (D1 Personalisation).)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-The most widely deployed open-source CI/CD server. 1800+ plugins. Pipeline-as-code via Jenkinsfile. Java-based, runs anywhere. The reference implementation for self-hosted CI/CD — battle-tested at any scale since 2011 (originally Hudson, 2004).
+The most widely deployed open-source CI/CD server. 1800+ plugins. Pipeline-as-code via Jenkinsfile. Java-based, runs anywhere. The reference implementation for self-hosted CI/CD: battle-tested at any scale since 2011 (originally Hudson, 2004).
 
 ## Architectural Role
 
-Applications layer. CI/CD pipeline orchestration. Highly flexible — can build, test, deploy anything through its plugin ecosystem. Heavier than Woodpecker or Gitea Actions but more powerful for complex enterprise pipelines.
+Applications layer. CI/CD pipeline orchestration. Highly flexible: can build, test, deploy anything through its plugin ecosystem. Heavier than Woodpecker or Gitea Actions but more powerful for complex enterprise pipelines.
 
 ## Technical Autonomy
 
@@ -90,7 +90,7 @@ volumes:
 
 **Direction: stable**
 
-Jenkins has been MIT licensed since its fork from Hudson in 2011. The Jenkins project is governed by the Continuous Delivery Foundation (Linux Foundation). Development has slowed — most innovation happens in the plugin ecosystem rather than the core. No commercial entity controls Jenkins. For new projects, lighter alternatives like Woodpecker may be preferable, but Jenkins remains the most battle-tested option for complex pipelines.
+Jenkins has been MIT licensed since its fork from Hudson in 2011. The Jenkins project is governed by the Continuous Delivery Foundation (Linux Foundation). Development has slowed: most innovation happens in the plugin ecosystem rather than the core. No commercial entity controls Jenkins. For new projects, lighter alternatives like Woodpecker may be preferable, but Jenkins remains the most battle-tested option for complex pipelines.
 
 **Signal assessment:**
 

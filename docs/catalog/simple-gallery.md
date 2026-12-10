@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Simple Gallery
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Offline photo and video gallery for Android. No cloud, no tracking, no internet 
 
 ## Architectural Role
 
-Client-side application layer — media viewer. Purely local, no network component.
+Client-side application layer: media viewer. Purely local, no network component.
 
 ## Technical Autonomy
 
@@ -45,9 +45,9 @@ Client-side application layer — media viewer. Purely local, no network compone
 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
-| Pause                 | ✅     | Nothing to pause — purely local. |
+| Pause                 | ✅     | Nothing to pause: purely local. |
 | Exit                  | ✅     | Photos are standard files. No app lock-in. |
-| Recoverability        | ✅     | Nothing stored in app — reads filesystem. |
+| Recoverability        | ✅     | Nothing stored in app: reads filesystem. |
 | Visibility            | ✅     | Fully open-source. |
 | External Dependencies | ✅     | Zero network dependencies. |
 
@@ -55,7 +55,7 @@ Client-side application layer — media viewer. Purely local, no network compone
 
 ## Configuration (Minimal)
 
-Install from F-Droid (search "Fossify Gallery" — the maintained fork).
+Install from F-Droid (search "Fossify Gallery": the maintained fork).
 
 ## Related Recipes
 
@@ -81,7 +81,7 @@ Background: the original Simple Mobile Tools was sold to ZipoApps in December 20
 |--------|--------|----------|
 | License | ➖ | GPL-3.0. Fork preserved the license. |
 | Feature gating | ➖ | All features free. |
-| Self-hosting | ➖ | Client app — nothing to host. |
+| Self-hosting | ➖ | Client app, nothing to host. |
 | Governance | ➖ | Original sold to ZipoApps in December 2023, just before the window; the Fossify fork scored here is community-governed. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
@@ -90,5 +90,5 @@ Background: the original Simple Mobile Tools was sold to ZipoApps in December 20
 
 - **Website:** https://github.com/FossifyOrg/Gallery
 - **Repository:** https://github.com/FossifyOrg/Gallery
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/FossifyOrg/Gallery/discussions

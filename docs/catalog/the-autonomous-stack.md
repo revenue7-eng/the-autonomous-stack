@@ -23,8 +23,8 @@ last_verified: "never"
 
 # The Autonomous Stack (TAS)
 
-> **TAS Score: S2/3 — D5/5** — A2 / T2
-> S2 not S3: code and content are fully open and cloneable (S1 Pause, partial); exit is clean — `git clone` gives you everything (S2 Exit); but recoverability depends on GitHub — if the repo is suspended or GitHub Pages goes down, the live site disappears (S3 Recovery). The project cannot currently be paused and resumed independently of GitHub's infrastructure.
+> **TAS Score: S2/3 · D5/5** · A2 / T2
+> S2 not S3: code and content are fully open and cloneable (S1 Pause, partial); exit is clean: `git clone` gives you everything (S2 Exit); but recoverability depends on GitHub: if the repo is suspended or GitHub Pages goes down, the live site disappears (S3 Recovery). The project cannot currently be paused and resumed independently of GitHub's infrastructure.
 > **Critical criteria for this category:** Exit, Recoverability.
 
 **Why it's in the catalog:** A framework for digital autonomy should evaluate itself by its own criteria. TAS currently depends on GitHub for hosting, CI/CD, and delivery. This card documents that dependency honestly and outlines a path toward A3.
@@ -32,30 +32,30 @@ last_verified: "never"
 
 ## Brief Description
 
-An open-source decision framework for evaluating and building infrastructure you control. Eight questions, a technology catalog, deployment recipes, and interactive visualizations — all generated from structured data in a single repository.
+An open-source decision framework for evaluating and building infrastructure you control. Eight questions, a technology catalog, deployment recipes, and interactive visualizations: all generated from structured data in a single repository.
 
 ## Architectural Role
 
-Meta-framework: TAS is not infrastructure you deploy — it is a tool for deciding what infrastructure to deploy. It produces assessments, comparisons, and deployment guides. The project itself runs as a static site on GitHub Pages with GitHub Actions for automation.
+Meta-framework: TAS is not infrastructure you deploy: it is a tool for deciding what infrastructure to deploy. It produces assessments, comparisons, and deployment guides. The project itself runs as a static site on GitHub Pages with GitHub Actions for automation.
 
 ## Technical Autonomy
 
 - ✅ All content is open source (MIT for code, CC BY-SA 4.0 for docs)
-- ✅ Full data export — `git clone` captures 100% of the project
+- ✅ Full data export: `git clone` captures 100% of the project
 - ✅ No external accounts required to use the content (read-only)
-- ⚠️ Site delivery depends on GitHub Pages — no self-hosted mirror
-- ⚠️ CI/CD depends on GitHub Actions — automation breaks without GitHub
+- ⚠️ Site delivery depends on GitHub Pages: no self-hosted mirror
+- ⚠️ CI/CD depends on GitHub Actions: automation breaks without GitHub
 - ⚠️ Community interaction depends on GitHub Issues/Discussions
 
 ## Philosophical Assessment (whose.world criteria)
 
 | Criterion             | Status  | Comments |
 | --------------------- | ------- | -------- |
-| Pause                 | Partial | Repository can be cloned and preserved offline. But the live site cannot be paused and resumed independently — it is GitHub Pages or nothing. |
+| Pause                 | Partial | Repository can be cloned and preserved offline. But the live site cannot be paused and resumed independently: it is GitHub Pages or nothing. |
 | Exit                  | Yes     | `git clone` gives you everything: content, automation scripts, generated pages. The project is fully portable to any Git host + static site generator. |
 | Recoverability        | Partial | Content is recoverable from any clone. But GitHub Actions workflows, Pages configuration, and community history (Issues, Discussions) are not portable. |
 | Visibility            | Yes     | Fully open source. Every line of code, every assessment, every automation script is public and auditable. |
-| External Dependencies | Partial | GitHub (hosting, CI/CD, Pages, community). Jekyll (static site generator — but replaceable). D3.js via CDN (but could be vendored). |
+| External Dependencies | Partial | GitHub (hosting, CI/CD, Pages, community). Jekyll (static site generator, but replaceable). D3.js via CDN (but could be vendored). |
 
 ## Current Dependencies on GitHub
 
@@ -69,25 +69,25 @@ Meta-framework: TAS is not infrastructure you deploy — it is a tool for decidi
 
 ## Path to A3
 
-The following steps would move TAS from A2 to A3 — full autonomy:
+The following steps would move TAS from A2 to A3: full autonomy:
 
-**Phase 1 — Reduce single point of failure**
+**Phase 1. Reduce single point of failure**
 - Register a custom domain (e.g. `theautonomousstack.org`)
-- Point it at GitHub Pages initially — but the domain is portable
+- Point it at GitHub Pages initially, but the domain is portable
 - This decouples identity from hosting
 
-**Phase 2 — Mirror the site**
+**Phase 2. Mirror the site**
 - Deploy a self-hosted mirror on a VPS (static files + Caddy)
 - GitHub Pages remains primary, mirror is fallback
 - If GitHub goes down, DNS switch restores the site
 
-**Phase 3 — Self-hosted primary**
+**Phase 3. Self-hosted primary**
 - Move CI/CD to Woodpecker CI or Gitea Actions on Forgejo
 - Host the site on own infrastructure
 - GitHub becomes a mirror, not the primary
 - Community moves to self-hosted Discourse or Matrix
 
-**Phase 4 — Full autonomy (A3)**
+**Phase 4. Full autonomy (A3)**
 - All infrastructure self-hosted
 - GitHub is one of many mirrors
 - No single external dependency can take the project offline
@@ -95,11 +95,11 @@ The following steps would move TAS from A2 to A3 — full autonomy:
 
 ## Alternatives
 
-This is not a tool with alternatives — it is a framework. But alternative approaches to infrastructure evaluation exist:
+This is not a tool with alternatives: it is a framework. But alternative approaches to infrastructure evaluation exist:
 
-* awesome-selfhosted — curated list without evaluation framework
-* AlternativeTo — crowd-sourced recommendations without autonomy analysis
-* PrivacyGuides — privacy-focused recommendations, different evaluation criteria
+* awesome-selfhosted: curated list without evaluation framework
+* AlternativeTo: crowd-sourced recommendations without autonomy analysis
+* PrivacyGuides: privacy-focused recommendations, different evaluation criteria
 
 ---
 

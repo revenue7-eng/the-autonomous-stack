@@ -23,7 +23,7 @@ last_verified: "never"
 
 # MinIO
 
-> **TAS Score: S3/3 — D4/5** — A3 / T2
+> **TAS Score: S3/3 · D4/5** · A3 / T2
 > D4 not D5: one concern, D5 Trajectory: an existing feature moved to the paid edition (admin console removed from the Community Edition, May 2025) and self-hosting became harder (no official binaries or images since October 2025). D1 to D4 show no indicator.
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -75,10 +75,10 @@ services:
 
 ## Alternatives
 
-* SeaweedFS — distributed file system with S3 compatibility, lighter weight
-* Garage — lightweight S3-compatible storage for self-hosting, designed for geo-distributed setups
-* Ceph (RADOS Gateway) — enterprise-grade, much more complex
-* AWS S3 — cloud-only, A0/T0
+* SeaweedFS: distributed file system with S3 compatibility, lighter weight
+* Garage: lightweight S3-compatible storage for self-hosting, designed for geo-distributed setups
+* Ceph (RADOS Gateway): enterprise-grade, much more complex
+* AWS S3: cloud-only, A0/T0
 
 ---
 

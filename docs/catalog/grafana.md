@@ -23,7 +23,7 @@ last_verified: "2026-12-10"
 
 # Grafana
 
-> **TAS Score: S3/3 -- D3/5** -- A3 / T2
+> **TAS Score: S3/3 · D3/5** · A3 / T2
 > D3 (not D5): usage reporting to Grafana Labs is enabled by default and must be explicitly disabled (D1 Personalisation); preinstalled plugins update themselves on startup without an administrator's action (D2 Urgency: auto-updates without user consent).
 > **Critical criteria for this category:** Recoverability.
 

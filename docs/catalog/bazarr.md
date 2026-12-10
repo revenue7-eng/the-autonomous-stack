@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Bazarr
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -39,7 +39,7 @@ Applications/media layer: companion to the *arr stack. Monitors your Radarr and 
 - ✅ Works without internet (existing subtitles stay)
 - ✅ Stores data locally (SQLite database, subtitle files)
 - ✅ Does not require external accounts for basic providers
-- ✅ Subtitles are standard .srt/.ass files — portable
+- ✅ Subtitles are standard .srt/.ass files: portable
 - ⚠️ Needs internet to search subtitle providers
 
 ## Philosophical Assessment (whose.world criteria)
@@ -72,13 +72,13 @@ services:
 
 ## Related Recipes
 
-- [Media Server](../recipes/media-server.md) — add Bazarr for automatic subtitles
+- [Media Server](../recipes/media-server.md): add Bazarr for automatic subtitles
 
 ## Alternatives
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| Manual subtitle download | — | OpenSubtitles, Subscene. Manual per movie/episode. |
+| Manual subtitle download | - | OpenSubtitles, Subscene. Manual per movie/episode. |
 | Sub-Zero (Plex plugin) | A1 / T0 | Plex-only, proprietary ecosystem. |
 
 ---

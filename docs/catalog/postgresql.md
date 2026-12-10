@@ -23,7 +23,7 @@ last_verified: "never"
 
 # PostgreSQL
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -48,7 +48,7 @@ Storage layer. The foundational database for most self-hosted applications. Runs
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Clean stop; no permanent damage |
 | Exit                  | ✅     | pg_dump produces standard SQL; portable to any PostgreSQL instance |
-| Recoverability        | ✅     | pg_dump, WAL archiving, PITR — industry-standard recovery |
+| Recoverability        | ✅     | pg_dump, WAL archiving, PITR: industry-standard recovery |
 | Visibility            | ✅     | PostgreSQL License (OSI-approved), fully auditable |
 | External Dependencies | ✅     | Runs fully self-contained |
 

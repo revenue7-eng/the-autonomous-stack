@@ -23,13 +23,13 @@ last_verified: "never"
 
 # Google Analytics
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
+> **TAS Score: S0/3 · D1/5** · A0 / T0
 > _(S0: cannot pause, exit, or recover independently. D1: behavioural profiling by design (D1 Personalisation); the Universal Analytics shutdown required users to export by a deadline or lose historical data, deleted from July 2024 (D2 Urgency); visitor data feeds Google's advertising ecosystem (D3 Hidden cost); the value depends on visitors not seeing how they are tracked (D4 Transparency fragility). Fully proprietary with no self-hosting path, which S0 and T0 already reflect.)_
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Why it's in the catalog
 
-Google Analytics is the default choice for web analytics — installed on the majority of websites globally. It is included here as an anti-example to make the trade-offs visible when compared to self-hosted alternatives.
+Google Analytics is the default choice for web analytics: installed on the majority of websites globally. It is included here as an anti-example to make the trade-offs visible when compared to self-hosted alternatives.
 
 ## Brief Description
 
@@ -44,7 +44,7 @@ Cannot be self-hosted. Operates entirely on Google's infrastructure. Data is sen
 - [ ] Works without internet
 - [ ] Stores data locally
 - [ ] Does not require external accounts
-- [ ] Allows data export (limited — no raw event export on free tier)
+- [ ] Allows data export (limited: no raw event export on free tier)
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)

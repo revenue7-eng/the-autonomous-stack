@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Notion
 
-> **TAS Score: S0/3 -- D2/5** -- A0 / T0
+> **TAS Score: S0/3 · D2/5** · A0 / T0
 > S0 (not S3): no structural Pause, lossy Exit (databases don't survive export), no user-controlled Recoverability (S1–S3). D2 (not D5): usage analytics are collected through third-party providers (D1 Personalisation); closed proprietary system, value depends on continued Notion access (D3 Hidden cost, D4 Transparency fragility).
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -38,11 +38,11 @@ Applications layer: replaces multiple tools (notes, wiki, task management, datab
 
 ## Technical Autonomy
 
-- ❌ Works without internet — limited offline mode; requires internet for sync, collaboration, and most features
-- ❌ Stores data locally — all canonical data is on Notion's servers
-- ❌ Does not require external accounts — requires Notion account
-- ⚠️ Allows data export — exports to Markdown and CSV, but loses database relations, views, formulas, and rich formatting
-- ❌ Provides offline updates — client updates controlled by Notion
+- ❌ Works without internet: limited offline mode; requires internet for sync, collaboration, and most features
+- ❌ Stores data locally: all canonical data is on Notion's servers
+- ❌ Does not require external accounts: requires Notion account
+- ⚠️ Allows data export: exports to Markdown and CSV, but loses database relations, views, formulas, and rich formatting
+- ❌ Provides offline updates: client updates controlled by Notion
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -56,7 +56,7 @@ Applications layer: replaces multiple tools (notes, wiki, task management, datab
 
 ## Why it's in the catalog
 
-Notion is one of the most popular productivity tools. Its power comes from flexibility — but that flexibility creates deep lock‑in. The more you build inside Notion, the harder it is to leave. This is the classic closed‑mode trade‑off: convenience in exchange for exit cost.
+Notion is one of the most popular productivity tools. Its power comes from flexibility, but that flexibility creates deep lock‑in. The more you build inside Notion, the harder it is to leave. This is the classic closed‑mode trade‑off: convenience in exchange for exit cost.
 
 **What you gain:** Beautiful interface. Flexible databases. All‑in‑one workspace. Excellent collaboration.
 
@@ -64,9 +64,9 @@ Notion is one of the most popular productivity tools. Its power comes from flexi
 
 ## Autonomous alternatives
 
-* [Paperless‑ngx](paperless-ngx.md) (A3/T2) — document management with OCR
-* [Bookstack](https://www.bookstackapp.com) (A3/T2) — self‑hosted wiki
-* [Obsidian](https://obsidian.md) + [Syncthing](syncthing.md) — local Markdown notes with P2P sync
+* [Paperless‑ngx](paperless-ngx.md) (A3/T2): document management with OCR
+* [Bookstack](https://www.bookstackapp.com) (A3/T2): self‑hosted wiki
+* [Obsidian](https://obsidian.md) + [Syncthing](syncthing.md): local Markdown notes with P2P sync
 
 ---
 

@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Google Drive
 
-> **TAS Score: S0/3 -- D1/5** -- A0 / T0
-> S0 (not S3): Pause, Exit, and Recoverability all fail — continuous sync, lossy export, no user-controlled backup (S1–S3). D1 (not D5): closed proprietary system with full cloud dependency; only partial export credit (D1–D4).
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> S0 (not S3): Pause, Exit, and Recoverability all fail: continuous sync, lossy export, no user-controlled backup (S1–S3). D1 (not D5): closed proprietary system with full cloud dependency; only partial export credit (D1–D4).
 > **Critical criteria for this category:** Exit, Recoverability.
 
 
@@ -38,11 +38,11 @@ Storage layer: provides file sync, sharing, and collaboration. Central to many t
 
 ## Technical Autonomy
 
-- ❌ Works without internet — requires constant connection for sync and access
-- ❌ Stores data locally — local cache exists, but canonical copy is in the cloud
-- ❌ Does not require external accounts — requires Google account
-- ⚠️ Allows data export — Google Takeout provides bulk export, but Google‑native formats (Docs, Sheets) are converted on export with potential fidelity loss
-- ❌ Provides offline updates — client updates are pushed by Google
+- ❌ Works without internet: requires constant connection for sync and access
+- ❌ Stores data locally: local cache exists, but canonical copy is in the cloud
+- ❌ Does not require external accounts: requires Google account
+- ⚠️ Allows data export. Google Takeout provides bulk export, but Google‑native formats (Docs, Sheets) are converted on export with potential fidelity loss
+- ❌ Provides offline updates: client updates are pushed by Google
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -64,9 +64,9 @@ Google Drive is the de facto standard for file sync. Most people use it without 
 
 ## Autonomous alternatives
 
-* [Syncthing](syncthing.md) (A3/T2) — P2P file sync, no cloud, no account
-* [Nextcloud](https://nextcloud.com) (A3/T2) — self‑hosted cloud with file sync, calendar, contacts
-* [Kopia](kopia.md) (A3/T2) — for backup specifically
+* [Syncthing](syncthing.md) (A3/T2): P2P file sync, no cloud, no account
+* [Nextcloud](https://nextcloud.com) (A3/T2): self‑hosted cloud with file sync, calendar, contacts
+* [Kopia](kopia.md) (A3/T2): for backup specifically
 
 ---
 
@@ -82,7 +82,7 @@ Background: Google Drive is fully proprietary. Free storage is 15 GB shared acro
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ➖ | Proprietary — no change and no expectation of change. |
+| License | ➖ | Proprietary: no change and no expectation of change. |
 | Feature gating | ➖ | Free tier has been reduced; features tied to Google Workspace subscription. |
 | Self-hosting | ➖ | No self-hosting path exists or is planned. |
 | Governance | ➖ | Fully controlled by Google; no community input into direction. |

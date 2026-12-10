@@ -1,5 +1,5 @@
 <style>
-/* Override Jekyll theme — fullpage dark */
+/* Override Jekyll theme: fullpage dark */
 body, .site-header, .site-nav, .page-content, .wrapper, main {
   background: #0d0d0d !important;
   border: none !important;
@@ -154,7 +154,7 @@ input:focus { border-color: var(--green); }
 }
 .q-btns { display: flex; gap: 10px; justify-content: center; }
 
-/* YES — спокойный */
+/* YES: спокойный */
 .btn-y {
   padding: 11px 32px; border-radius: 2px;
   font-family: var(--mono); font-size: 14px; font-weight: 600;
@@ -163,13 +163,13 @@ input:focus { border-color: var(--green); }
 }
 .btn-y:hover { background: var(--green-border); border-color: var(--green); }
 
-/* NO — более заметный, предупреждающий */
+/* NO: более заметный, предупреждающий */
 .btn-n {
   padding: 11px 32px; border-radius: 2px;
   font-family: var(--mono); font-size: 14px; font-weight: 600;
   cursor: pointer; letter-spacing: .04em; transition: all .15s;
   background: var(--red-dark); color: var(--red); border: 1px solid var(--red-border);
-  /* чуть ярче чем yes — потому что no = проблема */
+  /* чуть ярче чем yes: потому что no = проблема */
   box-shadow: inset 0 0 0 1px rgba(248,113,113,.08);
 }
 .btn-n:hover { background: var(--red-border); border-color: var(--red); box-shadow: none; }
@@ -312,7 +312,7 @@ input:focus { border-color: var(--green); }
   <div id="intro">
     <div class="input-label">Enter a technology or service</div>
     <div class="input-row">
-      <input type="text" id="svc" placeholder="Test something you rely on — e.g. Notion, AWS, Syncthing" autocomplete="off">
+      <input type="text" id="svc" placeholder="Test something you rely on: e.g. Notion, AWS, Syncthing" autocomplete="off">
       <button class="btn-start" onclick="go()">Run test →</button>
     </div>
     <div class="ex-label">Or try an example</div>
@@ -347,12 +347,12 @@ input:focus { border-color: var(--green); }
       </div>
     </div>
 
-    <div class="svc-tag">Testing: <strong id="sname">—</strong></div>
+    <div class="svc-tag">Testing: <strong id="sname">-</strong></div>
 
     <div class="q-card" id="q0">
       <div class="q-num">Question 1 of 3 · Pause</div>
       <div class="q-title">Can you stop it right now?</div>
-      <div class="q-body">Shut it down — without permanent data loss, without breaking something else, without a vendor's permission.</div>
+      <div class="q-body">Shut it down: without permanent data loss, without breaking something else, without a vendor's permission.</div>
       <div class="q-btns">
         <button class="btn-y" onclick="ans(0,1)">Yes</button>
         <button class="btn-n" onclick="ans(0,0)">No</button>
@@ -363,7 +363,7 @@ input:focus { border-color: var(--green); }
     <div class="q-card" id="q1">
       <div class="q-num">Question 2 of 3 · Exit</div>
       <div class="q-title">Can you leave and take everything?</div>
-      <div class="q-body">Export all your data in a portable format and migrate to an alternative — without losing anything that matters.</div>
+      <div class="q-body">Export all your data in a portable format and migrate to an alternative: without losing anything that matters.</div>
       <div class="q-btns">
         <button class="btn-y" onclick="ans(1,1)">Yes</button>
         <button class="btn-n" onclick="ans(1,0)">No</button>
@@ -374,7 +374,7 @@ input:focus { border-color: var(--green); }
     <div class="q-card" id="q2">
       <div class="q-num">Question 3 of 3 · Recoverability</div>
       <div class="q-title">If something breaks, can you go back?</div>
-      <div class="q-body">Backups that are yours — not the vendor's. Restore to a specific point in time without asking for permission.</div>
+      <div class="q-body">Backups that are yours, not the vendor's. Restore to a specific point in time without asking for permission.</div>
       <div class="q-btns">
         <button class="btn-y" onclick="ans(2,1)">Yes</button>
         <button class="btn-n" onclick="ans(2,0)">No</button>
@@ -403,7 +403,7 @@ input:focus { border-color: var(--green); }
         <button class="btn-copy" id="cbtn" onclick="cp()">
           <span id="cicon">📋</span><span id="ctxt"> Copy to clipboard</span>
         </button>
-        <span class="copy-hint" id="chint">Paste anywhere — Slack, email, GitHub</span>
+        <span class="copy-hint" id="chint">Paste anywhere. Slack, email, GitHub</span>
       </div>
       </div>
     </div>
@@ -420,27 +420,27 @@ input:focus { border-color: var(--green); }
 const L = {
   3: {
     verdict: 'You are in control.',
-    level:   'A3 — Fully Autonomous',
+    level:   'A3. Fully Autonomous',
     cls:     's3',
     desc:    "This service passes all three structural criteria. You can stop it, leave it, and recover from it without asking anyone's permission. This is what infrastructure ownership looks like."
   },
   2: {
     verdict: 'One dependency remains.',
-    level:   'A2 — Mostly Autonomous',
+    level:   'A2. Mostly Autonomous',
     cls:     's2',
-    desc:    "Two out of three criteria pass. There is one structural dependency you don't fully control. This may be an acceptable trade-off — but it should be a conscious choice, not a default."
+    desc:    "Two out of three criteria pass. There is one structural dependency you don't fully control. This may be an acceptable trade-off, but it should be a conscious choice, not a default."
   },
   1: {
     verdict: 'You are renting, not owning.',
-    level:   'A1 — Partially Dependent',
+    level:   'A1. Partially Dependent',
     cls:     's1',
-    desc:    "Only one criterion passes. This service has significant cloud or vendor dependency. If the vendor changes terms, goes down, or is acquired — you have limited options. Check the catalog for autonomous alternatives."
+    desc:    "Only one criterion passes. This service has significant cloud or vendor dependency. If the vendor changes terms, goes down, or is acquired: you have limited options. Check the catalog for autonomous alternatives."
   },
   0: {
     verdict: 'You don\'t control this system.',
-    level:   'A0 — Cloud-Bound',
+    level:   'A0. Cloud-Bound',
     cls:     's0',
-    desc:    "None of the three criteria pass. The vendor controls this service, not you. That may be a deliberate trade-off — convenience for sovereignty. But if you haven't made that choice consciously, this is the moment."
+    desc:    "None of the three criteria pass. The vendor controls this service, not you. That may be a deliberate trade-off: convenience for sovereignty. But if you haven't made that choice consciously, this is the moment."
   }
 };
 
@@ -504,7 +504,7 @@ function prog(done) {
 }
 function shareStr() {
   const sc = A.filter(Boolean).length;
-  return `TAS Test — ${svc}
+  return `TAS Test: ${svc}
 Pause: ${A[0]?'Yes':'No'} · Exit: ${A[1]?'Yes':'No'} · Recoverability: ${A[2]?'Yes':'No'}
 Score: ${sc}/3 · ${L[sc].verdict}
 https://revenue7-eng.github.io/the-autonomous-stack/test.html`;
@@ -521,7 +521,7 @@ function showR() {
   document.getElementById('cbtn').className = 'btn-copy';
   document.getElementById('cicon').textContent = '📋';
   document.getElementById('ctxt').textContent  = ' Copy to clipboard';
-  document.getElementById('chint').textContent = 'Paste anywhere — Slack, email, GitHub';
+  document.getElementById('chint').textContent = 'Paste anywhere. Slack, email, GitHub';
   document.getElementById('chint').className   = 'copy-hint';
   rc.className = 'result-card ' + lv.cls;
   rc.style.display = 'block';

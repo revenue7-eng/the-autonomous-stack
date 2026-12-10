@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # FairEmail
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -31,14 +31,14 @@ Full-featured Android email client. No tracking, no ads, no cloud dependency. Wo
 
 ## Architectural Role
 
-Client-side application layer — email. Connects to any standard email server. No proprietary backend.
+Client-side application layer: email. Connects to any standard email server. No proprietary backend.
 
 ## Technical Autonomy
 
 - [x] Works without internet (cached emails available offline)
 - [x] Stores data locally (on-device database)
 - [x] Does not require external accounts (works with any email provider)
-- [x] Allows data export (standard email protocols — messages stay on server)
+- [x] Allows data export (standard email protocols: messages stay on server)
 - [x] Provides offline updates (F-Droid, GitHub APK)
 
 ## Philosophical Assessment (whose.world criteria)
@@ -46,7 +46,7 @@ Client-side application layer — email. Connects to any standard email server. 
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Stop using anytime. Emails remain on your server. |
-| Exit                  | ✅     | Standard IMAP — switch clients freely. |
+| Exit                  | ✅     | Standard IMAP: switch clients freely. |
 | Recoverability        | ✅     | Settings export/import. Emails on server. |
 | Visibility            | ✅     | Fully open-source. |
 | External Dependencies | ✅     | Works with any email provider. No proprietary dependency. |
@@ -55,7 +55,7 @@ Client-side application layer — email. Connects to any standard email server. 
 
 ## Configuration (Minimal)
 
-No server deployment — Android email client. Install from:
+No server deployment. Android email client. Install from:
 - **F-Droid**: available
 - **GitHub**: APK releases
 - **Play Store**: available (pro features via purchase)
@@ -80,7 +80,7 @@ Maintained by single developer (M66B). Very active development. Some concern abo
 |--------|--------|----------|
 | License | ➖ | GPL-3.0, unchanged. |
 | Feature gating | ➖ | Some pro features require Play Store purchase, but F-Droid version is fully functional. |
-| Self-hosting | ➖ | Client app — nothing to host. |
+| Self-hosting | ➖ | Client app, nothing to host. |
 | Governance | ➖ | Single maintainer. Bus factor risk. |
 **Signal key:** ✅ opening · ➖ neutral · ⚠️ closing
 ---
@@ -90,5 +90,5 @@ Maintained by single developer (M66B). Very active development. Some concern abo
 - **Website:** https://email.faircode.eu
 - **Documentation:** https://github.com/M66B/FairEmail/blob/master/FAQ.md
 - **Repository:** https://github.com/M66B/FairEmail
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** XDA Developers forum

@@ -23,19 +23,19 @@ nav_exclude: true
 
 # DeepSeek-R1
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 **Family:** [DeepSeek-R1 (full)](deepseek-r1.md) · [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) · [R1-Distill-Llama](deepseek-r1-distill-llama.md)
-_This card scores the **full 671B model only.** The distilled variants are separate objects with different base licenses — see the family links above._
+_This card scores the **full 671B model only.** The distilled variants are separate objects with different base licenses: see the family links above._
 
 **⚠️ Two-mode tool.** Self-hosted: A3/T2. Hosted API (api.deepseek.com): A0/T1 (S1 Pause fails: your data stays on the vendor's servers). This card scores the self-hosted open-weight variant.
 
 ## Brief Description
 
-Full-size open-weight reasoning model from DeepSeek — 671B parameters (Mixture-of-Experts). Trained on DeepSeek-V3-Base (DeepSeek's own base model). Chain-of-thought reasoning is visible in output. MIT licensed — weights and base are both under a permissive, OSI-approved license, so transparency is uncontested.
+Full-size open-weight reasoning model from DeepSeek: 671B parameters (Mixture-of-Experts). Trained on DeepSeek-V3-Base (DeepSeek's own base model). Chain-of-thought reasoning is visible in output. MIT licensed: weights and base are both under a permissive, OSI-approved license, so transparency is uncontested.
 
-Running the full model requires server-class hardware (multi-GPU cluster). For consumer-hardware deployment, use the distilled variants — but note they are **different models** with **different base licenses**, scored on their own cards.
+Running the full model requires server-class hardware (multi-GPU cluster). For consumer-hardware deployment, use the distilled variants, but note they are **different models** with **different base licenses**, scored on their own cards.
 
 ## Architectural Role
 
@@ -46,7 +46,7 @@ Compute/inference layer: frontier-class reasoning model for complex analysis, ru
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts (self-hosted)
-- [x] Allows data export — MIT licensed, standard HuggingFace format
+- [x] Allows data export: MIT licensed, standard HuggingFace format
 - [ ] Hosted API requires account and sends data to DeepSeek servers
 
 ## Philosophical Assessment (whose.world criteria)
@@ -54,7 +54,7 @@ Compute/inference layer: frontier-class reasoning model for complex analysis, ru
 | Criterion | Status | Comments |
 | --- | --- | --- |
 | Pause | ✅ | Stop inference. Model weights stay on disk. |
-| Exit | ✅ | Standard model format. MIT licensed — no restrictions on use. |
+| Exit | ✅ | Standard model format. MIT licensed: no restrictions on use. |
 | Recoverability | ✅ | Re-download from HuggingFace or restore from backup. |
 | Visibility | ✅ | MIT license (weights + DeepSeek-V3 base). Open weights. Training methodology published. |
 | External Dependencies | ⚠️ | Self-hosted: none. Hosted API: DeepSeek infrastructure (China-based). |
@@ -62,14 +62,14 @@ Compute/inference layer: frontier-class reasoning model for complex analysis, ru
 ## Configuration (Minimal)
 
 ```bash
-# Full 671B model — requires a multi-GPU cluster
+# Full 671B model: requires a multi-GPU cluster
 vllm serve deepseek-ai/DeepSeek-R1 --tensor-parallel-size 8
 
 # Or via SGLang
 python -m sglang.launch_server --model deepseek-ai/DeepSeek-R1 --tp 8
 ```
 
-_For consumer hardware, see [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) (Apache base) or [R1-Distill-Llama](deepseek-r1-distill-llama.md) (Llama base — lower transparency)._
+_For consumer hardware, see [R1-Distill-Qwen](deepseek-r1-distill-qwen.md) (Apache base) or [R1-Distill-Llama](deepseek-r1-distill-llama.md) (Llama base: lower transparency)._
 
 ## Alternatives
 

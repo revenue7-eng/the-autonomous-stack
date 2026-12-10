@@ -23,12 +23,12 @@ nav_exclude: true
 
 # ComfyUI
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Node-based web interface for Stable Diffusion and other image generation models. Visual workflow editor for generating, editing, upscaling, and compositing images. Fully local — no cloud, no API keys.
+Node-based web interface for Stable Diffusion and other image generation models. Visual workflow editor for generating, editing, upscaling, and compositing images. Fully local: no cloud, no API keys.
 
 ## Architectural Role
 
@@ -37,9 +37,9 @@ Applications layer: local image generation workflow. Replaces Midjourney, DALL-E
 ## Technical Autonomy
 
 - [x] Works without internet (after model download)
-- [x] Stores data locally — all generated images on disk
+- [x] Stores data locally: all generated images on disk
 - [x] Does not require external accounts
-- [x] Allows data export — standard image files, exportable workflows
+- [x] Allows data export: standard image files, exportable workflows
 - [x] GPL-3.0, fully auditable
 
 ## Philosophical Assessment (whose.world criteria)

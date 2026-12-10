@@ -23,12 +23,12 @@ nav_exclude: true
 
 # LocalAI
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Drop-in replacement for the OpenAI API. Supports text generation, image generation, audio transcription, text-to-speech, and embeddings — all locally. Single binary or Docker container. No GPU required (but supported).
+Drop-in replacement for the OpenAI API. Supports text generation, image generation, audio transcription, text-to-speech, and embeddings: all locally. Single binary or Docker container. No GPU required (but supported).
 
 ## Architectural Role
 
@@ -39,7 +39,7 @@ Compute/inference layer: multi-modal local inference server. Unlike Ollama (text
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts
-- [x] Allows data export — standard model formats
+- [x] Allows data export: standard model formats
 - [x] Single binary or Docker deployment
 
 ## Philosophical Assessment (whose.world criteria)

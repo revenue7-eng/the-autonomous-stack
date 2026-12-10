@@ -22,7 +22,7 @@ parent: Technology Catalog
 
 # Neo Store
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** External Dependencies, Visibility.
 
 ## Brief Description
@@ -31,7 +31,7 @@ Modern F-Droid client with Material Design 3 UI. Same repositories as F-Droid bu
 
 ## Architectural Role
 
-Application distribution layer — mobile. Alternative frontend for F-Droid repositories.
+Application distribution layer: mobile. Alternative frontend for F-Droid repositories.
 
 ## Technical Autonomy
 
@@ -91,5 +91,5 @@ Background: Neo Store is a GPL-3.0, community-developed F-Droid client with a mo
 - **Website:** https://github.com/NeoApplications/Neo-Store
 - **Documentation:** https://github.com/NeoApplications/Neo-Store/wiki
 - **Repository:** https://github.com/NeoApplications/Neo-Store
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://github.com/NeoApplications/Neo-Store/discussions

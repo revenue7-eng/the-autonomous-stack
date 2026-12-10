@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Vault
 
-> **TAS Score: S3/3 — D4/5** — A3 / T1
+> **TAS Score: S3/3 · D4/5** · A3 / T1
 > D4 (not D5): IBM completed its acquisition of HashiCorp in February 2025, a governance change inside the 3-year window (D5 Trajectory). The license change from MPL-2.0 to BSL 1.1 (August 2023) is now outside the window; its result is reflected in T1. Community fork OpenBao (MPL-2.0) is the open alternative.
 > **Critical criteria for this category:** Exit, Recoverability.
 
@@ -100,7 +100,7 @@ Start with: vault server -config=config.hcl
 
 **Direction: closing**
 
-In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1 — not an OSI-approved open-source licence. IBM announced the acquisition of HashiCorp in April 2024 and completed it in February 2025. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
+In August 2023, HashiCorp changed Vault's licence from MPL-2.0 to BSL 1.1, not an OSI-approved open-source licence. IBM announced the acquisition of HashiCorp in April 2024 and completed it in February 2025. The community responded with OpenBao (MPL-2.0 fork, Linux Foundation). If starting fresh, evaluate OpenBao directly.
 
 **Signal assessment:**
 

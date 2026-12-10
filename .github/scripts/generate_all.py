@@ -207,8 +207,8 @@ def load_cards():
 
         title = fm.get('title', filename.replace('.md', '').replace('-', ' ').title())
         category = fm.get('category', 'other')
-        autonomy = fm.get('autonomy_level', '—')
-        transparency = fm.get('transparency_level', '—')
+        autonomy = fm.get('autonomy_level', '-')
+        transparency = fm.get('transparency_level', '-')
         trajectory = fm.get('trajectory', 'stable')
         slug = filename.replace('.md', '')
         last_verified = fm.get('last_verified', '')
@@ -286,7 +286,7 @@ def generate_catalog_index(cards):
     lines.append('- **Autonomy Level** (A0\u2013A3): operational independence from cloud and internet.')
     lines.append('- **Transparency Level** (T0\u2013T2): architectural openness and auditability.')
     lines.append('')
-    lines.append('Cards also include a **Philosophical Assessment** \u2014 Pause, Exit, Recoverability, Visibility \u2014 based on the [whose.world](https://whose.world) criteria.')
+    lines.append('Cards also include a **Philosophical Assessment** (Pause, Exit, Recoverability, Visibility) based on the [whose.world](https://whose.world) criteria.')
     lines.append('')
     lines.append('The catalog includes both autonomous alternatives and the mainstream services they replace. The contrast makes the trade-offs visible.')
     lines.append('')
@@ -309,7 +309,7 @@ def generate_catalog_index(cards):
             lines.append('| Technology | Autonomy | Transparency | Description |')
             lines.append('|------------|----------|--------------|-------------|')
             for card in sub_cards:
-                desc = card['description'] or '\u2014'
+                desc = card['description'] or '-'
                 lines.append(f"| [{card['title']}]({card['slug']}.md) | **{card['autonomy']}** | **{card['transparency']}** | {desc} |")
             lines.append('')
         lines.append('---')

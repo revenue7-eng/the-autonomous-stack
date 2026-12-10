@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Debian
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -32,7 +32,7 @@ The universal operating system. Community-driven Linux distribution known for st
 
 ## Architectural Role
 
-Compute/OS layer: the base operating system on which everything else runs. Docker, containers, services — all sit on top of the OS. Debian's stability means the foundation doesn't shift under your stack. Every TAS recipe assumes Debian as the base OS.
+Compute/OS layer: the base operating system on which everything else runs. Docker, containers, services: all sit on top of the OS. Debian's stability means the foundation doesn't shift under your stack. Every TAS recipe assumes Debian as the base OS.
 
 ## Technical Autonomy
 
@@ -47,7 +47,7 @@ Compute/OS layer: the base operating system on which everything else runs. Docke
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅ | Shut down, boot up. No data loss, no state to maintain. |
-| Exit                  | ✅ | Standard Linux — migrate to any other distribution. Data is filesystem-level portable. |
+| Exit                  | ✅ | Standard Linux: migrate to any other distribution. Data is filesystem-level portable. |
 | Recoverability        | ✅ | Mature backup tools, snapshots, full disk cloning. Battle-tested recovery. |
 | Visibility            | ✅ | 100% free software by default. DFSG (Debian Free Software Guidelines) enforced. |
 | External Dependencies | ✅ | No mandatory cloud services. No telemetry. No accounts. |
@@ -67,10 +67,10 @@ sudo ufw enable
 
 ## Related Recipes
 
-- [Minimal Autonomous Server](../recipes/minimal-server.md) — starts with Debian
-- [Family Cloud](../recipes/family-cloud.md) — Debian base
-- [Media Server](../recipes/media-server.md) — Debian base
-- [Home Office](../recipes/home-office.md) — Debian base
+- [Minimal Autonomous Server](../recipes/minimal-server.md): starts with Debian
+- [Family Cloud](../recipes/family-cloud.md). Debian base
+- [Media Server](../recipes/media-server.md). Debian base
+- [Home Office](../recipes/home-office.md). Debian base
 
 ## Alternatives
 

@@ -23,7 +23,7 @@ nav_exclude: true
 
 # AUTOMATIC1111
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
@@ -39,7 +39,7 @@ Applications layer: local image generation. Replaces Midjourney and DALL-E. Simp
 - [x] Works without internet (after model download)
 - [x] Stores data locally
 - [x] Does not require external accounts
-- [x] Allows data export — standard image files, standard model files
+- [x] Allows data export: standard image files, standard model files
 - [x] AGPL-3.0, fully auditable
 
 ## Philosophical Assessment (whose.world criteria)

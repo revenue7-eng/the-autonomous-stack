@@ -23,16 +23,16 @@ last_verified: "never"
 
 # Woodpecker CI
 
-> **TAS Score: S3/3 — D5/5 · A3 / T2**
+> **TAS Score: S3/3 · D5/5 · A3 / T2**
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-Community fork of Drone CI after Harness acquired it and moved it toward a commercial model. Lightweight, pipeline-as-code CI/CD. Native integration with Forgejo, Gitea, GitHub, GitLab. Agent-based architecture — runs pipelines in Docker containers.
+Community fork of Drone CI after Harness acquired it and moved it toward a commercial model. Lightweight, pipeline-as-code CI/CD. Native integration with Forgejo, Gitea, GitHub, GitLab. Agent-based architecture: runs pipelines in Docker containers.
 
 ## Architectural Role
 
-Applications layer. CI/CD pipeline execution. Works alongside Forgejo or any Git host. Pipelines defined in YAML files in the repository — no vendor lock-in on configuration format.
+Applications layer. CI/CD pipeline execution. Works alongside Forgejo or any Git host. Pipelines defined in YAML files in the repository: no vendor lock-in on configuration format.
 
 ## Technical Autonomy
 
@@ -47,7 +47,7 @@ Applications layer. CI/CD pipeline execution. Works alongside Forgejo or any Git
 | Criterion             | Status | Comments |
 |-----------------------|--------|----------|
 | Pause                 | ✅     | Clean stop; no permanent damage |
-| Exit                  | ✅     | Pipeline configs are YAML files in your repo — fully portable |
+| Exit                  | ✅     | Pipeline configs are YAML files in your repo: fully portable |
 | Recoverability        | ✅     | Database backup; stateless agents |
 | Visibility            | ✅     | Apache-2.0, fully auditable |
 | External Dependencies | ✅     | Runs fully self-contained |

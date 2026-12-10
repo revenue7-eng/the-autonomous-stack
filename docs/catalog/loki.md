@@ -23,13 +23,13 @@ last_verified: "2026-12-10"
 
 # Loki
 
-> **TAS Score: S3/3 — D4/5 · A3 / T2**
+> **TAS Score: S3/3 · D4/5 · A3 / T2**
 > _(D4 not D5: anonymous usage statistics are sent to Grafana Labs by default and must be explicitly disabled (D1 Personalisation). The 2021 license change is older than the 3-year window and does not count.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-Log aggregation system by Grafana Labs. Designed to work alongside Prometheus — same labels, same query patterns. Indexes only metadata (labels), not log content — making it lightweight compared to Elasticsearch. Visualised through Grafana.
+Log aggregation system by Grafana Labs. Designed to work alongside Prometheus: same labels, same query patterns. Indexes only metadata (labels), not log content: making it lightweight compared to Elasticsearch. Visualised through Grafana.
 
 ## Architectural Role
 
@@ -88,7 +88,7 @@ volumes:
 
 | Alternative | Autonomy | Notes |
 |-------------|----------|-------|
-| [Prometheus](prometheus.md) | A3 / T2 | Metrics not logs — complementary, not alternative |
+| [Prometheus](prometheus.md) | A3 / T2 | Metrics not logs: complementary, not alternative |
 | Elasticsearch | A3 / T1 | Full-text search, heavier, SSPL license (not OSI) |
 
 ---

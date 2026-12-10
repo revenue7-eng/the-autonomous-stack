@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # Ente Photos
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-End-to-end encrypted photo storage and backup. Cross-platform (Android, iOS, web, desktop). Self-hostable server — or use Ente's hosted service with zero-knowledge encryption. Family plans available.
+End-to-end encrypted photo storage and backup. Cross-platform (Android, iOS, web, desktop). Self-hostable server, or use Ente's hosted service with zero-knowledge encryption. Family plans available.
 
 ## Architectural Role
 
-Application layer — photo management. Can be self-hosted or used as a service with E2E encryption.
+Application layer: photo management. Can be self-hosted or used as a service with E2E encryption.
 
 ## Technical Autonomy
 
@@ -49,7 +49,7 @@ Application layer — photo management. Can be self-hosted or used as a service 
 | Exit                  | ✅     | Full export in original formats. CLI export tool. |
 | Recoverability        | ✅     | E2E encrypted backups. Recovery key system. |
 | Visibility            | ✅     | Fully open-source. Server and clients. |
-| External Dependencies | ✅     | Self-hostable. Or hosted with E2E — they can't see your photos. |
+| External Dependencies | ✅     | Self-hostable. Or hosted with E2E: they can't see your photos. |
 
 **Rating key:** ✅ fully meets · ⚠️ partially meets or requires configuration · ❌ does not meet
 
@@ -93,5 +93,5 @@ Background: development is active, funded by paid hosted plans, and the self-hos
 - **Website:** https://ente.io
 - **Documentation:** https://help.ente.io
 - **Repository:** https://github.com/ente-io/ente
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://ente.io/community

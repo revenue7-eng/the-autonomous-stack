@@ -23,7 +23,7 @@ last_verified: "never"
 
 # Caddy
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause.
 
 
@@ -86,14 +86,14 @@ services:
 
 ## Related Recipes
 
-* [Minimal Autonomous Server](../recipes/minimal-server.md) — Caddy can replace Nginx Proxy Manager as the reverse proxy.
+* [Minimal Autonomous Server](../recipes/minimal-server.md). Caddy can replace Nginx Proxy Manager as the reverse proxy.
 
 ## Alternatives
 
-* Nginx Proxy Manager — GUI-based, easier for beginners, less flexible
-* Traefik — more complex, better Docker integration, auto-discovery
-* Nginx — manual configuration, most flexible, steepest learning curve
-* HAProxy — enterprise-grade load balancer, more complex
+* Nginx Proxy Manager: GUI-based, easier for beginners, less flexible
+* Traefik: more complex, better Docker integration, auto-discovery
+* Nginx: manual configuration, most flexible, steepest learning curve
+* HAProxy: enterprise-grade load balancer, more complex
 
 ---
 

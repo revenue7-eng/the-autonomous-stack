@@ -23,13 +23,13 @@ last_verified: "never"
 
 # MySQL
 
-> **TAS Score: S3/3 — D5/5 · A3 / T1**
-> _(T1 not T2: dual GPL/commercial license — GPL is OSI-approved but Oracle's commercial license adds restrictions. D5: no diagnostic indicator applies. Oracle ownership is a standing state and the dual license is reflected in T1; neither counts in D.)_
+> **TAS Score: S3/3 · D5/5 · A3 / T1**
+> _(T1 not T2: dual GPL/commercial license: GPL is OSI-approved but Oracle's commercial license adds restrictions. D5: no diagnostic indicator applies. Oracle ownership is a standing state and the dual license is reflected in T1; neither counts in D.)_
 > **Critical criteria for this category:** Exit, Recoverability.
 
 ## Brief Description
 
-The world's most widely deployed open-source relational database. LAMP stack staple. MySQL is owned by Oracle since 2010 — the community edition is GPL-2.0 but Oracle also sells a commercial license with additional features. MariaDB is a community fork created in response.
+The world's most widely deployed open-source relational database. LAMP stack staple. MySQL is owned by Oracle since 2010: the community edition is GPL-2.0 but Oracle also sells a commercial license with additional features. MariaDB is a community fork created in response.
 
 ## Architectural Role
 
@@ -75,7 +75,7 @@ Background: Oracle acquired MySQL in 2010 through Sun Microsystems. The communit
 | Signal | Status | Evidence |
 |--------|--------|----------|
 | License | ➖ | Dual GPL/commercial; Oracle controls; some features commercial-only |
-| Feature gating | ➖ | Thread pool, audit log, enterprise encryption — commercial only |
+| Feature gating | ➖ | Thread pool, audit log, enterprise encryption: commercial only |
 | Self-hosting | ➖ | Community edition self-hosting unchanged |
 | Governance | ➖ | Oracle-controlled; community has no input into direction |
 

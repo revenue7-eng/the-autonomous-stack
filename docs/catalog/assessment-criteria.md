@@ -4,27 +4,27 @@ parent: Technology Catalog
 nav_order: 2
 ---
 
-# Assessment Criteria — Formal Specification
+# Assessment Criteria: Formal Specification
 
 This document defines the **testable criteria** behind every TAS score. Two independent evaluators following this checklist should arrive at the same rating.
 
-If they don't — the checklist needs fixing, not the evaluators.
+If they don't, the checklist needs fixing, not the evaluators.
 
 ---
 
 ## What TAS Measures
 
-TAS measures **autonomy** — how much you control your data and infrastructure. Not quality. Not security. Not usability. A tool can be excellent and score A0 (Gmail). A tool can be maximally secure and score A0 (Briar — no export by design). A low score is not a criticism. It is a measurement of one specific thing: can you stop it, leave with your data, and roll back?
+TAS measures **autonomy**: how much you control your data and infrastructure. Not quality. Not security. Not usability. A tool can be excellent and score A0 (Gmail). A tool can be maximally secure and score A0 (Briar, no export by design). A low score is not a criticism. It is a measurement of one specific thing: can you stop it, leave with your data, and roll back?
 
 ---
 
 ## Design Principles
 
 1. Every criterion is a **yes/no question about an observable fact**, not an opinion.
-2. "Partial" is not a judgment call — it is a **defined list of specific cases**.
-3. The aggregation table is **mechanical** — no overrides, no "but in context…".
-4. Every assessment declares its **evaluation context** — results are only comparable within the same context.
-5. **A0 is not "bad"** — it means the tool does not give you control over your data portability. This may be an intentional design choice.
+2. "Partial" is not a judgment call. It is a **defined list of specific cases**.
+3. The aggregation table is **mechanical**: no overrides, no "but in context…".
+4. Every assessment declares its **evaluation context**. Results are only comparable within the same context.
+5. **A0 is not "bad"**. It means the tool does not give you control over your data portability. This may be an intentional design choice.
 
 ---
 
@@ -53,7 +53,7 @@ A technology may have different ratings under different contexts. For example, N
 
 | # | Test | Yes | No |
 |---|------|-----|----|
-| 1a | Can you stop the process without a special shutdown procedure? | `Ctrl+C`, `docker stop`, close app — works cleanly | Requires multi-step graceful shutdown or data is corrupted |
+| 1a | Can you stop the process without a special shutdown procedure? | `Ctrl+C`, `docker stop`, close app: works cleanly | Requires multi-step graceful shutdown or data is corrupted |
 | 1b | After stopping, is all user data still on disk? | Data persists in files or database on local storage | Data exists only in memory, or only on a remote server you don't control |
 | 1c | Can you restart and continue with the same data? | Restart → same state, no re-registration, no re-download | Requires re-registration, re-authentication with external service, or data is gone |
 
@@ -72,8 +72,8 @@ A technology may have different ratings under different contexts. For example, N
 
 | # | Test | Yes | No |
 |---|------|-----|----|
-| 2a | Is there a documented export mechanism? | CLI command, API endpoint, or "copy the files" — documented | No export exists, or only "contact support" |
-| 2b | Does the export include ALL user-generated data? | Messages, files, settings, history, media — everything the user created | Some user data is not exportable (e.g., messages exist but can't be exported) |
+| 2a | Is there a documented export mechanism? | CLI command, API endpoint, or "copy the files", documented | No export exists, or only "contact support" |
+| 2b | Does the export include ALL user-generated data? | Messages, files, settings, history, media: everything the user created | Some user data is not exportable (e.g., messages exist but can't be exported) |
 | 2c | Is the export format documented and non-proprietary? | JSON, CSV, SQL, standard media formats (JPEG, MP4), open standards (CalDAV, VCF, OPML) | Proprietary binary format, or encrypted format only this software can read |
 | 2d | Can at least one other tool consume the export? | Another tool/service can import or read the exported data | Export exists but no other tool can use it |
 
@@ -82,10 +82,10 @@ A technology may have different ratings under different contexts. For example, N
 | Result | When |
 |--------|------|
 | **Yes** | All four (2a, 2b, 2c, 2d) pass |
-| **Partial-E1**: export exists but format is proprietary | 2a passes, 2b passes, but 2c fails — export is in a format only this software reads |
-| **Partial-E2**: export exists but incomplete | 2a passes, but 2b fails — some user data cannot be exported |
-| **Partial-E3**: export format is open but no importer exists | 2a, 2b, 2c pass, but 2d fails — format is standard but no alternative tool actually imports it yet |
-| **No** | 2a fails — no export mechanism exists |
+| **Partial-E1**: export exists but format is proprietary | 2a passes, 2b passes, but 2c fails: export is in a format only this software reads |
+| **Partial-E2**: export exists but incomplete | 2a passes, but 2b fails: some user data cannot be exported |
+| **Partial-E3**: export format is open but no importer exists | 2a, 2b, 2c pass, but 2d fails: format is standard but no alternative tool actually imports it yet |
+| **No** | 2a fails: no export mechanism exists |
 
 ### S3: Recoverability
 
@@ -102,13 +102,13 @@ A technology may have different ratings under different contexts. For example, N
 | Result | When |
 |--------|------|
 | **Yes** | All three (3a, 3b, 3c) pass |
-| **Partial-R1**: backup works but restore loses some settings | 3a passes, 3b passes, but 3c fails — user data is intact but some configuration must be manually recreated |
+| **Partial-R1**: backup works but restore loses some settings | 3a passes, 3b passes, but 3c fails: user data is intact but some configuration must be manually recreated |
 | **Partial-R2**: backup requires downtime or special mode | 3a requires stopping the service first (not hot-backupable), 3b and 3c pass |
-| **No** | 3a fails — no way to back up the data |
+| **No** | 3a fails: no way to back up the data |
 
 ---
 
-### Autonomy Level — Aggregation Table
+### Autonomy Level: Aggregation Table
 
 This table is **mechanical**. No overrides. No judgment notes. No "but in context…".
 
@@ -128,8 +128,8 @@ This table is **mechanical**. No overrides. No judgment notes. No "but in contex
 
 **Reading the table:**
 
-- `Partial-E3` (format is open but no importer) is the mildest Exit limitation — it preserves A3 when combined with Yes on the others, because the data is portable even if no tool imports it yet.
-- `Partial-E1` (proprietary format) and `Partial-E2` (incomplete export) are harder limitations — they cap at A2.
+- `Partial-E3` (format is open but no importer) is the mildest Exit limitation. It preserves A3 when combined with Yes on the others, because the data is portable even if no tool imports it yet.
+- `Partial-E1` (proprietary format) and `Partial-E2` (incomplete export) are harder limitations and cap at A2.
 - `No` on any criterion is A0. No exceptions.
 
 ---
@@ -205,7 +205,7 @@ Each diagnostic question has **specific observable indicators**. Answer ⚠️ (
 
 ### D5: Trajectory
 
-> Is this project moving toward openness — or away from it?
+> Is this project moving toward openness, or away from it?
 
 | ⚠️ Concern present if: | ✅ Clean if: |
 |-------------------------|-------------|
@@ -313,7 +313,7 @@ If a required section has no counterarguments, the evaluator hasn't looked hard 
 A TAS rating passes the reproducibility test if:
 
 1. A second evaluator, using only this document and the technology's public documentation, arrives at the **same A-level and T-level**.
-2. The D-score may differ by ±1 due to judgment calls on diagnostic indicators — this is acceptable.
+2. The D-score may differ by ±1 due to judgment calls on diagnostic indicators; this is acceptable.
 3. If A or T differs, the difference **must be traceable to a specific test** (e.g., "I scored 2c as No because format X is undocumented; you scored it Yes because parser Y exists").
 
 ---
@@ -335,9 +335,9 @@ A TAS rating passes the reproducibility test if:
 
 **v1.1** (2025-05)
 
-- Added **Evaluation Context** requirement — every assessment must declare deployment, scale, platform.
-- Replaced vague "Partial" with **named sub-cases** (Partial-P1, P2, E1, E2, E3, R1, R2) — each has a specific definition and a deterministic effect on A-level.
-- Made aggregation table **mechanical** — removed ability to override with judgment notes. Signal drops from A3 to A2 under v1.1 (S2 = Partial-E1: proprietary backup format).
+- Added **Evaluation Context** requirement: every assessment must declare deployment, scale, platform.
+- Replaced vague "Partial" with **named sub-cases** (Partial-P1, P2, E1, E2, E3, R1, R2), each with a specific definition and a deterministic effect on A-level.
+- Made aggregation table **mechanical**: removed ability to override with judgment notes. Signal drops from A3 to A2 under v1.1 (S2 = Partial-E1: proprietary backup format).
 - Numbered all sub-tests (1a, 1b, 1c, 2a–2d, 3a–3c) for precise reference in disagreements.
 
 **v1.0** (2025-05)

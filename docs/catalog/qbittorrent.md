@@ -23,7 +23,7 @@ last_verified: "never"
 
 # qBittorrent
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Pause, Exit.
 
 ## Brief Description
@@ -39,7 +39,7 @@ Applications/downloads layer: the download engine for the media stack. Radarr an
 - ✅ Works without internet (manages existing downloads, seeding on LAN)
 - ✅ Stores data locally (downloads, config, torrent files)
 - ✅ Does not require external accounts
-- ✅ Standard torrent files — portable across any client
+- ✅ Standard torrent files: portable across any client
 - ✅ No telemetry, no tracking
 
 ## Philosophical Assessment (whose.world criteria)

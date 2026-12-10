@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Disputes are welcome — they make the catalog more accurate. Please provide evidence for your proposed change.
+        Disputes are welcome: they make the catalog more accurate. Please provide evidence for your proposed change.
 
   - type: input
     id: technology

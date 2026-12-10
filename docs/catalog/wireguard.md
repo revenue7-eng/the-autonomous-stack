@@ -23,7 +23,7 @@ last_verified: "never"
 
 # WireGuard
 
-> **TAS Score: S3/3 -- D5/5** -- A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 
@@ -99,7 +99,7 @@ WireGuard is GPL-2.0 licenced and has been merged into the Linux kernel (5.6, 20
 
 | Signal | Status | Evidence |
 |--------|--------|----------|
-| License | ➖ | GPL-2.0; merged into Linux kernel in 2020 — structural stability guaranteed. |
+| License | ➖ | GPL-2.0; merged into Linux kernel in 2020: structural stability guaranteed. |
 | Feature gating | ➖ | No paid tier; no commercial entity; protocol is a public standard. |
 | Self-hosting | ➖ | Kernel-level integration; no external service dependencies. |
 | Governance | ➖ | Linux kernel governance; multiple independent implementations (boringtun, wireguard-go, etc.). |

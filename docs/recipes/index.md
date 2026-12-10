@@ -18,4 +18,4 @@ Tested configurations that combine multiple technologies into working autonomous
 
 ## Mobile Recipes
 
-- [GrapheneOS Mobile Stack](grapheneos-mobile.md) -- a fully autonomous phone. OS, app store, messaging, email, photos, maps, passwords, 2FA — no Google account needed. Start here if servers feel too far away.
+- [GrapheneOS Mobile Stack](grapheneos-mobile.md) -- a fully autonomous phone. OS, app store, messaging, email, photos, maps, passwords, 2FA: no Google account needed. Start here if servers feel too far away.

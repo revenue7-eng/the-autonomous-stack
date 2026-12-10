@@ -6,7 +6,7 @@ nav_order: 5
 
 # Monitoring Stack
 
-You deployed your infrastructure. Now you need to see what's happening inside it. This recipe builds a complete monitoring and alerting stack — metrics, logs, uptime checks, and security — all self-hosted.
+You deployed your infrastructure. Now you need to see what's happening inside it. This recipe builds a complete monitoring and alerting stack (metrics, logs, uptime checks, and security) all self-hosted.
 
 This is a **companion recipe**: it plugs into any of the other TAS recipes (Minimal Server, Family Cloud, Privacy Homelab, Developer Workstation) and gives you visibility into everything that's running.
 
@@ -21,7 +21,7 @@ Build a monitoring stack that:
 - Aggregates logs from all services in one place
 - Monitors uptime and alerts you when something goes down
 - Detects and blocks malicious traffic (brute force, port scans)
-- Runs entirely self-hosted — no cloud telemetry services
+- Runs entirely self-hosted: no cloud telemetry services
 
 ---
 
@@ -37,7 +37,7 @@ Build a monitoring stack that:
 | **CrowdSec** | [`security`](../catalog/crowdsec.md) | Intrusion detection and prevention |
 | **Netdata** | [`observability/monitoring`](../catalog/netdata.md) | Real-time host metrics (lightweight agent) |
 
-*All are A3/T2, except CrowdSec (A2/T2 — crowdsourced blocklist requires internet).*
+*All are A3/T2, except CrowdSec (A2/T2: crowdsourced blocklist requires internet).*
 
 ---
 
@@ -328,7 +328,7 @@ Add monitors for each of your services:
 | **Netdata** | High CPU usage | Host slowdown | Netdata can be resource-hungry. Reduce collection frequency or disable unused plugins. |
 | **CrowdSec** | False positive blocks | Legitimate traffic blocked | Check decisions: `docker exec crowdsec cscli decisions list`. Remove bad decision: `cscli decisions delete --id <id>` |
 
-**Key insight:** The monitoring stack itself is non-critical. If it goes down, your actual services (Nextcloud, Immich, etc.) are unaffected. Monitoring failure is invisible until you look — which is why Uptime Kuma monitoring itself (via an external probe) is valuable.
+**Key insight:** The monitoring stack itself is non-critical. If it goes down, your actual services (Nextcloud, Immich, etc.) are unaffected. Monitoring failure is invisible until you look, which is why Uptime Kuma monitoring itself (via an external probe) is valuable.
 
 ---
 
@@ -358,4 +358,4 @@ docker compose restart prometheus
 | Disk (90 days metrics) | +5 GB |
 | CPU | Minimal (Prometheus is efficient) |
 
-No additional hardware needed — runs alongside your existing stack.
+No additional hardware needed: runs alongside your existing stack.

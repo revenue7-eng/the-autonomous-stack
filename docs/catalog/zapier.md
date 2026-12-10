@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Zapier
 
-> **TAS Score: S0/3 — D1/5** — A0 / T0
-> S0 not S3: cannot pause without breaking active workflows (S1 Pause); exit loses all Zaps — no portable export format (S2 Exit); no self-recovery (S3 Recovery). D1 not D5: tracks usage patterns across connected services (D1 Personalisation); free tier limits create artificial urgency to upgrade (D2 Urgency); you pay with workflow data — Zapier sees credentials and data flowing through every Zap (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility).
+> **TAS Score: S0/3 · D1/5** · A0 / T0
+> S0 not S3: cannot pause without breaking active workflows (S1 Pause); exit loses all Zaps: no portable export format (S2 Exit); no self-recovery (S3 Recovery). D1 not D5: tracks usage patterns across connected services (D1 Personalisation); free tier limits create artificial urgency to upgrade (D2 Urgency); you pay with workflow data. Zapier sees credentials and data flowing through every Zap (D3 Hidden cost); closed platform, no audit possible (D4 Transparency fragility).
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -39,8 +39,8 @@ Integration/automation layer: connects services, automates workflows between app
 
 - [ ] Works without internet
 - [ ] Stores data locally
-- [ ] Does not require external accounts — requires Zapier account plus credentials for every connected service
-- [ ] Allows data export — Zaps not exportable in any reusable format
+- [ ] Does not require external accounts: requires Zapier account plus credentials for every connected service
+- [ ] Allows data export. Zaps not exportable in any reusable format
 - [ ] Provides offline updates
 
 ## Philosophical Assessment (whose.world criteria)
@@ -49,7 +49,7 @@ Integration/automation layer: connects services, automates workflows between app
 |-----------------------|--------|----------|
 | Pause                 | ❌     | Pausing breaks active automations. Dependent workflows may fail silently. |
 | Exit                  | ❌     | No export of Zaps. Workflows must be manually recreated on any alternative. |
-| Recoverability        | ❌     | No local backup. If Zapier changes pricing or suspends account — all automations stop. |
+| Recoverability        | ❌     | No local backup. If Zapier changes pricing or suspends account: all automations stop. |
 | Visibility            | ❌     | Closed source. No visibility into data processing or retention. |
 | External Dependencies | ❌     | Fully dependent on Zapier infrastructure plus every connected service's API. |
 
@@ -57,12 +57,12 @@ Integration/automation layer: connects services, automates workflows between app
 
 ## Why it's in the catalog
 
-Zapier is the default automation tool — and the deepest form of lock-in in this category. Your automation logic is not exportable. Your credentials pass through their servers. The more Zaps you build, the harder it becomes to leave.
+Zapier is the default automation tool, and the deepest form of lock-in in this category. Your automation logic is not exportable. Your credentials pass through their servers. The more Zaps you build, the harder it becomes to leave.
 
 ## Autonomous Alternatives
 
-- [n8n](n8n.html) (A3/T2) — selfhosted workflow automation, visual editor, 400+ integrations
-- [Node-RED](node-red.html) (A3/T2) — flow-based automation, IoT-focused, lightweight
+- [n8n](n8n.html) (A3/T2): selfhosted workflow automation, visual editor, 400+ integrations
+- [Node-RED](node-red.html) (A3/T2): flow-based automation, IoT-focused, lightweight
 
 ## Alternatives
 

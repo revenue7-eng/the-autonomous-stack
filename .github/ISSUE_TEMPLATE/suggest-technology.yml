@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for suggesting a technology! Answer what you can — you don't need to fill everything. We'll research and verify before adding.
+        Thanks for suggesting a technology! Answer what you can; you don't need to fill everything. We'll research and verify before adding.
 
   - type: input
     id: name
@@ -56,13 +56,13 @@ body:
       label: "The three structural questions"
       description: "Answer what you know. It's okay to leave blanks."
       value: |
-        **Pause** — Can you stop it without losing anything?
+        **Pause**: Can you stop it without losing anything?
 
 
-        **Exit** — Can you leave and take all your data?
+        **Exit**: Can you leave and take all your data?
 
 
-        **Recover** — If something breaks, can you go back?
+        **Recover**: If something breaks, can you go back?
 
   - type: dropdown
     id: license
@@ -81,9 +81,9 @@ body:
     attributes:
       label: Can it be self-hosted?
       options:
-        - "Yes — fully self-hosted, works offline"
-        - "Partially — self-hosted but depends on cloud services"
-        - "No — cloud only"
+        - "Yes: fully self-hosted, works offline"
+        - "Partially: self-hosted but depends on cloud services"
+        - "No: cloud only"
         - "Not sure"
     validations:
       required: true
@@ -106,10 +106,10 @@ body:
     attributes:
       label: "Where is the project heading?"
       options:
-        - "Opening — becoming more autonomous/open"
-        - "Stable — no significant changes"
-        - "Mixed — some signals opening, some closing"
-        - "Closing — becoming more restricted/commercial"
+        - "Opening: becoming more autonomous/open"
+        - "Stable: no significant changes"
+        - "Mixed: some signals opening, some closing"
+        - "Closing: becoming more restricted/commercial"
         - "Not sure"
 
   - type: checkboxes
@@ -117,5 +117,5 @@ body:
     attributes:
       label: "Would you like to write the card yourself?"
       options:
-        - label: "Yes — I'll submit a PR using the template"
-        - label: "No — I'd like the maintainers to evaluate it"
+        - label: "Yes: I'll submit a PR using the template"
+        - label: "No: I'd like the maintainers to evaluate it"

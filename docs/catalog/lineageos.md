@@ -22,16 +22,16 @@ parent: Technology Catalog
 
 # LineageOS
 
-> **TAS Score: S3/3 — D5/5** — A3 / T2
+> **TAS Score: S3/3 · D5/5** · A3 / T2
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
 
-The longest-running custom Android distribution. Successor to CyanogenMod. Supports 200+ devices. No Google services by default — clean AOSP-based experience with quality-of-life improvements.
+The longest-running custom Android distribution. Successor to CyanogenMod. Supports 200+ devices. No Google services by default: clean AOSP-based experience with quality-of-life improvements.
 
 ## Architectural Role
 
-Base operating system layer — mobile. Widest device support of any custom Android OS.
+Base operating system layer: mobile. Widest device support of any custom Android OS.
 
 ## Technical Autonomy
 
@@ -75,7 +75,7 @@ Install via:
 ---
 ## Trajectory
 **Direction: stable**
-Over a decade of continuous development. Largest custom ROM community. Volunteer-maintained — no commercial pressure. Steady device support.
+Over a decade of continuous development. Largest custom ROM community. Volunteer-maintained: no commercial pressure. Steady device support.
 **Signal assessment:**
 | Signal | Status | Evidence |
 |--------|--------|----------|
@@ -91,5 +91,5 @@ Over a decade of continuous development. Largest custom ROM community. Volunteer
 - **Website:** https://lineageos.org
 - **Documentation:** https://wiki.lineageos.org
 - **Repository:** https://github.com/LineageOS
-- **Docker image:** —
+- **Docker image:** none
 - **Community:** https://reddit.com/r/LineageOS

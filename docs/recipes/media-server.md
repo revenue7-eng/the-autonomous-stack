@@ -19,7 +19,7 @@ Create a media server that:
 - Searches and downloads content through your configured indexers
 - Organizes files with proper naming, metadata, and artwork
 - Routes download traffic through VPN for privacy
-- Runs entirely self-hosted — no accounts, no cloud
+- Runs entirely self-hosted: no accounts, no cloud
 
 ---
 
@@ -29,7 +29,7 @@ Create a media server that:
 |-----------|--------------|------|
 | **Debian** | [`compute/os`](../catalog/debian.md) | Base operating system. [Ubuntu Server](../catalog/ubuntu-server.md) also works. |
 | **Docker** | [`compute/container`](../catalog/docker.md) | Container runtime |
-| **Jellyfin** | [`applications/media`](../catalog/jellyfin.md) | Media server — stream to all devices |
+| **Jellyfin** | [`applications/media`](../catalog/jellyfin.md) | Media server: stream to all devices |
 | **Radarr** | [`applications/media`](../catalog/radarr.md) | Movie collection manager |
 | **Sonarr** | [`applications/media`](../catalog/sonarr.md) | TV series collection manager |
 | **Prowlarr** | [`applications/media`](../catalog/prowlarr.md) | Indexer manager for Radarr and Sonarr |
@@ -52,7 +52,7 @@ Create a media server that:
 - Anyone who wants automated library management instead of manual downloads
 
 **Estimated setup time:** 2–3 hours.
-**Minimum hardware:** Any x86 machine with 4 GB RAM. Storage depends on your library — plan for 1–4 TB. A dedicated HDD or NAS is recommended for media storage.
+**Minimum hardware:** Any x86 machine with 4 GB RAM. Storage depends on your library: plan for 1–4 TB. A dedicated HDD or NAS is recommended for media storage.
 
 ---
 
@@ -236,7 +236,7 @@ volumes:
 YAMLEOF
 ```
 
-### 4. Create Caddyfile (optional — for domain access)
+### 4. Create Caddyfile (optional: for domain access)
 
 ```bash
 mkdir -p config
@@ -299,7 +299,7 @@ If this shows your real IP, the VPN is not working. Do not proceed until fixed.
 
 | Component | Failure scenario | Impact | Recovery |
 |-----------|-----------------|--------|----------|
-| **WireGuard** | VPN disconnects | qBittorrent loses internet (by design — kill switch). Downloads pause. | Check VPN config, restart: `docker compose restart wireguard` |
+| **WireGuard** | VPN disconnects | qBittorrent loses internet (by design: kill switch). Downloads pause. | Check VPN config, restart: `docker compose restart wireguard` |
 | **qBittorrent** | Crash | Downloads pause. Radarr/Sonarr queue items. | `docker compose restart qbittorrent`. Incomplete downloads resume. |
 | **Radarr/Sonarr** | Database corruption | Collection metadata lost. Media files untouched. | Restore from backup. Movies/shows still playable in Jellyfin. |
 | **Prowlarr** | Indexer sync fails | New searches fail. Existing library unaffected. | Check indexer status. Re-add indexers if needed. |
@@ -307,7 +307,7 @@ If this shows your real IP, the VPN is not working. Do not proceed until fixed.
 | **Caddy** | Config error | Remote access lost | Access via LAN IP:PORT while fixing. |
 | **Disk full** | Storage exhausted | Downloads fail, Jellyfin may stop indexing | Clear completed downloads, expand storage, prune old content. |
 
-**Blast radius:** WireGuard failure is the most impactful — it stops all downloads immediately (kill switch by design). But this is a feature, not a bug. Jellyfin continues streaming existing content regardless of any other component failure.
+**Blast radius:** WireGuard failure is the most impactful: it stops all downloads immediately (kill switch by design). But this is a feature, not a bug. Jellyfin continues streaming existing content regardless of any other component failure.
 
 **Quick recovery:**
 
@@ -339,12 +339,12 @@ docker compose down && docker compose up -d
 ## Maintenance
 
 **Weekly:**
-- Check qBittorrent — clear completed downloads
+- Check qBittorrent: clear completed downloads
 - Check disk usage: `du -sh media/* downloads/*`
 
 **Monthly:**
 - Update containers: `docker compose pull && docker compose up -d`
-- Check Radarr/Sonarr activity — clean stuck queue items
+- Check Radarr/Sonarr activity: clean stuck queue items
 - Verify VPN: `docker exec wireguard curl -s ifconfig.me`
 
 **As needed:**
@@ -358,10 +358,10 @@ docker compose down && docker compose up -d
 
 | Item | One-time | Monthly |
 |------|----------|---------|
-| Server (mini PC or NAS) | $150–300 | — |
-| Storage (4 TB HDD) | $80–120 | — |
-| VPN service (Mullvad/IVPN) | — | $5/month |
-| Electricity | — | ~$5/month |
+| Server (mini PC or NAS) | $150–300 | - |
+| Storage (4 TB HDD) | $80–120 | - |
+| VPN service (Mullvad/IVPN) | - | $5/month |
+| Electricity | - | ~$5/month |
 | **Total** | **$230–420** | **~$10/month** |
 
 Compare: Netflix ($15) + Disney+ ($14) + HBO Max ($16) + Hulu ($18) = **$63/month = $756/year**. Hardware pays for itself in 4–6 months.

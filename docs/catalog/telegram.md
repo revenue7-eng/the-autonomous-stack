@@ -23,8 +23,8 @@ last_verified: "never"
 
 # Telegram
 
-> **TAS Score: S1/3 — D2/5** — A1 / T0
-> S1 not S3: pause is possible (S1 Pause); exit loses channel subscribers, group history, and username — no portable format (S2 Exit); no self-recovery — server is proprietary and centralized (S3 Recovery). D2 not D5: phone number required — identity tied to telecom (D1 Personalisation); notification design creates urgency (D2 Urgency); server is proprietary — no audit of data handling possible (D4 Transparency fragility). D3 Hidden cost and D5 Trajectory are clean: the client code is open and the project is independent from big tech.
+> **TAS Score: S1/3 · D2/5** · A1 / T0
+> S1 not S3: pause is possible (S1 Pause); exit loses channel subscribers, group history, and username (no portable format (S2 Exit); no self-recovery) server is proprietary and centralized (S3 Recovery). D2 not D5: phone number required: identity tied to telecom (D1 Personalisation); notification design creates urgency (D2 Urgency); server is proprietary: no audit of data handling possible (D4 Transparency fragility). D3 Hidden cost and D5 Trajectory are clean: the client code is open and the project is independent from big tech.
 > **Critical criteria for this category:** Exit, External Dependencies.
 
 ## Brief Description
@@ -37,11 +37,11 @@ Communication layer: personal and group messaging, channels, bots. Used as both 
 
 ## Technical Autonomy
 
-- [ ] Works without internet — requires internet for all operations
-- [ ] Stores data locally — messages stored on Telegram's servers; "Secret Chats" are device-to-device but not default
-- [ ] Does not require external accounts — requires phone number
-- [x] Allows data export — Telegram Desktop has built-in export (HTML/JSON); channel subscriber lists and group membership not exportable
-- [ ] Provides offline updates — client updated via app stores
+- [ ] Works without internet: requires internet for all operations
+- [ ] Stores data locally: messages stored on Telegram's servers; "Secret Chats" are device-to-device but not default
+- [ ] Does not require external accounts: requires phone number
+- [x] Allows data export. Telegram Desktop has built-in export (HTML/JSON); channel subscriber lists and group membership not exportable
+- [ ] Provides offline updates: client updated via app stores
 
 ## Philosophical Assessment (whose.world criteria)
 
@@ -57,13 +57,13 @@ Communication layer: personal and group messaging, channels, bots. Used as both 
 
 ## Why it's in the catalog
 
-Telegram is the interesting middle ground — A1, not A0. Clients are open source. The protocol is documented. It's not tied to a big tech company. But the server is proprietary and centralized. You cannot selfhost Telegram. You cannot federate. Your data lives on their servers, and your identity is tied to a phone number you don't fully control.
+Telegram is the interesting middle ground: A1, not A0. Clients are open source. The protocol is documented. It's not tied to a big tech company. But the server is proprietary and centralized. You cannot selfhost Telegram. You cannot federate. Your data lives on their servers, and your identity is tied to a phone number you don't fully control.
 
-The open client code gives visibility into what runs on your device — but not into what happens on their servers. This is partial transparency without actual autonomy.
+The open client code gives visibility into what runs on your device, but not into what happens on their servers. This is partial transparency without actual autonomy.
 
 ## Autonomous Alternatives
 
-- [Matrix/Element](matrix.html) (A3/T2) — federated, E2EE by default, selfhosted, open protocol and server
+- [Matrix/Element](matrix.html) (A3/T2): federated, E2EE by default, selfhosted, open protocol and server
 
 ## Alternatives
 
