@@ -17,7 +17,7 @@ The catalog includes both autonomous alternatives and the mainstream services th
 
 See [Assessment Scale](assessment-scale.md) for detailed definitions.
 
-*151 technologies evaluated.*
+*157 technologies evaluated.*
 
 ---
 
@@ -63,6 +63,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
 | [Redis](redis.md) | **A3** | **T2** | In-memory data structure store. |
+| [Valkey](valkey.md) | **A3** | **T2** | In-memory key-value store: cache, session store, message broker. |
 
 ### Cloud
 
@@ -74,8 +75,10 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
+| [Elasticsearch](elasticsearch.md) | **A3** | **T2** | Distributed search and analytics engine, usually run with Kibana as its interface. |
 | [MariaDB](mariadb.md) | **A3** | **T2** | Community-developed fork of MySQL created by MySQL's original author (Monty Widenius) after Oracle's acquisition. |
 | [MySQL](mysql.md) | **A3** | **T2** | The world's most widely deployed open-source relational database. |
+| [OpenSearch](opensearch.md) | **A3** | **T2** | Distributed search and analytics engine with OpenSearch Dashboards as its interface. |
 | [PostgreSQL](postgresql.md) | **A3** | **T2** | The world's most advanced open-source relational database. |
 | [SQLite](sqlite.md) | **A3** | **T1** | The most widely deployed database engine in the world: embedded in every smartphone, browser, and operating system. |
 
@@ -150,6 +153,8 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
 | [K3s](k3s.md) | **A3** | **T2** | Lightweight certified Kubernetes distribution built for edge, IoT, and resource‑constrained environments. |
+| [OpenTofu](opentofu.md) | **A3** | **T2** | Infrastructure as code, the community fork of [Terraform](terraform.md). |
+| [Terraform](terraform.md) | **A3** | **T1** | Infrastructure as code: describes servers, networks, DNS records and cloud resources in HCL files and applies the change... |
 
 ### Virtualization
 
@@ -187,6 +192,7 @@ See [Assessment Scale](assessment-scale.md) for detailed definitions.
 
 | Technology | Autonomy | Transparency | Description |
 |------------|----------|--------------|-------------|
+| [OpenBao](openbao.md) | **A3** | **T2** | Secrets manager: stores and issues API keys, passwords, certificates and encryption keys, with access policies and audit... |
 | [Vault](vault.md) | **A3** | **T1** | Secure, encrypted storage for secrets, API keys, certificates, and other sensitive data. |
 
 ---
