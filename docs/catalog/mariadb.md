@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Storage"
+grand_parent: "Technology Catalog"
 trajectory: "closing"
-parent: "Technology Catalog"
-nav_order: 99
 title: "MariaDB"
 category: "storage/database"
 status: "stable"

@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Automation & Home"
+grand_parent: "Technology Catalog"
 title: "Home Assistant"
 category: "applications/automation"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

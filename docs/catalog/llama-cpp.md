@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "llama.cpp"
 trajectory: "stable"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "MIT"
@@ -16,9 +17,7 @@ depends_on: []
 optional_deps: ["docker"]
 depended_by: ["ollama"]
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # llama.cpp

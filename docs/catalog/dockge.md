@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Compute"
+grand_parent: "Technology Catalog"
 title: "Dockge"
 category: "compute/container"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Recoverability", "Exit"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

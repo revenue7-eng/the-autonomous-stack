@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Mobile"
+grand_parent: "Technology Catalog"
 title: "F-Droid"
 trajectory: "stable"
 category: "mobile/app-store"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["External Dependencies", "Visibility"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # F-Droid

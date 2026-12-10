@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Storage"
+grand_parent: "Technology Catalog"
 trajectory: "mixed"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Redis"
 category: "storage/cache"
 status: "stable"

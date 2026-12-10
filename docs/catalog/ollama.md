@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "Ollama"
 category: "compute/inference"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

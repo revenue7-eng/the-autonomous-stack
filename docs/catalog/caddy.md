@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Network"
+grand_parent: "Technology Catalog"
 title: "Caddy"
 category: "network/proxy"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Pause"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Storage"
+grand_parent: "Technology Catalog"
 title: "MinIO"
 category: "storage/cloud"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 trajectory: "closing"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

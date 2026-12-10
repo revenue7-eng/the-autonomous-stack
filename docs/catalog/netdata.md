@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Observability"
+grand_parent: "Technology Catalog"
 trajectory: "closing"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Netdata"
 category: "observability/monitoring"
 status: "stable"

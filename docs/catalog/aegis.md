@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Security"
+grand_parent: "Technology Catalog"
 title: "Aegis Authenticator"
 trajectory: "stable"
 category: "security/2fa"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Recoverability", "Exit"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # Aegis Authenticator

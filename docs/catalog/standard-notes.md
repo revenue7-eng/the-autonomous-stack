@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Productivity"
+grand_parent: "Technology Catalog"
 title: "Standard Notes"
 trajectory: "closing"
 category: "applications/notes"
@@ -17,7 +18,6 @@ optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # Standard Notes

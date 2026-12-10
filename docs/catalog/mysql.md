@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Storage"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "MySQL"
 category: "storage/database"
 status: "stable"

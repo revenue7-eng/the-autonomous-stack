@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "Llama"
 trajectory: "closing"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "Llama Community License"
@@ -16,9 +17,7 @@ depends_on: []
 optional_deps: ["ollama", "vllm", "llama-cpp", "sglang"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # Llama

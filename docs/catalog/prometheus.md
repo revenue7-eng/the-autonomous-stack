@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Observability"
+grand_parent: "Technology Catalog"
 title: "Prometheus"
 category: "observability/metrics"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: ["grafana"]
 critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

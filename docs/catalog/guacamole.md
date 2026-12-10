@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Remote Access"
+grand_parent: "Technology Catalog"
 title: "Apache Guacamole"
 category: "applications/remote-access"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Pause", "External Dependencies"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

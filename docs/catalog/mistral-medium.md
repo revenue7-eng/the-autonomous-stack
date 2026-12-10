@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "Mistral Medium"
 trajectory: "stable"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "Modified-MIT"
@@ -16,9 +17,7 @@ depends_on: []
 optional_deps: ["vllm", "ollama", "llama-cpp"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # Mistral Medium

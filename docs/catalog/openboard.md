@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Mobile"
+grand_parent: "Technology Catalog"
 title: "OpenBoard"
 trajectory: "stable"
 category: "mobile/keyboard"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Visibility", "External Dependencies"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # OpenBoard

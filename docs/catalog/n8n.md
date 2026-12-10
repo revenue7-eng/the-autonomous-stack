@@ -1,9 +1,8 @@
 ---
-nav_exclude: true
+parent: "Automation & Home"
+grand_parent: "Technology Catalog"
 title: "n8n"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 category: "applications/automation"
 status: "stable"
 license: "Sustainable-Use-1.0"

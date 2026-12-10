@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Security"
+grand_parent: "Technology Catalog"
 title: "Vault"
 category: "security/secrets"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 trajectory: "closing"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

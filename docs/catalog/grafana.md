@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Observability"
+grand_parent: "Technology Catalog"
 title: "Grafana"
 category: "observability/dashboards"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: ["prometheus"]
 depended_by: []
 critical_criteria: ["Recoverability"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "2026-12-10"
 ---
 

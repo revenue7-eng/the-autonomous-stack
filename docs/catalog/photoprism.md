@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Media & Content"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "PhotoPrism"
 category: "applications/photos"
 status: "stable"

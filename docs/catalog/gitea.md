@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Development"
+grand_parent: "Technology Catalog"
 title: "Gitea"
 category: "applications/version-control"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

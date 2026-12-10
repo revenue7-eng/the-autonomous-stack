@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Observability"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Zabbix"
 category: "observability/monitoring"
 status: "stable"

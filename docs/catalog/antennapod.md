@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Media & Content"
+grand_parent: "Technology Catalog"
 title: "AntennaPod"
 trajectory: "stable"
 category: "applications/media"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # AntennaPod

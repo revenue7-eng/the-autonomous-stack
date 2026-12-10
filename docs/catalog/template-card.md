@@ -1,6 +1,6 @@
 ---
-nav_exclude: true                     # cards stay out of the sidebar; they are listed on the Technology Catalog page
-# parent: Technology Catalog          # uncomment in your card (left commented here so the template is not listed)
+# parent: "Group name"                # uncomment in your card: the sidebar group, e.g. Network, Storage, AI Models (pages in docs/catalog/groups/)
+# grand_parent: "Technology Catalog"  # uncomment in your card (left commented here so the template is not listed)
 title: "Technology Name"
 category: "category/subcategory"      # e.g. network/vpn, storage/backup, security/passwords
 status: "stable | experimental"

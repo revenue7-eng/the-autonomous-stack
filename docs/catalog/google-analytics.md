@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Analytics"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Google Analytics"
 category: "analytics/web"
 status: "stable"

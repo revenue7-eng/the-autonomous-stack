@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "Qwen3.8-Max (open weights)"
 trajectory: "opening"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "Qwen3.8-Max-License"
@@ -16,9 +17,7 @@ depends_on: []
 optional_deps: ["vllm", "sglang"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # Qwen3.8-Max (open weights)

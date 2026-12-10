@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Development"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Jenkins"
 category: "applications/ci-cd"
 status: "stable"

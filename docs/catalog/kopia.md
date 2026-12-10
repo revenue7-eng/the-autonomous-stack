@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Storage"
+grand_parent: "Technology Catalog"
 autonomy_level: A3
 category: storage/backup
 license: Apache-2.0
@@ -16,8 +17,6 @@ optional_deps: ["docker"]
 depended_by: []
 critical_criteria: ["Recoverability", "Exit"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

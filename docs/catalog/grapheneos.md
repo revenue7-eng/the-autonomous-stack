@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Compute"
+grand_parent: "Technology Catalog"
 title: "GrapheneOS"
 trajectory: "stable"
 category: "compute/os"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "External Dependencies"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # GrapheneOS

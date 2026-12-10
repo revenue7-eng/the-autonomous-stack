@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "gpt-oss"
 trajectory: "stable"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "Apache-2.0"
@@ -16,9 +17,7 @@ depends_on: []
 optional_deps: ["ollama", "vllm", "llama-cpp"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # gpt-oss

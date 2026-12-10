@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Media & Content"
+grand_parent: "Technology Catalog"
 title: "qBittorrent"
 category: "applications/downloads"
 status: "stable"
@@ -16,8 +17,6 @@ optional_deps: ["radarr", "sonarr"]
 depended_by: []
 critical_criteria: ["Pause", "Exit"]
 trajectory: "stable"
-parent: Technology Catalog
-nav_order: 99
 last_verified: "never"
 ---
 

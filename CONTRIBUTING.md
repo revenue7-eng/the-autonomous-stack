@@ -22,7 +22,7 @@ Thank you for your interest. TAS is a community-driven project. All contribution
    - `depends_on`: list runtime dependencies using catalog slugs (e.g. `["docker", "postgresql"]`)
    - `optional_deps`: list optional integrations
    - `critical_criteria`: copy the set for your category from `CRITICAL_BY_CATEGORY` in `.github/scripts/generate_all.py`, and repeat it in the card's "Critical criteria for this category" line. Every category has one set, chosen from the structural criteria only. A new category needs a new entry there.
-   - `parent: Technology Catalog` and `nav_exclude: true`: the card is listed on the Technology Catalog page and in the catalog index, not in the sidebar. The template has `parent` commented out; uncomment it.
+   - `parent` set to the card's sidebar group (the title of a page in `docs/catalog/groups/`, such as `Network` or `AI Models`) and `grand_parent: Technology Catalog`. The template has both commented out; uncomment them. The generator warns if the group does not match the card's category.
    - `last_verified`: the date you checked the card's facts against its sources, as `"YYYY-MM-DD"`. Use `"never"` only if you copied facts without checking them. Update it whenever you re-check a card, even if nothing changed.
 3. Assign an **Autonomy Level** (A0–A3) based on the three structural questions: Pause, Exit, Recoverability.
 4. Assign a **Transparency Level** (T0–T2) based on source code availability.

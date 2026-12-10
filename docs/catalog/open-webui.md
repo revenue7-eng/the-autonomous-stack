@@ -1,7 +1,8 @@
 ---
+parent: "AI Models"
+grand_parent: "Technology Catalog"
 title: "Open WebUI"
 trajectory: "closing"
-parent: "Technology Catalog"
 category: "compute/inference"
 status: "stable"
 license: "Open-WebUI-License"
@@ -16,9 +17,7 @@ depends_on: ["docker", "ollama"]
 optional_deps: ["postgresql"]
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
-nav_order: 99
 last_verified: "never"
-nav_exclude: true
 ---
 
 # Open WebUI

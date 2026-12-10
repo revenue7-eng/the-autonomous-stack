@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Network"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "OpenVPN"
 category: "network/vpn"
 status: "stable"

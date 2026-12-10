@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Mobile"
+grand_parent: "Technology Catalog"
 title: "Organic Maps"
 trajectory: "stable"
 category: "mobile/navigation"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["External Dependencies"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # Organic Maps

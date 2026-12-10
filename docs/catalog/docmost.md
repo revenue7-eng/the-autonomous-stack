@@ -1,9 +1,8 @@
 ---
-nav_exclude: true
+parent: "Productivity"
+grand_parent: "Technology Catalog"
 title: "Docmost"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 category: "applications/wiki"
 status: "stable"
 license: "AGPL-3.0"

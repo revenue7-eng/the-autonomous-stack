@@ -148,6 +148,19 @@ SECTION_ORDER = ['Network', 'Storage', 'Compute', 'Security', 'Observability',
                  'Communication', 'Mobile', 'Analytics', 'Productivity', 'Media & Content',
                  'Development', 'Automation & Home', 'Remote Access', 'Applications', 'Other']
 
+# Sidebar groups. Same as the catalog-index groups, except that AI models get
+# their own group so Compute stays short. Each group has a page in
+# docs/catalog/groups/ whose title is the group name; cards use it as parent.
+NAV_ORDER = ['Network', 'Storage', 'Compute', 'AI Models', 'Security', 'Observability',
+             'Communication', 'Mobile', 'Analytics', 'Productivity', 'Media & Content',
+             'Development', 'Automation & Home', 'Remote Access', 'Applications', 'Other']
+
+
+def get_nav_group(category):
+    if category.lower().strip() == 'compute/inference':
+        return 'AI Models'
+    return get_group(category)
+
 
 # ── Frontmatter parser ─────────────────────────────────────────────────────
 
@@ -685,18 +698,31 @@ def report_critical_criteria(cards):
         print(f'  WARNING: {line}')
 
 
-# Check: sidebar fields. Cards are listed on the Technology Catalog page (via
-# parent) and kept out of the sidebar (via nav_exclude), so every card counts
-# the same everywhere.
+# Check: sidebar fields. Each card sits in the sidebar under its group page
+# (parent = group, grand_parent = Technology Catalog), and the group page exists.
 
 def report_nav_fields(cards):
     problems = []
+    group_dir = os.path.join(CATALOG_DIR, 'groups')
+    group_titles = set()
+    if os.path.isdir(group_dir):
+        for fn in os.listdir(group_dir):
+            if fn.endswith('.md'):
+                gfm, _ = parse_frontmatter(os.path.join(group_dir, fn))
+                if gfm and gfm.get('title'):
+                    group_titles.add(gfm['title'])
     for c in cards:
         fm_text = c['body'].split('---', 2)[1] if c['body'].startswith('---') else ''
-        if not re.search(r'^parent:\s*"?Technology Catalog"?\s*$', fm_text, re.M):
-            problems.append(f"{c['slug']}.md: missing parent: Technology Catalog")
-        if not re.search(r'^nav_exclude:\s*true\s*$', fm_text, re.M):
-            problems.append(f"{c['slug']}.md: nav_exclude is not true")
+        want = get_nav_group(c['category'])
+        m = re.search(r'^parent:\s*"?(.+?)"?\s*$', fm_text, re.M)
+        if not m or m.group(1) != want:
+            problems.append(f"{c['slug']}.md: parent should be \"{want}\"")
+        if not re.search(r'^grand_parent:\s*"?Technology Catalog"?\s*$', fm_text, re.M):
+            problems.append(f"{c['slug']}.md: missing grand_parent: Technology Catalog")
+        if re.search(r'^nav_exclude:\s*true\s*$', fm_text, re.M):
+            problems.append(f"{c['slug']}.md: nav_exclude hides the card from the sidebar")
+        if want not in group_titles:
+            problems.append(f"{c['slug']}.md: no group page titled \"{want}\" in docs/catalog/groups/")
     print(f'  sidebar fields check: {len(problems)} problems')
     for line in problems:
         print(f'  WARNING: {line}')

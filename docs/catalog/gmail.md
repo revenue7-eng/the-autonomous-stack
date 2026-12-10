@@ -1,9 +1,8 @@
 ---
-nav_exclude: true
+parent: "Communication"
+grand_parent: "Technology Catalog"
 title: "Gmail"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 category: "communication/email"
 status: "stable"
 license: "Proprietary"

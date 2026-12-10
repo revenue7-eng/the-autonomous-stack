@@ -1,8 +1,7 @@
 ---
-nav_exclude: true
+parent: "Communication"
+grand_parent: "Technology Catalog"
 trajectory: "stable"
-parent: "Technology Catalog"
-nav_order: 99
 title: "Proton Mail"
 category: "communication/email"
 status: "stable"

@@ -1,5 +1,6 @@
 ---
-nav_exclude: true
+parent: "Media & Content"
+grand_parent: "Technology Catalog"
 title: "Ente Photos"
 trajectory: "stable"
 category: "applications/photos"
@@ -17,7 +18,6 @@ optional_deps: []
 depended_by: []
 critical_criteria: ["Exit", "Recoverability"]
 last_verified: "never"
-parent: Technology Catalog
 ---
 
 # Ente Photos
